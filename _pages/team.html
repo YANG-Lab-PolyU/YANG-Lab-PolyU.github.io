@@ -1,0 +1,148 @@
+---
+title: "Team — YANG Lab@PolyU"
+layout: gridlay
+excerpt: "Meet Prof. Guang Yang and the research staff, Ph.D. students, and alumni of YANG Lab@PolyU."
+permalink: /team/
+---
+
+<div class="page-banner">
+  <img src="{{ '/images/slider/campus_polyu.jpg' | relative_url }}" alt="The Hong Kong Polytechnic University campus">
+</div>
+
+<h1>Group Members</h1>
+
+<p class="page-lead">
+  Our research group integrates diverse disciplines from Microelectronics, Physics, Materials Sciences, Chemistry, and Engineering.
+  Our primary concentration lies in the development of materials, device physics, novel characterization approaches, and advanced manufacturing methods for next-generation optoelectronic devices.
+  We are actively recruiting Ph.D. students, Research Assistants, and Postdoctoral Research Fellows —
+  <a href="{{ '/openings/' | relative_url }}">see open positions</a>.
+</p>
+
+<nav class="section-jumps" aria-label="Jump to team section">
+  <a href="#pi">Principal Investigator</a>
+  <a href="#staff">Research Staff</a>
+  <a href="#students">Ph.D. Students</a>
+  <a href="#alumni">Alumni</a>
+</nav>
+
+{% assign pi = site.data.pi %}
+<section id="pi" class="team-section">
+  <h2>Principal Investigator</h2>
+  <div class="pi-card">
+    <div class="pi-photo-col">
+      <img src="{{ '/images/teampic/' | append: pi.photo | relative_url }}" alt="Portrait of {{ pi.name }}" class="pi-photo">
+      <div class="pi-links">
+        <a class="profile-pill" href="{{ pi.scholar }}" target="_blank" rel="noopener">Google Scholar</a>
+        <a class="profile-pill" href="{{ pi.orcid }}" target="_blank" rel="noopener">ORCID</a>
+        <a class="profile-pill" href="mailto:{{ pi.email }}">Email</a>
+      </div>
+    </div>
+    <div class="pi-info-col">
+      <h3>{{ pi.name }}</h3>
+      <p class="pi-role">{{ pi.role }}<br><span>{{ pi.affiliation }}</span></p>
+      <div class="pi-metrics">
+        {% for m in pi.metrics %}
+        <div class="pi-metric-item">
+          <span class="metric-value">{{ m.value }}</span>
+          <span class="metric-label">{{ m.label }}</span>
+        </div>
+        {% endfor %}
+      </div>
+      <p class="pi-bio">{{ pi.bio }}</p>
+      <p class="pi-contact-line">
+        <strong>Office:</strong> {{ pi.office }} &nbsp;|&nbsp;
+        <strong>Email:</strong> <a href="mailto:{{ pi.email }}">{{ pi.email }}</a> &nbsp;|&nbsp;
+        <strong>Tel:</strong> <a href="tel:{{ site.lab.phone_href }}">{{ pi.phone }}</a>
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="staff" class="team-section">
+  <h2>Research Staff</h2>
+  <div class="member-grid">
+    {% for member in site.data.team_members %}
+    <article class="member-card">
+      <div class="member-photo-wrap">
+        {% if member.photo and member.photo != "" %}
+        <img src="{{ '/images/teampic/' | append: member.photo | relative_url }}" alt="Portrait of {{ member.name }}" class="member-photo">
+        {% else %}
+        <div class="member-avatar-fallback" aria-hidden="true">{{ member.name | slice: 0, 1 }}</div>
+        {% endif %}
+      </div>
+      <div class="member-details">
+        <h3>{{ member.name }}</h3>
+        <p class="member-role">{{ member.role }}</p>
+        {% if member.education %}
+        <ul class="member-edu">
+          {% for ed in member.education %}
+          <li>{{ ed }}</li>
+          {% endfor %}
+        </ul>
+        {% endif %}
+        {% if member.email %}
+        <p class="member-email"><a href="mailto:{{ member.email }}">{{ member.email }}</a></p>
+        {% endif %}
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section id="students" class="team-section">
+  <h2>Ph.D. Students</h2>
+  <div class="member-grid">
+    {% for member in site.data.students %}
+    {% assign name_parts = member.name | split: " " %}
+    <article class="member-card">
+      <div class="member-photo-wrap">
+        {% if member.photo and member.photo != "" %}
+        <img src="{{ '/images/teampic/' | append: member.photo | relative_url }}" alt="Portrait of {{ member.name }}" class="member-photo">
+        {% else %}
+        <div class="member-avatar-fallback" aria-label="{{ member.name }}">{{ name_parts | first | slice: 0, 1 }}{{ name_parts | last | slice: 0, 1 }}</div>
+        {% endif %}
+      </div>
+      <div class="member-details">
+        <h3>{{ member.name }}</h3>
+        <p class="member-role">{{ member.role }}</p>
+        {% if member.education %}
+        <ul class="member-edu">
+          {% for ed in member.education %}
+          <li>{{ ed }}</li>
+          {% endfor %}
+        </ul>
+        {% endif %}
+        {% if member.email %}
+        <p class="member-email"><a href="mailto:{{ member.email }}">{{ member.email }}</a></p>
+        {% endif %}
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section id="alumni" class="team-section">
+  <h2>Alumni</h2>
+  <div class="alumni-table-wrap">
+    <table class="alumni-table">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Position in Group</th>
+          <th>Affiliation / Destination</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for alum in site.data.alumni %}
+        <tr>
+          <td><strong>{{ alum.name }}</strong></td>
+          <td>{{ alum.role }}</td>
+          <td>{% if alum.destination and alum.destination != "" %}{{ alum.destination }}{% else %}&mdash;{% endif %}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<p class="section-more"><a href="{{ '/pictures/' | relative_url }}">View group photos &rarr;</a></p>

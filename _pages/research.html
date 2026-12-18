@@ -1,0 +1,66 @@
+---
+title: "Research — YANG Lab@PolyU"
+layout: textlay
+excerpt: "Research interests and goals of YANG Lab@PolyU: perovskite tandem solar cells, scalable module manufacturing, optoelectronic device physics, and solar-driven energy and water applications."
+permalink: /research/
+---
+
+<div class="page-banner">
+  <img src="{{ '/images/slider/home_solar.jpg' | relative_url }}" alt="Solar panel array representing YANG Lab@PolyU photovoltaic research">
+</div>
+
+<h1>Research Interests &amp; Goals</h1>
+
+<p class="page-lead">
+  Our group conducts research on perovskite-based single-junction and tandem solar cells, as well as other optoelectronic devices including light-emitting diodes and photodetectors.
+  Our research projects target real-world commercialization alongside fundamental scientific understanding through sophisticated characterization, advanced modeling, materials science, novel manufacturing methods, and device design.
+  Our latest results are posted promptly on the <a href="{{ '/publications/' | relative_url }}">Publications</a> page.
+</p>
+
+<div class="research-topics">
+  {% for topic in site.data.research %}
+  <article class="research-topic-card">
+    <div class="research-topic-media">
+      <img src="{{ '/images/' | append: topic.image | relative_url }}" alt="{{ topic.title | escape }}">
+    </div>
+    <div class="research-topic-body">
+      <h2>{{ topic.title }}</h2>
+      <p>{{ topic.summary }}</p>
+      {% if topic.tags %}
+      <ul class="topic-tags">
+        {% for tag in topic.tags %}
+        <li>{{ tag }}</li>
+        {% endfor %}
+      </ul>
+      {% endif %}
+    </div>
+  </article>
+  {% endfor %}
+</div>
+
+<section class="research-highlights-section">
+  <h2>Representative Publications</h2>
+  <div class="row pub-highlight-grid">
+    {% for publi in site.data.publist %}
+    {% if publi.highlight == 1 %}
+    <div class="col-md-4">
+      <article class="pub-highlight-card">
+        {% if publi.image %}
+        <a class="pub-highlight-img-wrap" href="{{ publi.link.url }}" target="_blank" rel="noopener">
+          <img src="{{ '/images/pubpic/' | append: publi.image | relative_url }}" alt="Figure from {{ publi.title | escape }}">
+        </a>
+        {% endif %}
+        <div class="pub-highlight-content">
+          <h3><a href="{{ publi.link.url }}" target="_blank" rel="noopener">{{ publi.title }}</a></h3>
+          <p class="pub-highlight-venue">{{ publi.link.display }}</p>
+          {% if publi.description %}
+          <p class="pub-highlight-desc">{{ publi.description }}</p>
+          {% endif %}
+          <a class="doi-pill" href="{{ publi.link.url }}" target="_blank" rel="noopener">DOI: {{ publi.doi }}</a>
+        </div>
+      </article>
+    </div>
+    {% endif %}
+    {% endfor %}
+  </div>
+</section>

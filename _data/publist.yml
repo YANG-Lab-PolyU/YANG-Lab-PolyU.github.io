@@ -1,0 +1,1226 @@
+# AUTO-GENERATED FILE — DO NOT EDIT MANUALLY.
+# Edit _data/sources.yaml and run `python _cite/cite.py` (or let GitHub Actions update it).
+
+- title: Stable Pure-Iodide Perovskite/Silicon Tandems via Uniform Cation Distribution
+  authors: Kaifeng Jing†, Hengyu Zhang†, Anqi Lv†, Daoyong Zhang, Jiazheng Zhou, Yingjie Hu, Qianyi Li, Wenjiang Ye, Zhicheng Guan, Yu Han, Meizi Wu, Patrick W. K. Fong, Peng Tao, Zhenrong Wang, Chang Yan, Hao Xia, Chenxia Kan, Zhiwei Ren, Jun Yin, Zhenyi Ni, Xuegong Yu, Deren Yang, Yi Hou*, Jinsong Huang*, Pengjie Hang*, Gang Li*, Guang Yang*
+  journal: Nature Communications
+  year: 2026
+  volume: ''
+  issue: ''
+  page: ''
+  doi: ''
+  status: Accepted
+  corresponding: true
+  highlight: 0
+  link:
+    url: ''
+    display: Nature Communications 2026 (Accepted)
+  number: 81
+- title: Superspreading droplets for scalable and green perovskite photovoltaics
+  authors: Tao Zhu, Peng Bai, Boyang Yu, Hongxiang Li, Lian Wang, Kuan Liu, Ruijie Ma, Qiong Liang, Yu Han, Patrick W. K. Fong, Lei Cheng, Xiyun Xie, Dongyang Li, Qianyi Li, Menghua Cao, Chongwen Li, Chen Yang, Luyao Wang, Daming Zheng, Bingcheng Yu, Yong Zhang, Weiwei Deng, Guang Yang, Zhiwei Ren, Zhiqi Li, Ye Zhu, Xinyan Zhao, Gang Li
+  journal: Nature Sustainability
+  year: 2026
+  volume: ''
+  issue: ''
+  page: ''
+  doi: 10.1038/s41893-026-01991-9
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1038/s41893-026-01991-9
+    display: Nature Sustainability, 2026
+  number: 80
+- title: Buried-interface healing and durability enhancement in perovskite solar cells via fluorinated ionic molecules
+  authors: Jiyao Zhang, Peide Zhu, Dongyang Li, Lian Wang, Yongmin Luo, Xiaoming Chang, Patrick W.K. Fong, Hao Xia, Jiaming Huang, Yu Han, Lei Cheng, Zhen Lu, Yingjie Hu, Kaifeng Jing, Jiazheng Zhou, Yonggui Sun, Licheng Tan, Zhi Xing, Yiwang Chen, Thomas D. Anthopoulos, Guang Yang, Jiaying Wu, Xueqing Xu, Baomin Xu, Hanlin Hu, Zhiwei Ren, Gang Li
+  journal: Joule
+  year: 2026
+  volume: ''
+  issue: ''
+  page: '102671'
+  doi: 10.1016/j.joule.2026.102671
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1016/j.joule.2026.102671
+    display: Joule, 2026, 102671
+  number: 79
+- title: Suppressing Electrode Diffusion With a PMMA Metal-Capture Mesh Enables Stable Conventional Organic Photovoltaics
+  authors: Qianqian Qi, Jiaming Huang, Cenqi Yan, Jiayu Wang, Yongmin Luo, Anhai Liang, Weilin Zhou, Xiancheng Ren, Guang Yang, Jiaying Wu, Zhipeng Kan, Xiaopeng Xu, Qiang Peng, Gang Li, Pei Cheng
+  journal: Advanced Materials
+  year: 2026
+  volume: '38'
+  issue: '56'
+  page: e74521
+  doi: 10.1002/adma.74521
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1002/adma.74521
+    display: Advanced Materials, 2026, 38(56), e74521
+  number: 78
+- title: Multifunctional guanidine additive enabling high-quality phase transition crystallization of 1.67 eV-bandgap perovskite for efficient and stable perovskite/Si tandem solar cells
+  authors: Shenghan Wu, Lang Yu, Xinyu Ma, Juncheng Wang, Lihong Bai, Zhicheng Song, Zhiyu Gao, Wenbo Jiao, Jialun Jin, Yi Luo, Chunyang Yin, Dinghao Ma, Yingjie Hu, Yuliang Xu, Hao Zhang, Jingwei Zhu, Shengqiang Ren, Sai Bai, Hao Huang, Guang Yang, Fang Yao, Long Jiang, Cong Chen, Dewei Zhao
+  journal: Energy & Environmental Science
+  year: 2026
+  volume: '19'
+  issue: '18'
+  page: 6035-6045
+  doi: 10.1039/d6ee04363a
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1039/d6ee04363a
+    display: Energy & Environmental Science, 2026, 19(18), 6035-6045
+  number: 77
+- title: Stabilizing high-efficiency perovskite solar cells by homogenizing inter-grain recombination
+  authors: Hengyu Zhang, Bingcheng Yu, Daoyong Zhang, Fuyi Zhou, Yueyuan Gao, Pengjie Hang, Haimeng Xin, Fan Zhang, Jie Jiang, Pok Fung Chan, Yuwei Zhang, Rui Zhou, Xiaolong Ma, Hengkai Zhang, Xinhui Lu, Xuegong Yu, Gang Li, Guang Yang*, Zhenyi Ni, Deren Yang
+  journal: Watt
+  year: 2026
+  volume: '1'
+  issue: '1'
+  page: '11'
+  doi: 10.1007/s44503-026-00013-1
+  status: ''
+  corresponding: true
+  highlight: 0
+  link:
+    url: https://doi.org/10.1007/s44503-026-00013-1
+    display: Watt, 2026, 1(1), 11
+  note: Highlighted by Prof. Nam-Gyu Park (Watt)
+  note_url: https://doi.org/10.1007/s44503-026-00015-z
+  number: 76
+- title: Enhancing Sn-Pb perovskite homogeneity via thioether coordination for efficient and stable all-perovskite tandem solar cells
+  authors: Lijuan He, Haoran Wang, Zhaojin Wang, Zhongliang Yan, Arui Huang, Jing Zhang, Xueying Yang, Miao Zeng, Zaiwei Wang, Guang Yang, Zhifang Shi, Wei Zhang, Liang Shen, Yang Bai, Hui-Ming Cheng
+  journal: Science Advances
+  year: 2026
+  volume: '12'
+  issue: '28'
+  page: eaeb8790
+  doi: 10.1126/sciadv.aeb8790
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1126/sciadv.aeb8790
+    display: Science Advances, 2026, 12(28), eaeb8790
+  number: 75
+- title: Photo-protective iodine chelate enables stable perovskite solar cells under reverse bias
+  authors: Guohao Sun, Jiyao Zhang, Zhenhai Ai, Zhen Lu, Daming Zheng, Lei Cheng, Qiong Liang, Yu Han, Kaifeng Jing, Qianyi Li, Tao Zhu, Jiaming Huang, Guang Yang, Like Huang, Binghui Wu, Gang Li, Kuan Liu
+  journal: Nature Communications
+  year: 2026
+  volume: '17'
+  issue: '1'
+  page: '6655'
+  doi: 10.1038/s41467-026-73269-9
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1038/s41467-026-73269-9
+    display: Nature Communications, 2026, 17(1), 6655
+  number: 74
+- title: Bilayer Hole-Selective Contact Enhancing Hole Extraction for Efficient Inverted Wide-Bandgap Perovskite Solar Cells
+  authors: Zhengming Ma, Shenghan Wu, Xinxing Yin, Yingjie Hu, Dinghao Ma, Wenbo Jiao, Juncheng Wang, Zhiyu Gao, Yi Luo, Zilong Wu, Lang Yu, Jiakang Guo, Guang Yang, Fang Yao, Hao Huang, Sai Bai, Canglang Yao, Xia Hao, Shengqiang Ren, Cong Chen, Dewei Zhao
+  journal: ACS Applied Materials & Interfaces
+  year: 2026
+  volume: '18'
+  issue: '19'
+  page: 27519-27529
+  doi: 10.1021/acsami.6c01689
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1021/acsami.6c01689
+    display: ACS Applied Materials & Interfaces, 2026, 18(19), 27519-27529
+  number: 73
+- title: Perovskite–organic tandem solar cells with superior reverse-bias stability
+  authors: Jiaming Huang#, Yu Han#, Zhiwei Ren#*, Guang Yang#, Yongmin Luo#, Lei Cheng, Like Huang*, Sudhi Mahadevan, Wei Song, Chujun Zhang, Bo Yuan, Arsenii S. Portniagin, Qiong Liang, Jiehao Fu, Jiyao Zhang, Hrisheekesh Thachoth Chandran, Xiaokang Sun, Yung-Kang Peng, Hanlin Hu, Jinhui Tong, Han Yu, Andrey L. Rogach, Sai-Wing Tsang, Junliang Yang, Ziyi Ge, Jiaying Wu*, Jinsong Huang*, Gang Li*
+  journal: Nature Materials
+  year: 2026
+  volume: '25'
+  issue: '8'
+  page: 1419-1428
+  doi: 10.1038/s41563-026-02541-6
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1038/s41563-026-02541-6
+    display: Nature Materials, 2026, 25(8), 1419-1428
+  number: 72
+- title: Thermodynamic inhibition of bromine-rich phase nucleation in wide-bandgap perovskites for operationally stable tandem solar cells
+  authors: Xueying Yang†, Zhongliang Yan†, Shibo Wang†, Pengfei Fu†, Chunyan Deng, Guang Yang*, Yu Lou, Zhaojin Wang, Miao Zeng, You Chen, Zhicong Zhou, Xinyu Ye, Xiaokang Sun, Chengwei Shan, Yuanmiao Sun, Aung Ko Ko Kyaw, Hanlin Hu, Zhifang Shi, Zaiwei Wang, Xinbo Yang*, Xiaohong Zhang*, Gang Li, Yang Bai*, Hui-Ming Cheng*
+  journal: Energy & Environmental Science
+  year: 2026
+  volume: '19'
+  issue: '7'
+  page: 2273-2288
+  doi: 10.1039/d5ee06815k
+  status: ''
+  corresponding: true
+  highlight: 0
+  link:
+    url: https://doi.org/10.1039/d5ee06815k
+    display: Energy & Environmental Science, 2026, 19(7), 2273-2288
+  number: 71
+- title: Strongly spatial-confined self-assembled monolayers for high-performance perovskite photovoltaics
+  authors: Dongyang Li, Qiming Yin, Zhiwei Ren, Guihua Zhang, Jie Li, Qianyi Li, Yu Han, Sibo Li, Lihan Pang, Hao Xia, Guang Yang, Longbin Qiu, Ruijie Ma, Baomin Xu, Gang Li, Chun Cheng
+  journal: Science Bulletin
+  year: 2026
+  volume: '71'
+  issue: '7'
+  page: 1677-1685
+  doi: 10.1016/j.scib.2026.02.050
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1016/j.scib.2026.02.050
+    display: Science Bulletin, 2026, 71(7), 1677-1685
+  number: 70
+- title: Trace MA+ Accelerates the Degradation of Perovskite Solar Cells at Elevated Temperatures
+  authors: Jiazheng Zhou#, Hongsen Cui#, Kaifeng Jing, Hengyu Zhang, Zhicheng Guan, Yingjie Hu, Lian Wang, Peng Tao, Zhenyi Ni, Guojia Fang*, Gang Li*, Guang Yang*
+  journal: Information & Functional Materials
+  year: 2026
+  volume: '3'
+  issue: '1'
+  page: 3-7
+  doi: 10.1002/ifm2.70013
+  status: ''
+  corresponding: true
+  highlight: 0
+  link:
+    url: https://doi.org/10.1002/ifm2.70013
+    display: Information & Functional Materials, 2026, 3(1), 3-7
+  number: 69
+- title: Bulk Passivation of Molybdenum Trioxide Enables Inverted Organic Photovoltaics with Significantly Enhanced Stability under Extreme Conditions
+  authors: Qianqian Qi, Jiaming Huang, Cenqi Yan, Jiayu Wang, Jiehao Fu, Kaifeng Jing, Guang Yang, Yakun He, Yufei Gong, Jie Lv, Xiaokang Sun, Xian He, Qiang Yang, Xiancheng Ren, Ke Zeng, Hanlin Hu, Hua Tang, Frédéric Laquai, Lei Meng, Yongfang Li, Gang Li, Pei Cheng
+  journal: Advanced Materials
+  year: 2026
+  volume: '38'
+  issue: '15'
+  page: e22299
+  doi: 10.1002/adma.202522299
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1002/adma.202522299
+    display: Advanced Materials, 2026, 38(15), e22299
+  number: 68
+- title: Defect Dynamics and Solution-Processed Interconnects in Perovskite-Organic Tandem Solar Cells
+  authors: Yingjie Hu, Qianyi Li, Kaifeng Jing, Jiangsheng Yu, Fuyi Zhou, Zhenhai Ai, You Chen, Yue Zhao, Yijia Zhang, Zhenyi Ni, Yang Bai, Gang Li, Guang Yang*
+  journal: Advanced Science
+  year: 2026
+  volume: '13'
+  issue: '12'
+  page: e19528
+  doi: 10.1002/advs.202519528
+  status: ''
+  corresponding: true
+  highlight: 0
+  link:
+    url: https://doi.org/10.1002/advs.202519528
+    display: Advanced Science, 2026, 13(12), e19528
+  number: 67
+- title: Improved Heterointerface Contact for Wide-Bandgap and Tandem Perovskite Solar Cells
+  authors: Hongsen Cui, Guang Li, Shun Zhou, Chen Wang, Xiangfeng Yang, Shaopeng Liao, Guoyi Chen, Shengjie Du, Feng Ye, Kailian Dong, Shuxin Wang, Gang Li, Hua-hua Fu, Guang Yang*, Weijun Ke, Guojia Fang
+  journal: Advanced Functional Materials
+  year: 2026
+  volume: '36'
+  issue: '30'
+  page: e22926
+  doi: 10.1002/adfm.202522926
+  status: ''
+  corresponding: true
+  highlight: 0
+  link:
+    url: https://doi.org/10.1002/adfm.202522926
+    display: Advanced Functional Materials, 2026, 36(30), e22926
+  number: 66
+- title: Unveiling the Myths of Co-Deposition of Hole Conductors and Perovskite Layers
+  authors: Xi Yang, Kaifeng Jing, Hengyu Zhang, Qianyi Li, Dongyang Li, Patrick W. K. Fong, Zhenyi Ni, Zi Jing Wong, Gang Li, Guang Yang*
+  journal: Small
+  year: 2026
+  volume: '22'
+  issue: '3'
+  page: e13227
+  doi: 10.1002/smll.202513227
+  status: ''
+  corresponding: true
+  highlight: 0
+  link:
+    url: https://doi.org/10.1002/smll.202513227
+    display: Small, 2026, 22(3), e13227
+  number: 65
+- title: Bidentate Anchoring Enables Concurrent Grain Orientation and Lattice Strain Mitigation in Wide-Bandgap Perovskites for High-Performance All-Perovskite Tandem Solar Cells
+  authors: Mingjing Jin, Chenpeng Xi, You Chen, Wenbin Yuan, Miao Zeng, Zhongliang Yan, Xueying Yang, Chuanyao Luo, Zhaojin Wang, Arui Huang, Xiaowei Xu, Chang Yan, Aung Ko Ko Kyaw, Jinhui Tong, Shi Chen, Wen-Hua Zhang, Zhengguo Xiao, Guang Yang*, Tom Wu, Yang Bai
+  journal: Advanced Materials
+  year: 2026
+  volume: '38'
+  issue: '4'
+  page: e13281
+  doi: 10.1002/adma.202513281
+  status: ''
+  corresponding: true
+  highlight: 0
+  link:
+    url: https://doi.org/10.1002/adma.202513281
+    display: Advanced Materials, 2026, 38(4), e13281
+  number: 64
+- title: 'Air-Processed Perovskite Solar Cells: Progress, Challenges, and Perspectives (Invited)'
+  authors: Zhicheng Guan, Binghan Li, Tingwei Ao, Zhifang Shi, Guang Yang*, Gang Li
+  journal: Progress In Electromagnetics Research
+  year: 2025
+  volume: '184'
+  issue: ''
+  page: 98-108
+  doi: 10.2528/pier25111808
+  status: ''
+  corresponding: true
+  highlight: 0
+  link:
+    url: https://doi.org/10.2528/pier25111808
+    display: Progress In Electromagnetics Research, 2025, 184, 98-108
+  number: 63
+- title: Towards efficient, scalable and stable perovskite/silicon tandem solar cells
+  authors: Guang Yang*, Chunyan Deng, Chongwen Li, Tao Zhu, Dachang Liu, Yang Bai, Qi Chen, Jinsong Huang, Gang Li
+  journal: Nature Photonics
+  year: 2025
+  volume: '19'
+  issue: '9'
+  page: 913-924
+  doi: 10.1038/s41566-025-01732-y
+  status: ''
+  corresponding: true
+  highlight: 0
+  link:
+    url: https://doi.org/10.1038/s41566-025-01732-y
+    display: Nature Photonics, 2025, 19(9), 913-924
+  number: 62
+- title: Reductive cation for scalable wide-bandgap perovskite solar cells in ambient air
+  authors: Guang Yang, Hangyu Gu, Jun Yin, Chengbin Fei, Zhifang Shi, Xiaoqiang Shi, Xingjian Ying, Jinsong Huang
+  journal: Nature Sustainability
+  year: 2025
+  volume: '8'
+  issue: '4'
+  page: 456-463
+  doi: 10.1038/s41893-025-01529-5
+  status: ''
+  corresponding: false
+  highlight: 1
+  link:
+    url: https://doi.org/10.1038/s41893-025-01529-5
+    display: Nature Sustainability, 2025, 8(4), 456-463
+  image: ns2025_fig.png
+  description: Reductive cation strategy enabling ambient-air, scalable blade-coating of wide-bandgap perovskite solar cells and minimodules with suppressed oxidation and high stability.
+  number: 61
+- title: Inorganic perovskite/organic tandem solar cells with 25.1% certified efficiency via bottom contact modulation
+  authors: Yu Han, Jiehao Fu, Zhiwei Ren, Jiangsheng Yu, Qiong Liang, Zhihang Xu, Xiyun Xie, Dongyang Li, Ruijie Ma, Menghua Cao, Yonggui Sun, Chen Yang, Jiaqi He, Xiaoming Chang, Kuan Liu, Patrick W. K. Fong, Jiaming Huang, Heng Liu, Zhike Liu, Dongfang Xu, Lei Cheng, Jiyao Zhang, Guang Yang, Xinhui Lu, Ye Zhu, Qidong Tai, Qianqian Lin, Hanlin Hu, Yang Yang, Gang Li
+  journal: Nature Energy
+  year: 2025
+  volume: '10'
+  issue: '4'
+  page: 513-525
+  doi: 10.1038/s41560-025-01742-8
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1038/s41560-025-01742-8
+    display: Nature Energy, 2025, 10(4), 513-525
+  number: 60
+- title: Tailoring Crystal Growth Regulation and Dual Passivation for Air-Processed Efficient Perovskite Solar Cells
+  authors: Qianyi Li, Dongyang Li, Zhiqi Li, Qiong Liang, Patrick W. K. Fong, Yu Han, Kuan Liu, Jiangsheng Yu, Peng Bai, Tao Zhu, Yang Bai, Guang Yang, Zhiwei Ren, Gang Li
+  journal: Advanced Science
+  year: 2025
+  volume: '12'
+  issue: '14'
+  page: '2407401'
+  doi: 10.1002/advs.202407401
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1002/advs.202407401
+    display: Advanced Science, 2025, 12(14), 2407401
+  number: 59
+- title: Advances in perovskite lasers
+  authors: Zhicheng Guan, Hengyu Zhang, Guang Yang*
+  journal: Journal of Semiconductors
+  year: 2025
+  volume: '46'
+  issue: '4'
+  page: '041401'
+  doi: 10.1088/1674-4926/24100029
+  status: ''
+  corresponding: true
+  highlight: 0
+  link:
+    url: https://doi.org/10.1088/1674-4926/24100029
+    display: Journal of Semiconductors, 2025, 46(4), 041401
+  number: 58
+- title: Suppressing non-radiative recombination for efficient and stable perovskite solar cells
+  authors: Jiahua Tao, Chunhu Zhao, Zhaojin Wang, You Chen, Lele Zang, Guang Yang, Yang Bai, Junhao Chu
+  journal: Energy & Environmental Science
+  year: 2025
+  volume: '18'
+  issue: '2'
+  page: 509-544
+  doi: 10.1039/d4ee02917h
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1039/d4ee02917h
+    display: Energy & Environmental Science, 2025, 18(2), 509-544
+  number: 57
+- title: Enhancing charge-emitting shallow traps in metal halide perovskites by >100 times by surface strain
+  authors: Ying Zhou, Hengkai Zhang, Yeming Xian, Zhifang Shi, Jean Noalick Aboa, Chengbin Fei, Guang Yang, Nengxu Li, Farida A. Selim, Yanfa Yan, Jinsong Huang
+  journal: Joule
+  year: 2025
+  volume: '9'
+  issue: '1'
+  page: '101772'
+  doi: 10.1016/j.joule.2024.10.004
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1016/j.joule.2024.10.004
+    display: Joule, 2025, 9(1), 101772
+  number: 56
+- title: Manipulating the crystallization kinetics of halide perovskites for large-area solar modules
+  authors: Zhaojin Wang, Xiao Duan, Jing Zhang, Wenbin Yuan, Dinghao Qu, You Chen, Lijuan He, Haoran Wang, Guang Yang, Wei Zhang, Yang Bai, Hui-Ming Cheng
+  journal: Communications Materials
+  year: 2024
+  volume: '5'
+  issue: '1'
+  page: '131'
+  doi: 10.1038/s43246-024-00566-5
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1038/s43246-024-00566-5
+    display: Communications Materials, 2024, 5(1), 131
+  number: 55
+- title: Strong-bonding hole-transport layers reduce ultraviolet degradation of perovskite solar cells
+  authors: Chengbin Fei, Anastasia Kuvayskaya, Xiaoqiang Shi, Mengru Wang, Zhifang Shi, Haoyang Jiao, Timothy J. Silverman, Michael Owen-Bellini, Yifan Dong, Yeming Xian, Rebecca Scheidt, Xiaoming Wang, Guang Yang, Hangyu Gu, Nengxu Li, Connor J. Dolan, Zhewen J. D. Deng, Deniz N. Cakan, David P. Fenning, Yanfa Yan, Matthew C. Beard, Laura T. Schelhas, Alan Sellinger, Jinsong Huang
+  journal: Science
+  year: 2024
+  volume: '384'
+  issue: '6700'
+  page: 1126-1134
+  doi: 10.1126/science.adi4531
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1126/science.adi4531
+    display: Science, 2024, 384(6700), 1126-1134
+  number: 54
+- title: Iodide manipulation using zinc additives for efficient perovskite solar minimodules
+  authors: Md Aslam Uddin, Prem Jyoti Singh Rana, Zhenyi Ni, Guang Yang, Mingze Li, Mengru Wang, Hangyu Gu, Hengkai Zhang, Benjia Dak Dou, Jinsong Huang
+  journal: Nature Communications
+  year: 2024
+  volume: '15'
+  issue: '1'
+  page: '1355'
+  doi: 10.1038/s41467-024-45649-6
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1038/s41467-024-45649-6
+    display: Nature Communications, 2024, 15(1), 1355
+  number: 53
+- title: Ammonium cations with high pKa in perovskite solar cells for improved high-temperature photostability
+  authors: Mengru Wang, Zhifang Shi, Chengbin Fei, Zhewen J. D. Deng, Guang Yang, Sean P. Dunfield, David P. Fenning, Jinsong Huang
+  journal: Nature Energy
+  year: 2023
+  volume: '8'
+  issue: '11'
+  page: 1229-1239
+  doi: 10.1038/s41560-023-01362-0
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1038/s41560-023-01362-0
+    display: Nature Energy, 2023, 8(11), 1229-1239
+  number: 52
+- title: Shunt mitigation toward efficient large-area perovskite-silicon tandem solar cells
+  authors: Guang Yang, Zhengshan J. Yu, Mengru Wang, Zhifang Shi, Zhenyi Ni, Haoyang Jiao, Chengbin Fei, Allen Wood, Abdulwahab Alasfour, Bo Chen, Zachary C. Holman, Jinsong Huang
+  journal: Cell Reports Physical Science
+  year: 2023
+  volume: '4'
+  issue: '10'
+  page: '101628'
+  doi: 10.1016/j.xcrp.2023.101628
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1016/j.xcrp.2023.101628
+    display: Cell Reports Physical Science, 2023, 4(10), 101628
+  number: 51
+- title: Design optimization of bifacial perovskite minimodules for improved efficiency and stability
+  authors: Hangyu Gu, Chengbin Fei, Guang Yang, Bo Chen, Md Aslam Uddin, Hengkai Zhang, Zhenyi Ni, Haoyang Jiao, Wenzhan Xu, Zijie Yan, Jinsong Huang
+  journal: Nature Energy
+  year: 2023
+  volume: '8'
+  issue: '7'
+  page: 675-684
+  doi: 10.1038/s41560-023-01254-3
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1038/s41560-023-01254-3
+    display: Nature Energy, 2023, 8(7), 675-684
+  number: 50
+- title: Suppressed phase segregation for triple-junction perovskite solar cells
+  authors: Zaiwei Wang, Lewei Zeng, Tong Zhu, Hao Chen, Bin Chen, Dominik J. Kubicki, Adam Balvanz, Chongwen Li, Aidan Maxwell, Esma Ugur, Roberto dos Reis, Matthew Cheng, Guang Yang, Biwas Subedi, Deying Luo, Juntao Hu, Junke Wang, Sam Teale, Suhas Mahesh, Sasa Wang, Shuangyan Hu, Eui Dae Jung, Mingyang Wei, So Min Park, Luke Grater, Erkan Aydin, Zhaoning Song, Nikolas J. Podraza, Zheng-Hong Lu, Jinsong Huang, Vinayak P. Dravid, Stefaan De Wolf, Yanfa Yan, Michael Grätzel, Merx G. Kanatzidis, Edward H. Sargent
+  journal: Nature
+  year: 2023
+  volume: '618'
+  issue: '7963'
+  page: 74-79
+  doi: 10.1038/s41586-023-06006-7
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1038/s41586-023-06006-7
+    display: Nature, 2023, 618(7963), 74-79
+  number: 49
+- title: Recycling Silicon Bottom Cells from End-of-Life Perovskite–Silicon Tandem Solar Cells
+  authors: Guang Yang, Mengru Wang, Chengbin Fei, Hangyu Gu, Zhengshan J. Yu, Abdulwahab Alasfour, Zachary C. Holman, Jinsong Huang
+  journal: ACS Energy Letters
+  year: 2023
+  volume: '8'
+  issue: '3'
+  page: 1639-1644
+  doi: 10.1021/acsenergylett.3c00123
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1021/acsenergylett.3c00123
+    display: ACS Energy Letters, 2023, 8(3), 1639-1644
+  number: 48
+- title: Solution-Processed Ternary Tin (II) Alloy as Hole-Transport Layer of Sn–Pb Perovskite Solar Cells for Enhanced Efficiency and Stability
+  authors: Zhenhua Yu, Jiantao Wang, Bo Chen, Md Aslam Uddin, Zhenyi Ni, Guang Yang, Jinsong Huang
+  journal: Advanced Materials
+  year: 2022
+  volume: '34'
+  issue: '49'
+  page: '2205769'
+  doi: 10.1002/adma.202205769
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1002/adma.202205769
+    display: Advanced Materials, 2022, 34(49), 2205769
+  number: 47
+- title: Carbazole-Based Hole Transport Polymer for Methylammonium-Free Tin–Lead Perovskite Solar Cells with Enhanced Efficiency and Stability
+  authors: Jiantao Wang, Zhenhua Yu, Daniel D. Astridge, Zhenyi Ni, Liang Zhao, Bo Chen, Mengru Wang, Ying Zhou, Guang Yang, Xuezeng Dai, Alan Sellinger, Jinsong Huang
+  journal: ACS Energy Letters
+  year: 2022
+  volume: '7'
+  issue: '10'
+  page: 3353-3361
+  doi: 10.1021/acsenergylett.2c01578
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1021/acsenergylett.2c01578
+    display: ACS Energy Letters, 2022, 7(10), 3353-3361
+  number: 46
+- title: Excess PbI2 Management via Multimode Supramolecular Complex Engineering Enables High-Performance Perovskite Solar Cells
+  authors: Hengkai Zhang, Wei Yu, Junxue Guo, Chao Xu, Zhiwei Ren, Kuan Liu, Guang Yang, Minchao Qin, Jiaming Huang, Zhiliang Chen, Qiong Liang, Dong Shen, Zehan Wu, Yaokang Zhang, Hrisheekesh Thachoth Chandran, Jianhua Hao, Ye Zhu, Chun-sing Lee, Xinhui Lu, Zijian Zheng, Jinsong Huang, Gang Li
+  journal: Advanced Energy Materials
+  year: 2022
+  volume: '12'
+  issue: '35'
+  page: '2201663'
+  doi: 10.1002/aenm.202201663
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1002/aenm.202201663
+    display: Advanced Energy Materials, 2022, 12(35), 2201663
+  number: 45
+- title: Enhanced efficiency and stability of triple-cation perovskite solar cells with CsPbI x Br 3 − x QDs “surface patches”
+  authors: Guang Yang, Hengkai Zhang, Siqi Li, Zhiwei Ren, Guojia Fang, Dangyuan Lei, Gang Li
+  journal: SmartMat
+  year: 2022
+  volume: '3'
+  issue: '3'
+  page: 513-521
+  doi: 10.1002/smm2.1087
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1002/smm2.1087
+    display: SmartMat, 2022, 3(3), 513-521
+  number: 44
+- title: Defect engineering in wide-bandgap perovskites for efficient perovskite–silicon tandem solar cells
+  authors: Guang Yang, Zhenyi Ni, Zhengshan J. Yu, Bryon W. Larson, Zhenhua Yu, Bo Chen, Abdulwahab Alasfour, Xun Xiao, Joseph M. Luther, Zachary C. Holman, Jinsong Huang
+  journal: Nature Photonics
+  year: 2022
+  volume: '16'
+  issue: '8'
+  page: 588-594
+  doi: 10.1038/s41566-022-01033-8
+  status: ''
+  corresponding: false
+  highlight: 1
+  link:
+    url: https://doi.org/10.1038/s41566-022-01033-8
+    display: Nature Photonics, 2022, 16(8), 588-594
+  image: np2022_fig.png
+  description: Defect engineering in wide-bandgap perovskites suppressing phase segregation and non-radiative recombination for efficient monolithic perovskite–silicon tandem solar cells.
+  number: 43
+- title: Pathways to High Efficiency Perovskite Monolithic Solar Modules
+  authors: Xuezeng Dai, Shangshang Chen, Yehao Deng, Allen Wood, Guang Yang, Chengbin Fei, Jinsong Huang
+  journal: PRX Energy
+  year: 2022
+  volume: '1'
+  issue: '1'
+  page: '013004'
+  doi: 10.1103/prxenergy.1.013004
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1103/prxenergy.1.013004
+    display: PRX Energy, 2022, 1(1), 013004
+  number: 42
+- title: Gradient Doping in Sn–Pb Perovskites by Barium Ions for Efficient Single-Junction and Tandem Solar Cells
+  authors: Zhenhua Yu, Xihan Chen, Steven P. Harvey, Zhenyi Ni, Bo Chen, Shangshang Chen, Canglang Yao, Xun Xiao, Shuang Xu, Guang Yang, Yanfa Yan, Joseph J. Berry, Matthew C. Beard, Jinsong Huang
+  journal: Advanced Materials
+  year: 2022
+  volume: '34'
+  issue: '16'
+  page: '2110351'
+  doi: 10.1002/adma.202110351
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1002/adma.202110351
+    display: Advanced Materials, 2022, 34(16), 2110351
+  number: 41
+- title: Evolution of defects during the degradation of metal halide perovskite solar cells under reverse bias and illumination
+  authors: Zhenyi Ni, Haoyang Jiao, Chengbin Fei, Hangyu Gu, Shuang Xu, Zhenhua Yu, Guang Yang, Yehao Deng, Qi Jiang, Ye Liu, Yanfa Yan, Jinsong Huang
+  journal: Nature Energy
+  year: 2022
+  volume: '7'
+  issue: '1'
+  page: 65-73
+  doi: 10.1038/s41560-021-00949-9
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1038/s41560-021-00949-9
+    display: Nature Energy, 2022, 7(1), 65-73
+  number: 40
+- title: Lead-adsorbing ionogel-based encapsulation for impact-resistant, stable, and lead-safe perovskite modules
+  authors: Xun Xiao, Meixiang Wang, Shangshang Chen, Yihang Zhang, Hangyu Gu, Yehao Deng, Guang Yang, Chengbin Fei, Bo Chen, Yuze Lin, Michael D. Dickey, Jinsong Huang
+  journal: Science Advances
+  year: 2021
+  volume: '7'
+  issue: '44'
+  page: eabi8249
+  doi: 10.1126/sciadv.abi8249
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1126/sciadv.abi8249
+    display: Science Advances, 2021, 7(44), eabi8249
+  number: 39
+- title: Stable and low-photovoltage-loss perovskite solar cells by multifunctional passivation
+  authors: Guang Yang, Zhiwei Ren, Kuan Liu, Minchao Qin, Wanyuan Deng, Hengkai Zhang, Haibing Wang, Jiwei Liang, Feihong Ye, Qiong Liang, Hang Yin, Yuxuan Chen, Yuanlin Zhuang, Siqi Li, Bowei Gao, Jianbo Wang, Tingting Shi, Xin Wang, Xinhui Lu, Hongbin Wu, Jianhui Hou, Dangyuan Lei, Shu Kong So, Yang Yang, Guojia Fang, Gang Li
+  journal: Nature Photonics
+  year: 2021
+  volume: '15'
+  issue: '9'
+  page: 681-689
+  doi: 10.1038/s41566-021-00829-4
+  status: ''
+  corresponding: false
+  highlight: 1
+  link:
+    url: https://doi.org/10.1038/s41566-021-00829-4
+    display: Nature Photonics, 2021, 15(9), 681-689
+  image: np2021_fig.jpg
+  description: Multifunctional passivation strategy achieving ultra-low photovoltage loss and enhanced operational stability in perovskite solar cells.
+  number: 38
+- title: Blade-Coated Perovskites on Textured Silicon for 26%-Efficient Monolithic Perovskite/Silicon Tandem Solar Cells
+  authors: Bo Chen, Zhengshan J. Yu, Salman Manzoor, Shen Wang, William Weigand, Zhenhua Yu, Guang Yang, Zhenyi Ni, Xuezeng Dai, Zachary C. Holman, Jinsong Huang
+  journal: Joule
+  year: 2020
+  volume: '4'
+  issue: '4'
+  page: 850-864
+  doi: 10.1016/j.joule.2020.01.008
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1016/j.joule.2020.01.008
+    display: Joule, 2020, 4(4), 850-864
+  number: 37
+- title: Reconfiguration of Interfacial and Bulk Energy Band Structure for High-Performance Organic and Thermal–Stability Enhanced Perovskite Solar Cells
+  authors: Yaxiong Guo, Hongwei Lei, Changlei Wang, Junjie Ma, Cong Chen, Xiaolu Zheng, Guang Yang, Liangbin Xiong, Zuojun Tan
+  journal: Solar RRL
+  year: 2020
+  volume: '4'
+  issue: '4'
+  page: '1900482'
+  doi: 10.1002/solr.201900482
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1002/solr.201900482
+    display: Solar RRL, 2020, 4(4), 1900482
+  number: 36
+- title: Stabilizer-assisted growth of formamdinium-based perovskites for highly efficient and stable planar solar cells with over 22% efficiency
+  authors: Guang Yang, Hengkai Zhang, Gang Li, Guojia Fang
+  journal: Nano Energy
+  year: 2019
+  volume: '63'
+  issue: ''
+  page: '103835'
+  doi: 10.1016/j.nanoen.2019.06.031
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1016/j.nanoen.2019.06.031
+    display: Nano Energy, 2019, 63, 103835
+  number: 35
+- title: Achieving a high open-circuit voltage in inverted wide-bandgap perovskite solar cells with a graded perovskite homojunction
+  authors: Cong Chen, Zhaoning Song, Chuanxiao Xiao, Dewei Zhao, Niraj Shrestha, Chongwen Li, Guang Yang, Fang Yao, Xiaolu Zheng, Randy J. Ellingson, Chun-Sheng Jiang, Mowafak Al-Jassim, Kai Zhu, Guojia Fang, Yanfa Yan
+  journal: Nano Energy
+  year: 2019
+  volume: '61'
+  issue: ''
+  page: 141-147
+  doi: 10.1016/j.nanoen.2019.04.069
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1016/j.nanoen.2019.04.069
+    display: Nano Energy, 2019, 61, 141-147
+  number: 34
+- title: Vacuum-free fabrication of high-performance semitransparent perovskite solar cells via e-glue assisted lamination process
+  authors: Hengkai Zhang, Yaokang Zhang, Guang Yang, Zhiwei Ren, Wei Yu, Dong Shen, Chun-Shing Lee, Zijian Zheng, Gang Li
+  journal: Science China Chemistry
+  year: 2019
+  volume: '62'
+  issue: '7'
+  page: 875-882
+  doi: 10.1007/s11426-019-9481-3
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1007/s11426-019-9481-3
+    display: Science China Chemistry, 2019, 62(7), 875-882
+  number: 33
+- title: Achieving High Open-Circuit Voltage on Planar Perovskite Solar Cells via Chlorine-Doped Tin Oxide Electron Transport Layers
+  authors: Jiwei Liang, Zhiliang Chen, Guang Yang, Haibing Wang, Feihong Ye, Chen Tao, Guojia Fang
+  journal: ACS Applied Materials & Interfaces
+  year: 2019
+  volume: '11'
+  issue: '26'
+  page: 23152-23159
+  doi: 10.1021/acsami.9b03873
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1021/acsami.9b03873
+    display: ACS Applied Materials & Interfaces, 2019, 11(26), 23152-23159
+  number: 32
+- title: Manipulating the Mixed-Perovskite Crystallization Pathway Unveiled by In Situ GIWAXS
+  authors: Minchao Qin, Kinfai Tse, Tsz-Ki Lau, Yuhao Li, Chun-Jen Su, Guang Yang, Jiehuan Chen, Junyi Zhu, U-Ser Jeng, Gang Li, Hongzheng Chen, Xinhui Lu
+  journal: Advanced Materials
+  year: 2019
+  volume: '31'
+  issue: '25'
+  page: '1901284'
+  doi: 10.1002/adma.201901284
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1002/adma.201901284
+    display: Advanced Materials, 2019, 31(25), 1901284
+  number: 31
+- title: Potassium-intercalated rubrene as a dual-functional passivation agent for high efficiency perovskite solar cells
+  authors: Pingli Qin, Jiliang Zhang, Guang Yang, Xueli Yu, Gang Li
+  journal: Journal of Materials Chemistry A
+  year: 2019
+  volume: '7'
+  issue: '4'
+  page: 1824-1834
+  doi: 10.1039/c8ta09026b
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1039/c8ta09026b
+    display: Journal of Materials Chemistry A, 2019, 7(4), 1824-1834
+  number: 30
+- title: A Lewis Base-Assisted Passivation Strategy Towards Highly Efficient and Stable Perovskite Solar Cells
+  authors: Guang Yang, Pingli Qin, Guojia Fang, Gang Li
+  journal: Solar RRL
+  year: 2018
+  volume: '2'
+  issue: '8'
+  page: '1800055'
+  doi: 10.1002/solr.201800055
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1002/solr.201800055
+    display: Solar RRL, 2018, 2(8), 1800055
+  number: 29
+- title: Review on the Application of SnO2 in Perovskite Solar Cells
+  authors: Liangbin Xiong, Yaxiong Guo, Jian Wen, Hongri Liu, Guang Yang, Pingli Qin, Guojia Fang
+  journal: Advanced Functional Materials
+  year: 2018
+  volume: '28'
+  issue: '35'
+  page: '1802757'
+  doi: 10.1002/adfm.201802757
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1002/adfm.201802757
+    display: Advanced Functional Materials, 2018, 28(35), 1802757
+  number: 28
+- title: Tin oxide (SnO2) as effective electron selective layer material in hybrid organic–inorganic metal halide perovskite solar cells
+  authors: Guang Yang, Pingli Qin, Guojia Fang, Gang Li
+  journal: Journal of Energy Chemistry
+  year: 2018
+  volume: '27'
+  issue: '4'
+  page: 962-970
+  doi: 10.1016/j.jechem.2018.03.018
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1016/j.jechem.2018.03.018
+    display: Journal of Energy Chemistry, 2018, 27(4), 962-970
+  number: 27
+- title: Effective Carrier-Concentration Tuning of SnO2 Quantum Dot Electron-Selective Layers for High-Performance Planar Perovskite Solar Cells
+  authors: Guang Yang, Cong Chen, Fang Yao, Zhiliang Chen, Qi Zhang, Xiaolu Zheng, Junjie Ma, Hongwei Lei, Pingli Qin, Liangbin Xiong, Weijun Ke, Gang Li, Yanfa Yan, Guojia Fang
+  journal: Advanced Materials
+  year: 2018
+  volume: '30'
+  issue: '14'
+  page: '1706023'
+  doi: 10.1002/adma.201706023
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1002/adma.201706023
+    display: Advanced Materials, 2018, 30(14), 1706023
+  number: 26
+- title: Room-temperature processed tin oxide thin film as effective hole blocking layer for planar perovskite solar cells
+  authors: Hong Tao, Zhibin Ma, Guang Yang, Haoning Wang, Hao Long, Hongyang Zhao, Pingli Qin, Guojia Fang
+  journal: Applied Surface Science
+  year: 2018
+  volume: '434'
+  issue: ''
+  page: 1336-1343
+  doi: 10.1016/j.apsusc.2017.11.161
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1016/j.apsusc.2017.11.161
+    display: Applied Surface Science, 2018, 434, 1336-1343
+  number: 25
+- title: Stable and Efficient Organo-Metal Halide Hybrid Perovskite Solar Cells via π-Conjugated Lewis Base Polymer Induced Trap Passivation and Charge Extraction
+  authors: Ping-Li Qin, Guang Yang, Zhi-wei Ren, Sin Hang Cheung, Shu Kong So, Li Chen, Jianhua Hao, Jianhui Hou, Gang Li
+  journal: Advanced Materials
+  year: 2018
+  volume: '30'
+  issue: '12'
+  page: '1706126'
+  doi: 10.1002/adma.201706126
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1002/adma.201706126
+    display: Advanced Materials, 2018, 30(12), 1706126
+  number: 24
+- title: Fully High-Temperature-Processed SnO2 as Blocking Layer and Scaffold for Efficient, Stable, and Hysteresis-Free Mesoporous Perovskite Solar Cells
+  authors: Liangbin Xiong, Minchao Qin, Cong Chen, Jian Wen, Guang Yang, Yaxiong Guo, Junjie Ma, Qi Zhang, Pingli Qin, Songzhan Li, Guojia Fang
+  journal: Advanced Functional Materials
+  year: 2018
+  volume: '28'
+  issue: '10'
+  page: '1706276'
+  doi: 10.1002/adfm.201706276
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1002/adfm.201706276
+    display: Advanced Functional Materials, 2018, 28(10), 1706276
+  number: 23
+- title: Highly Efficient and Stable Planar Perovskite Solar Cells With Large-Scale Manufacture of E-Beam Evaporated SnO2 Toward Commercialization
+  authors: Junjie Ma, Xiaolu Zheng, Hongwei Lei, Weijun Ke, Cong Chen, Zhiliang Chen, Guang Yang, Guojia Fang
+  journal: Solar RRL
+  year: 2017
+  volume: '1'
+  issue: '10'
+  page: '1700118'
+  doi: 10.1002/solr.201700118
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1002/solr.201700118
+    display: Solar RRL, 2017, 1(10), 1700118
+  number: 22
+- title: MgO Nanoparticle Modified Anode for Highly Efficient SnO2 -Based Planar Perovskite Solar Cells
+  authors: Junjie Ma, Guang Yang, Minchao Qin, Xiaolu Zheng, Hongwei Lei, Cong Chen, Zhiliang Chen, Yaxiong Guo, Hongwei Han, Xingzhong Zhao, Guojia Fang
+  journal: Advanced Science
+  year: 2017
+  volume: '4'
+  issue: '9'
+  page: '1700031'
+  doi: 10.1002/advs.201700031
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1002/advs.201700031
+    display: Advanced Science, 2017, 4(9), 1700031
+  number: 21
+- title: High-Performance Rigid and Flexible Perovskite Solar Cells with Low-Temperature Solution-Processable Binary Metal Oxide Hole-Transporting Materials
+  authors: Ping-Li Qin, Qin He, Cong Chen, Xiao-Lu Zheng, Guang Yang, Hong Tao, Liang-Bin Xiong, Lun Xiong, Gang Li, Guo-Jia Fang
+  journal: Solar RRL
+  year: 2017
+  volume: '1'
+  issue: '8'
+  page: '1700058'
+  doi: 10.1002/solr.201700058
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1002/solr.201700058
+    display: Solar RRL, 2017, 1(8), 1700058
+  number: 20
+- title: Enhancing efficiency and stability of perovskite solar cells via a high mobility p-type PbS buffer layer
+  authors: Xiaolu Zheng, Hongwei Lei, Guang Yang, Weijun Ke, Zhiliang Chen, Cong Chen, Junjie Ma, Quanbing Guo, Fang Yao, Qi Zhang, Hongxing Xu, Guojia Fang
+  journal: Nano Energy
+  year: 2017
+  volume: '38'
+  issue: ''
+  page: 1-11
+  doi: 10.1016/j.nanoen.2017.05.040
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1016/j.nanoen.2017.05.040
+    display: Nano Energy, 2017, 38, 1-11
+  number: 19
+- title: Incorporation of High-Mobility and Room-Temperature-Deposited CuxS as a Hole Transport Layer for Efficient and Stable Organo-Lead Halide Perovskite Solar Cells
+  authors: Hongwei Lei, Guang Yang, Xiaolu Zheng, Zhi-Guo Zhang, Cong Chen, Junjie Ma, Yaxiong Guo, Zhiliang Chen, Pingli Qin, Yongfang Li, Guojia Fang
+  journal: Solar RRL
+  year: 2017
+  volume: '1'
+  issue: '6'
+  page: '1700038'
+  doi: 10.1002/solr.201700038
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1002/solr.201700038
+    display: Solar RRL, 2017, 1(6), 1700038
+  number: 18
+- title: 'Bulk heterojunction perovskite solar cells based on room temperature deposited hole-blocking layer: Suppressed hysteresis and flexible photovoltaic application'
+  authors: Zhiliang Chen, Guang Yang, Xiaolu Zheng, Hongwei Lei, Cong Chen, Junjie Ma, Hao Wang, Guojia Fang
+  journal: Journal of Power Sources
+  year: 2017
+  volume: '351'
+  issue: ''
+  page: 123-129
+  doi: 10.1016/j.jpowsour.2017.03.087
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1016/j.jpowsour.2017.03.087
+    display: Journal of Power Sources, 2017, 351, 123-129
+  number: 17
+- title: Self-powered narrowband p -NiO/ n -ZnO nanowire ultraviolet photodetector with interface modification of Al2O3
+  authors: Zhao Chen, Borui Li, Xiaoming Mo, Songzhan Li, Jian Wen, Hongwei Lei, Ziqiang Zhu, Guang Yang, Pengbin Gui, Fang Yao, Guojia Fang
+  journal: Applied Physics Letters
+  year: 2017
+  volume: '110'
+  issue: '12'
+  page: '123504'
+  doi: 10.1063/1.4978765
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1063/1.4978765
+    display: Applied Physics Letters, 2017, 110(12), 123504
+  number: 16
+- title: Octamethyl-substituted Pd(II) phthalocyanine with long carrier lifetime as a dopant-free hole selective material for performance enhancement of perovskite solar cells
+  authors: Xiaolu Zheng, Yulong Wang, Jiahua Hu, Guang Yang, Zhen Guo, Jianlong Xia, Zongxiang Xu, Guojia Fang
+  journal: Journal of Materials Chemistry A
+  year: 2017
+  volume: '5'
+  issue: '46'
+  page: 24416-24424
+  doi: 10.1039/c7ta07216c
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1039/c7ta07216c
+    display: Journal of Materials Chemistry A, 2017, 5(46), 24416-24424
+  number: 15
+- title: Surface treatment via Li-bis-(trifluoromethanesulfonyl) imide to eliminate the hysteresis and enhance the efficiency of inverted perovskite solar cells
+  authors: Cong Chen, Guang Yang, Junjie Ma, Xiaolu Zheng, Zhiliang Chen, Qi Zhang, Guojia Fang
+  journal: Journal of Materials Chemistry C
+  year: 2017
+  volume: '5'
+  issue: '39'
+  page: 10280-10287
+  doi: 10.1039/c7tc03984k
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1039/c7tc03984k
+    display: Journal of Materials Chemistry C, 2017, 5(39), 10280-10287
+  number: 14
+- title: Single phase, high hole mobility Cu2O films as an efficient and robust hole transporting layer for organic solar cells
+  authors: Yaxiong Guo, Hongwei Lei, Liangbin Xiong, Borui Li, Zhao Chen, Jian Wen, Guang Yang, Gang Li, Guojia Fang
+  journal: Journal of Materials Chemistry A
+  year: 2017
+  volume: '5'
+  issue: '22'
+  page: 11055-11062
+  doi: 10.1039/c7ta01628j
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1039/c7ta01628j
+    display: Journal of Materials Chemistry A, 2017, 5(22), 11055-11062
+  number: 13
+- title: 'Interface engineering in planar perovskite solar cells: energy level alignment, perovskite morphology control and high performance achievement'
+  authors: Guang Yang, Changlei Wang, Hongwei Lei, Xiaolu Zheng, Pingli Qin, Liangbin Xiong, Xingzhong Zhao, Yanfa Yan, Guojia Fang
+  journal: Journal of Materials Chemistry A
+  year: 2017
+  volume: '5'
+  issue: '4'
+  page: 1658-1666
+  doi: 10.1039/c6ta08783c
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1039/c6ta08783c
+    display: Journal of Materials Chemistry A, 2017, 5(4), 1658-1666
+  number: 12
+- title: Reducing Hysteresis and Enhancing Performance of Perovskite Solar Cells Using Low-Temperature Processed Y-Doped SnO2 Nanosheets as Electron Selective Layers
+  authors: Guang Yang, Hongwei Lei, Hong Tao, Xiaolu Zheng, Junjie Ma, Qin Liu, Weijun Ke, Zhiliang Chen, Liangbin Xiong, Pingli Qin, Zhao Chen, Minchao Qin, Xinhui Lu, Yanfa Yan, Guojia Fang
+  journal: Small
+  year: 2017
+  volume: '13'
+  issue: '2'
+  page: '1601769'
+  doi: 10.1002/smll.201601769
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1002/smll.201601769
+    display: Small, 2017, 13(2), 1601769
+  number: 11
+- title: A facile molecularly engineered copper (II) phthalocyanine as hole transport material for planar perovskite solar cells with enhanced performance and stability
+  authors: Guang Yang, Yu-Long Wang, Jia-Ju Xu, Hong-Wei Lei, Cong Chen, Hai-Quan Shan, Xiao-Yuan Liu, Zong-Xiang Xu, Guo-Jia Fang
+  journal: Nano Energy
+  year: 2017
+  volume: '31'
+  issue: ''
+  page: 322-330
+  doi: 10.1016/j.nanoen.2016.11.039
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1016/j.nanoen.2016.11.039
+    display: Nano Energy, 2017, 31, 322-330
+  number: 10
+- title: Enhanced Stability of Perovskite Solar Cells with Low-Temperature Hydrothermally Grown SnO2 Electron Transport Layers
+  authors: Qin Liu, Min-Chao Qin, Wei-Jun Ke, Xiao-Lu Zheng, Zhao Chen, Ping-Li Qin, Liang-Bin Xiong, Hong-Wei Lei, Jia-Wei Wan, Jian Wen, Guang Yang, Jun-Jie Ma, Zhen-Yu Zhang, Guo-Jia Fang
+  journal: Advanced Functional Materials
+  year: 2016
+  volume: '26'
+  issue: '33'
+  page: 6069-6075
+  doi: 10.1002/adfm.201600910
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1002/adfm.201600910
+    display: Advanced Functional Materials, 2016, 26(33), 6069-6075
+  number: 9
+- title: 'Copper-Doped Chromium Oxide Hole-Transporting Layer for Perovskite Solar Cells: Interface Engineering and Performance Improvement'
+  authors: Ping-Li Qin, Hong-Wei Lei, Xiao-Lu Zheng, Qin Liu, Hong Tao, Guang Yang, Wei-Jun Ke, Liang-Bin Xiong, Ming-Chao Qin, Xing-Zhong Zhao, Guo-Jia Fang
+  journal: Advanced Materials Interfaces
+  year: 2016
+  volume: '3'
+  issue: '14'
+  page: '1500799'
+  doi: 10.1002/admi.201500799
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1002/admi.201500799
+    display: Advanced Materials Interfaces, 2016, 3(14), 1500799
+  number: 8
+- title: Perovskite Solar Cells Based on Low-Temperature Processed Indium Oxide Electron Selective Layers
+  authors: Minchao Qin, Junjie Ma, Weijun Ke, Pingli Qin, Hongwei Lei, Hong Tao, Xiaolu Zheng, Liangbin Xiong, Qin Liu, Zhiliang Chen, Junzheng Lu, Guang Yang, Guojia Fang
+  journal: ACS Applied Materials & Interfaces
+  year: 2016
+  volume: '8'
+  issue: '13'
+  page: 8460-8466
+  doi: 10.1021/acsami.5b12849
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1021/acsami.5b12849
+    display: ACS Applied Materials & Interfaces, 2016, 8(13), 8460-8466
+  number: 7
+- title: Efficient planar Sb2S3 solar cells using a low-temperature solution-processed tin oxide electron conductor
+  authors: Hongwei Lei, Guang Yang, Yaxiong Guo, Liangbin Xiong, Pingli Qin, Xin Dai, Xiaolu Zheng, Weijun Ke, Hong Tao, Zhao Chen, Borui Li, Guojia Fang
+  journal: Physical Chemistry Chemical Physics
+  year: 2016
+  volume: '18'
+  issue: '24'
+  page: 16436-16443
+  doi: 10.1039/c6cp02072k
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1039/c6cp02072k
+    display: Physical Chemistry Chemical Physics, 2016, 18(24), 16436-16443
+  number: 6
+- title: 'Performance enhancement of high temperature SnO2 -based planar perovskite solar cells: electrical characterization and understanding of the mechanism'
+  authors: Liangbin Xiong, Minchao Qin, Guang Yang, Yaxiong Guo, Hongwei Lei, Qin Liu, Weijun Ke, Hong Tao, Pingli Qin, Songzhan Li, Huaqing Yu, Guojia Fang
+  journal: Journal of Materials Chemistry A
+  year: 2016
+  volume: '4'
+  issue: '21'
+  page: 8374-8383
+  doi: 10.1039/c6ta01839d
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1039/c6ta01839d
+    display: Journal of Materials Chemistry A, 2016, 4(21), 8374-8383
+  number: 5
+- title: Recent progress in electron transport layers for efficient perovskite solar cells
+  authors: Guang Yang, Hong Tao, Pingli Qin, Weijun Ke, Guojia Fang
+  journal: Journal of Materials Chemistry A
+  year: 2016
+  volume: '4'
+  issue: '11'
+  page: 3970-3990
+  doi: 10.1039/c5ta09011c
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1039/c5ta09011c
+    display: Journal of Materials Chemistry A, 2016, 4(11), 3970-3990
+  number: 4
+- title: Perovskite solar cell based on network nanoporous layer consisted of TiO2 nanowires and its interface optimization
+  authors: Hong Tao, Weijun Ke, Jing Wang, Qin Liu, Jiawei Wan, Guang Yang, Guojia Fang
+  journal: Journal of Power Sources
+  year: 2015
+  volume: '290'
+  issue: ''
+  page: 144-152
+  doi: 10.1016/j.jpowsour.2015.05.007
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1016/j.jpowsour.2015.05.007
+    display: Journal of Power Sources, 2015, 290, 144-152
+  number: 3
+- title: Low-Temperature Solution-Processed Tin Oxide as an Alternative Electron Transporting Layer for Efficient Perovskite Solar Cells
+  authors: Weijun Ke, Guojia Fang, Qin Liu, Liangbin Xiong, Pingli Qin, Hong Tao, Jing Wang, Hongwei Lei, Borui Li, Jiawei Wan, Guang Yang, Yanfa Yan
+  journal: Journal of the American Chemical Society
+  year: 2015
+  volume: '137'
+  issue: '21'
+  page: 6730-6733
+  doi: 10.1021/jacs.5b01994
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1021/jacs.5b01994
+    display: Journal of the American Chemical Society, 2015, 137(21), 6730-6733
+  number: 2
+- title: Efficient hole-blocking layer-free planar halide perovskite thin-film solar cells
+  authors: Weijun Ke, Guojia Fang, Jiawei Wan, Hong Tao, Qin Liu, Liangbin Xiong, Pingli Qin, Jing Wang, Hongwei Lei, Guang Yang, Minchao Qin, Xingzhong Zhao, Yanfa Yan
+  journal: Nature Communications
+  year: 2015
+  volume: '6'
+  issue: '1'
+  page: '6700'
+  doi: 10.1038/ncomms7700
+  status: ''
+  corresponding: false
+  highlight: 0
+  link:
+    url: https://doi.org/10.1038/ncomms7700
+    display: Nature Communications, 2015, 6(1), 6700
+  number: 1

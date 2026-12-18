@@ -1,0 +1,37 @@
+# Core research directions of YANG Lab@PolyU
+
+- title: Perovskite-Based Tandem Solar Cells
+  summary: >
+    Designing high-efficiency, operationally stable multi-junction photovoltaics—including Perovskite–Silicon, All-Perovskite, and Perovskite–OPV tandem architectures—through bandgap engineering, interface passivation, and phase-segregation suppression.
+  tags:
+    - Perovskite–Silicon
+    - All-Perovskite
+    - Perovskite–OPV
+  image: pubpic/np2022_fig.png
+
+- title: High-Throughput Scalable Module Manufacturing
+  summary: >
+    Developing ambient-air compatible, blade-coating and printing processes for large-area perovskite single-junction and tandem solar modules aimed at real-world commercialization and manufacturability.
+  tags:
+    - Ambient-Air Processing
+    - Scalable Modules
+    - Tandem Modules
+  image: pubpic/ns2025_fig.png
+
+- title: Optoelectronic Device Physics & Characterization
+  summary: >
+    Investigating defect dynamics, non-radiative recombination, ion migration, reverse-bias degradation, and carrier transport in perovskite solar cells, LEDs, and photodetectors via advanced spectroscopic and electrical characterization.
+  tags:
+    - Defect Physics
+    - Interface Passivation
+    - LEDs & Photodetectors
+  image: pubpic/np2021_fig.jpg
+
+- title: Solar-Driven Energy & Water Applications
+  summary: >
+    Translating high-efficiency photovoltaics into integrated sustainability technologies, including floating solar desalination systems and solar-driven hydrogen generation.
+  tags:
+    - Floating Solar Desalination
+    - Solar Hydrogen Generation
+    - Sustainability
+  image: slider/home_solar.jpg

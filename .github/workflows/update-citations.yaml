@@ -1,0 +1,45 @@
+name: Refresh citations manually
+
+on:
+  workflow_dispatch:
+    inputs:
+      refresh_all:
+        description: "Re-fetch all DOIs from CrossRef (ignore cache)"
+        required: false
+        default: true
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  refresh-citations:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+          cache: "pip"
+          cache-dependency-path: "_cite/requirements.txt"
+
+      - name: Install citation dependencies
+        run: python -m pip install --upgrade -r _cite/requirements.txt
+
+      - name: Run cite.py
+        run: |
+          if [ "${{ inputs.refresh_all }}" = "true" ]; then
+            python _cite/cite.py --refresh
+          else
+            python _cite/cite.py
+          fi
+
+      - name: Commit updated _data/publist.yml
+        uses: stefanzweifel/git-auto-commit-action@v7
+        with:
+          file_pattern: _data/publist.yml
+          commit_message: "chore(citations): refresh _data/publist.yml metadata"

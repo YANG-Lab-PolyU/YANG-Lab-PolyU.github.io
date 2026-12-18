@@ -1,0 +1,14 @@
+<div class="news-panel">
+  <h2 class="news-panel-title">Latest News</h2>
+  <ul class="news-sidebar-list">
+    {% for article in site.data.news limit:8 %}
+    <li class="news-sidebar-item">
+      <span class="news-date">{{ article.date }}</span>
+      <div class="news-headline">{{ article.headline | markdownify }}</div>
+    </li>
+    {% endfor %}
+  </ul>
+  <p class="news-more">
+    <a href="{{ '/news/' | relative_url }}">View all {{ site.data.news | size }} news items &rarr;</a>
+  </p>
+</div>

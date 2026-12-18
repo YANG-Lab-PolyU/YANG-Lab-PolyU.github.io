@@ -1,0 +1,21 @@
+---
+title: "News — YANG Lab@PolyU"
+layout: textlay
+excerpt: "Latest news, awards, grants, accepted papers, and new members of YANG Lab@PolyU."
+permalink: /news/
+---
+
+<h1>News &amp; Announcements</h1>
+
+<p class="page-lead">
+  Group milestones, research grants, accepted publications, invited talks, and new members ({{ site.data.news | size }} updates).
+</p>
+
+<ul class="news-archive-list">
+  {% for article in site.data.news %}
+  <li class="news-archive-item">
+    <span class="news-archive-date">{{ article.date }}</span>
+    <div class="news-archive-text">{{ article.headline | markdownify }}</div>
+  </li>
+  {% endfor %}
+</ul>

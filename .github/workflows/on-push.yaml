@@ -1,0 +1,101 @@
+name: On push to main
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  actions: read
+  contents: write
+  pages: read
+
+concurrency:
+  group: "pages-deploy"
+  cancel-in-progress: false
+
+jobs:
+  update-citations:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+          cache: "pip"
+          cache-dependency-path: "_cite/requirements.txt"
+
+      - name: Install citation dependencies
+        run: python -m pip install --upgrade -r _cite/requirements.txt
+
+      - name: Generate _data/publist.yml from _data/sources.yaml
+        run: python _cite/cite.py
+
+      - name: Commit updated _data/publist.yml if changed
+        uses: stefanzweifel/git-auto-commit-action@v7
+        with:
+          file_pattern: _data/publist.yml
+          commit_message: "chore(citations): update _data/publist.yml from sources.yaml [skip ci]"
+
+  build-and-deploy:
+    needs: update-citations
+    runs-on: ubuntu-latest
+    env:
+      PREVIEWS_FOLDER: preview
+    steps:
+      - name: Checkout latest main (including updated publist.yml)
+        uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Set up Ruby & Bundler
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.4"
+          bundler-cache: true
+
+      - name: Detect GitHub Pages URL & base path
+        id: pages
+        continue-on-error: true
+        uses: actions/configure-pages@v6
+
+      - name: Resolve effective Pages URL & base path
+        id: resolve
+        shell: bash
+        run: |
+          ORIGIN="${{ steps.pages.outputs.origin }}"
+          BASE_PATH="${{ steps.pages.outputs.base_path }}"
+          OWNER_LOWER=$(echo "${{ github.repository_owner }}" | tr '[:upper:]' '[:lower:]')
+          REPO_NAME="${{ github.event.repository.name }}"
+          if [ -z "$ORIGIN" ]; then
+            ORIGIN="https://${OWNER_LOWER}.github.io"
+            if [ "$(echo "$REPO_NAME" | tr '[:upper:]' '[:lower:]')" = "${OWNER_LOWER}.github.io" ]; then
+              BASE_PATH=""
+            else
+              BASE_PATH="/${REPO_NAME}"
+            fi
+          fi
+          echo "origin=${ORIGIN}" >> "$GITHUB_OUTPUT"
+          echo "base_path=${BASE_PATH}" >> "$GITHUB_OUTPUT"
+          printf 'url: "%s"\n' "$ORIGIN" > _config_ci.yml
+
+      - name: Build Jekyll site
+        run: |
+          JEKYLL_ENV=production bundle exec jekyll build \
+            --config _config.yml,_config_ci.yml \
+            --baseurl "${{ steps.resolve.outputs.base_path }}"
+
+      - name: Deploy to gh-pages branch (preserving PR previews)
+        uses: JamesIves/github-pages-deploy-action@v4.8.0
+        with:
+          branch: gh-pages
+          folder: _site
+          clean: true
+          clean-exclude: ${{ env.PREVIEWS_FOLDER }}
+          commit-message: "Deploy YANG Lab@PolyU site"
+          force: false

@@ -1,0 +1,28 @@
+<header class="navbar navbar-default navbar-fixed-top site-navbar" role="navigation" aria-label="Main navigation">
+  <div class="container-fluid">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" id="nav-toggle-btn" aria-controls="navbar-collapse-1" aria-expanded="false">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand site-brand" href="{{ '/' | relative_url }}">
+        <img src="{{ '/images/logopic/polyu_emblem.png' | relative_url }}" alt="PolyU" class="brand-emblem">
+        <span class="brand-text">YANG Lab<span class="brand-at">@PolyU</span></span>
+      </a>
+    </div>
+
+    <div class="collapse navbar-collapse" id="navbar-collapse-1">
+      <ul class="nav navbar-nav navbar-right">
+        <li{% if page.url == '/' or page.url == '/index.html' %} class="active"{% endif %}><a href="{{ '/' | relative_url }}">Home</a></li>
+        <li{% if page.url contains '/research' %} class="active"{% endif %}><a href="{{ '/research/' | relative_url }}">Research</a></li>
+        <li{% if page.url contains '/team' %} class="active"{% endif %}><a href="{{ '/team/' | relative_url }}">Team</a></li>
+        <li{% if page.url contains '/publications' %} class="active"{% endif %}><a href="{{ '/publications/' | relative_url }}">Publications</a></li>
+        <li{% if page.url contains '/news' %} class="active"{% endif %}><a href="{{ '/news/' | relative_url }}">News</a></li>
+        <li{% if page.url contains '/openings' %} class="active"{% endif %}><a href="{{ '/openings/' | relative_url }}">Openings</a></li>
+        <li{% if page.url contains '/pictures' %} class="active"{% endif %}><a href="{{ '/pictures/' | relative_url }}">Photos</a></li>
+      </ul>
+    </div>
+  </div>
+</header>

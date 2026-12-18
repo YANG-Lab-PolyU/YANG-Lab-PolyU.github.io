@@ -1,0 +1,116 @@
+name: Deploy pull request preview
+
+on:
+  workflow_run:
+    workflows: ["On pull request"]
+    types:
+      - completed
+
+permissions:
+  actions: read
+  contents: write
+  pages: read
+  pull-requests: write
+
+env:
+  PREVIEWS_FOLDER: preview
+
+jobs:
+  deploy-preview:
+    if: github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download preview artifact
+        uses: actions/download-artifact@v8
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ github.event.workflow_run.id }}
+          name: preview
+          path: artifacts
+
+      - name: Load preview metadata
+        run: |
+          NUMBER=$(cat artifacts/number.txt)
+          ACTION=$(cat artifacts/action.txt)
+          [[ "$NUMBER" =~ ^[0-9]+$ ]] || { echo "Invalid PR number"; exit 1; }
+          echo "PREVIEW_NUMBER=$NUMBER" >> "$GITHUB_ENV"
+          echo "PREVIEW_ACTION=$ACTION" >> "$GITHUB_ENV"
+
+      - name: Checkout gh-pages branch (if present)
+        id: checkout-pages
+        continue-on-error: true
+        uses: actions/checkout@v7
+        with:
+          ref: gh-pages
+          path: gh-pages-cleanup
+
+      - name: Clean up previews for closed PRs
+        if: steps.checkout-pages.outcome == 'success'
+        uses: actions/github-script@v9
+        with:
+          script: |
+            const { rm } = require("fs").promises;
+            const path = require("path");
+            const { PREVIEWS_FOLDER } = process.env;
+            const { owner, repo } = context.repo;
+            const prs = (await github.rest.pulls.list({ owner, repo, state: "closed", per_page: 50 })).data;
+            for (const { number } of prs) {
+              await rm(path.join("gh-pages-cleanup", PREVIEWS_FOLDER, `pr-${number}`), { recursive: true, force: true });
+            }
+
+      - name: Commit preview cleanup
+        if: steps.checkout-pages.outcome == 'success'
+        uses: stefanzweifel/git-auto-commit-action@v7
+        with:
+          repository: gh-pages-cleanup
+          branch: gh-pages
+          commit_message: "chore(preview): clean up closed PR previews"
+
+      - name: Deploy PR preview to gh-pages
+        if: env.PREVIEW_ACTION != 'closed'
+        uses: JamesIves/github-pages-deploy-action@v4.8.0
+        with:
+          branch: gh-pages
+          folder: artifacts/preview
+          target-folder: ${{ env.PREVIEWS_FOLDER }}/pr-${{ env.PREVIEW_NUMBER }}
+          commit-message: "Deploy preview for PR #${{ env.PREVIEW_NUMBER }}"
+          force: false
+
+      - name: Detect GitHub Pages URL
+        if: env.PREVIEW_ACTION != 'closed'
+        id: pages
+        continue-on-error: true
+        uses: actions/configure-pages@v6
+
+      - name: Compute preview URL
+        if: env.PREVIEW_ACTION != 'closed'
+        id: preview_url
+        shell: bash
+        run: |
+          BASE_URL="${{ steps.pages.outputs.base_url }}"
+          if [ -z "$BASE_URL" ]; then
+            OWNER_LOWER=$(echo "${{ github.repository_owner }}" | tr '[:upper:]' '[:lower:]')
+            REPO_NAME="${{ github.event.repository.name }}"
+            if [ "$(echo "$REPO_NAME" | tr '[:upper:]' '[:lower:]')" = "${OWNER_LOWER}.github.io" ]; then
+              BASE_URL="https://${OWNER_LOWER}.github.io"
+            else
+              BASE_URL="https://${OWNER_LOWER}.github.io/${REPO_NAME}"
+            fi
+          fi
+          echo "url=${BASE_URL}/${{ env.PREVIEWS_FOLDER }}/pr-${{ env.PREVIEW_NUMBER }}/" >> "$GITHUB_OUTPUT"
+
+      - name: Post or update PR preview comment
+        if: env.PREVIEW_ACTION != 'closed'
+        uses: marocchino/sticky-pull-request-comment@v3
+        with:
+          number: ${{ env.PREVIEW_NUMBER }}
+          message: |
+            🚀 **PR Preview Ready:** ${{ steps.preview_url.outputs.url }}
+            🚦 **Workflow Run:** https://github.com/${{ github.repository }}/actions/runs/${{ github.event.workflow_run.id }}
+
+      - name: Notify preview removed on PR close
+        if: env.PREVIEW_ACTION == 'closed'
+        uses: marocchino/sticky-pull-request-comment@v3
+        with:
+          number: ${{ env.PREVIEW_NUMBER }}
+          message: "🗑️ PR preview has been cleaned up."

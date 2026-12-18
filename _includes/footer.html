@@ -1,0 +1,32 @@
+<footer id="footer" class="site-footer" role="contentinfo">
+  <div class="container-fluid">
+    <div class="row">
+      <div class="col-sm-4 footer-col">
+        <p class="footer-heading">{{ site.lab.name }}</p>
+        <p>Perovskite Optoelectronics &amp; Tandem Photovoltaics Research Group led by <strong>{{ site.lab.pi }}</strong>.</p>
+        <p class="footer-meta">&copy; {{ site.time | date: "%Y" }} {{ site.lab.name }}. Built with <a href="https://jekyllrb.com/" target="_blank" rel="noopener">Jekyll</a> based on the <a href="https://github.com/mpa139/allanlab" target="_blank" rel="noopener">AllanLab</a> template.</p>
+      </div>
+
+      <div class="col-sm-4 footer-col">
+        <p class="footer-heading">Affiliation</p>
+        <p>
+          <a href="https://www.polyu.edu.hk/eee/" target="_blank" rel="noopener">{{ site.lab.department }}</a><br>
+          <a href="https://www.polyu.edu.hk/feng/" target="_blank" rel="noopener">{{ site.lab.faculty }}</a><br>
+          <a href="https://www.polyu.edu.hk/" target="_blank" rel="noopener">{{ site.lab.university }}</a>
+        </p>
+      </div>
+
+      <div class="col-sm-4 footer-col">
+        <p class="footer-heading">Contact</p>
+        <p>
+          DE624, Wing DE, The Hong Kong Polytechnic University<br>
+          Hung Hom, Kowloon, Hong Kong<br>
+          Email: <a href="mailto:{{ site.lab.email }}">{{ site.lab.email }}</a><br>
+          Tel: <a href="tel:{{ site.lab.phone_href }}">{{ site.lab.phone }}</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="{{ '/js/site.js' | relative_url }}" defer></script>

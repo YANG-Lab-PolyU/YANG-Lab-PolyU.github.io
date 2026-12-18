@@ -1,0 +1,125 @@
+# Publication Sources — Single Source of Truth for YANG Lab@PolyU
+#
+# HOW TO ADD A NEW PAPER:
+#   Just add a new item at the top with its DOI:
+#     - id: doi:10.xxxx/yyyyy
+#       corresponding: true        # optional: marks Guang Yang*
+#       highlight: true            # optional: displays in Group Highlights on Publications & Home
+#       image: my_figure.png       # optional: place figure in images/pubpic/
+#       description: "..."         # optional: short summary for Highlight card
+#
+#   For accepted / in-press papers without a DOI yet, specify title, authors, journal, year, status.
+#   GitHub Actions (_cite/cite.py) automatically fetches complete authors, journal, volume, issue,
+#   pages, and DOI links from CrossRef/Manubot and updates _data/publist.yml.
+
+- title: Stable Pure-Iodide Perovskite/Silicon Tandems via Uniform Cation Distribution
+  authors: Kaifeng Jing†, Hengyu Zhang†, Anqi Lv†, Daoyong Zhang, Jiazheng Zhou, Yingjie Hu, Qianyi Li, Wenjiang Ye, Zhicheng Guan, Yu Han, Meizi Wu, Patrick W. K. Fong, Peng Tao, Zhenrong Wang, Chang Yan, Hao Xia, Chenxia Kan, Zhiwei Ren, Jun Yin, Zhenyi Ni, Xuegong Yu, Deren Yang, Yi Hou*, Jinsong Huang*, Pengjie Hang*, Gang Li*, Guang Yang*
+  journal: Nature Communications
+  year: 2026
+  status: Accepted
+  corresponding: true
+- id: doi:10.1038/s41893-026-01991-9
+- id: doi:10.1016/j.joule.2026.102671
+- id: doi:10.1002/adma.74521
+- id: doi:10.1039/d6ee04363a
+- id: doi:10.1007/s44503-026-00013-1
+  corresponding: true
+  note: Highlighted by Prof. Nam-Gyu Park (Watt)
+  note_url: https://doi.org/10.1007/s44503-026-00015-z
+- id: doi:10.1126/sciadv.aeb8790
+- id: doi:10.1038/s41467-026-73269-9
+- id: doi:10.1021/acsami.6c01689
+- id: doi:10.1038/s41563-026-02541-6
+  authors: Jiaming Huang#, Yu Han#, Zhiwei Ren#*, Guang Yang#, Yongmin Luo#, Lei Cheng, Like Huang*, Sudhi Mahadevan, Wei Song, Chujun Zhang, Bo Yuan, Arsenii S. Portniagin, Qiong Liang, Jiehao Fu, Jiyao Zhang, Hrisheekesh Thachoth Chandran, Xiaokang Sun, Yung-Kang Peng, Hanlin Hu, Jinhui Tong, Han Yu, Andrey L. Rogach, Sai-Wing Tsang, Junliang Yang, Ziyi Ge, Jiaying Wu*, Jinsong Huang*, Gang Li*
+- id: doi:10.1039/d5ee06815k
+  corresponding: true
+  authors: Xueying Yang†, Zhongliang Yan†, Shibo Wang†, Pengfei Fu†, Chunyan Deng, Guang Yang*, Yu Lou, Zhaojin Wang, Miao Zeng, You Chen, Zhicong Zhou, Xinyu Ye, Xiaokang Sun, Chengwei Shan, Yuanmiao Sun, Aung Ko Ko Kyaw, Hanlin Hu, Zhifang Shi, Zaiwei Wang, Xinbo Yang*, Xiaohong Zhang*, Gang Li, Yang Bai*, Hui-Ming Cheng*
+- id: doi:10.1016/j.scib.2026.02.050
+- id: doi:10.1002/ifm2.70013
+  corresponding: true
+  authors: Jiazheng Zhou#, Hongsen Cui#, Kaifeng Jing, Hengyu Zhang, Zhicheng Guan, Yingjie Hu, Lian Wang, Peng Tao, Zhenyi Ni, Guojia Fang*, Gang Li*, Guang Yang*
+- id: doi:10.1002/adma.202522299
+- id: doi:10.2528/pier25111808
+  corresponding: true
+- id: doi:10.1002/advs.202519528
+  corresponding: true
+- id: doi:10.1002/adfm.202522926
+  corresponding: true
+- id: doi:10.1002/smll.202513227
+  corresponding: true
+- id: doi:10.1002/adma.202513281
+  corresponding: true
+- id: doi:10.1038/s41566-025-01732-y
+  corresponding: true
+- id: doi:10.1038/s41893-025-01529-5
+  highlight: true
+  image: ns2025_fig.png
+  description: Reductive cation strategy enabling ambient-air, scalable blade-coating of wide-bandgap perovskite solar cells and minimodules with suppressed oxidation and high stability.
+- id: doi:10.1038/s41560-025-01742-8
+- id: doi:10.1002/advs.202407401
+- id: doi:10.1088/1674-4926/24100029
+  corresponding: true
+- id: doi:10.1039/d4ee02917h
+- id: doi:10.1016/j.joule.2024.10.004
+- id: doi:10.1038/s43246-024-00566-5
+- id: doi:10.1126/science.adi4531
+- id: doi:10.1038/s41467-024-45649-6
+- id: doi:10.1038/s41560-023-01362-0
+- id: doi:10.1016/j.xcrp.2023.101628
+- id: doi:10.1038/s41560-023-01254-3
+- id: doi:10.1038/s41586-023-06006-7
+- id: doi:10.1021/acsenergylett.3c00123
+- id: doi:10.1002/adma.202205769
+- id: doi:10.1021/acsenergylett.2c01578
+- id: doi:10.1002/aenm.202201663
+- id: doi:10.1002/smm2.1087
+- id: doi:10.1038/s41566-022-01033-8
+  highlight: true
+  image: np2022_fig.png
+  description: Defect engineering in wide-bandgap perovskites suppressing phase segregation and non-radiative recombination for efficient monolithic perovskite–silicon tandem solar cells.
+- id: doi:10.1103/prxenergy.1.013004
+- id: doi:10.1002/adma.202110351
+- id: doi:10.1038/s41560-021-00949-9
+  year: 2022
+- id: doi:10.1126/sciadv.abi8249
+- id: doi:10.1038/s41566-021-00829-4
+  highlight: true
+  image: np2021_fig.jpg
+  description: Multifunctional passivation strategy achieving ultra-low photovoltage loss and enhanced operational stability in perovskite solar cells.
+- id: doi:10.1016/j.joule.2020.01.008
+- id: doi:10.1002/solr.201900482
+- id: doi:10.1016/j.nanoen.2019.06.031
+- id: doi:10.1016/j.nanoen.2019.04.069
+- id: doi:10.1007/s11426-019-9481-3
+- id: doi:10.1021/acsami.9b03873
+- id: doi:10.1002/adma.201901284
+- id: doi:10.1039/c8ta09026b
+- id: doi:10.1002/solr.201800055
+- id: doi:10.1002/adfm.201802757
+- id: doi:10.1016/j.jechem.2018.03.018
+- id: doi:10.1002/adma.201706023
+- id: doi:10.1016/j.apsusc.2017.11.161
+- id: doi:10.1002/adma.201706126
+- id: doi:10.1002/adfm.201706276
+- id: doi:10.1002/solr.201700118
+- id: doi:10.1002/advs.201700031
+- id: doi:10.1002/solr.201700058
+- id: doi:10.1016/j.nanoen.2017.05.040
+- id: doi:10.1002/solr.201700038
+- id: doi:10.1016/j.jpowsour.2017.03.087
+- id: doi:10.1063/1.4978765
+- id: doi:10.1039/c7ta07216c
+- id: doi:10.1039/c7tc03984k
+- id: doi:10.1039/c7ta01628j
+- id: doi:10.1039/c6ta08783c
+- id: doi:10.1002/smll.201601769
+- id: doi:10.1016/j.nanoen.2016.11.039
+- id: doi:10.1002/adfm.201600910
+- id: doi:10.1002/admi.201500799
+- id: doi:10.1021/acsami.5b12849
+- id: doi:10.1039/c6cp02072k
+- id: doi:10.1039/c6ta01839d
+- id: doi:10.1039/c5ta09011c
+- id: doi:10.1016/j.jpowsour.2015.05.007
+- id: doi:10.1021/jacs.5b01994
+- id: doi:10.1038/ncomms7700

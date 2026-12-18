@@ -1,0 +1,11 @@
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+_cite/.cache.json
+.bundle/
+vendor/
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc

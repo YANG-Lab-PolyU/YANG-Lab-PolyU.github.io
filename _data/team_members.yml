@@ -1,0 +1,16 @@
+# Research Staff (Postdoctoral Fellows & Research Associates)
+# Add new staff entries below; upload portrait to images/teampic/
+
+- name: Dr. Hongsen Cui
+  photo: hongsen_cui.jpg
+  role: Postdoctoral Research Fellow
+  email: hongsen.cui@polyu.edu.hk
+  education:
+    - "Ph.D., Wuhan University"
+
+- name: Dr. Jiazheng Zhou
+  photo: jiazheng_zhou.jpg
+  role: Postdoctoral Research Fellow (RGC Junior Research Fellow)
+  email: jiazheng.zhou@foxmail.com
+  education:
+    - "Ph.D., Institute of Physics, Chinese Academy of Sciences"

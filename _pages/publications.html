@@ -1,0 +1,119 @@
+---
+title: "Publications — YANG Lab@PolyU"
+layout: gridlay
+excerpt: "Full publication list of YANG Lab@PolyU (Prof. Guang Yang), automatically maintained via DOI metadata."
+permalink: /publications/
+---
+
+<div class="page-banner">
+  <img src="{{ '/images/slider/pub_solar.jpg' | relative_url }}" alt="Solar energy field representing YANG Lab@PolyU publications">
+</div>
+
+<h1>Publications</h1>
+
+<p class="page-lead">
+  A complete record of <strong>{{ site.data.publist | size }}</strong> peer-reviewed publications by Prof. Guang Yang and group members.
+  Also available on <a href="{{ site.lab.scholar }}" target="_blank" rel="noopener">Google Scholar</a>
+  and <a href="{{ site.lab.orcid }}" target="_blank" rel="noopener">ORCID</a>.
+  Jump directly to the <a href="#full-list">full publication list</a>.
+</p>
+
+<section class="pub-highlights-section">
+  <h2>Group Highlights</h2>
+  <div class="row pub-highlight-grid">
+    {% for publi in site.data.publist %}
+    {% if publi.highlight == 1 %}
+    {% assign hl_authors = publi.authors | escape | replace: "Guang Yang#*", "__GY_HS__" | replace: "Guang Yang*", "__GY_STAR__" | replace: "Guang Yang#", "__GY_HASH__" | replace: "Guang Yang", "<strong>Guang Yang</strong>" | replace: "__GY_HS__", "<strong>Guang Yang#*</strong>" | replace: "__GY_STAR__", "<strong>Guang Yang*</strong>" | replace: "__GY_HASH__", "<strong>Guang Yang#</strong>" %}
+    <div class="col-md-4">
+      <article class="pub-highlight-card">
+        {% if publi.image %}
+        <a class="pub-highlight-img-wrap" href="{{ publi.link.url }}" target="_blank" rel="noopener">
+          <img src="{{ '/images/pubpic/' | append: publi.image | relative_url }}" alt="Figure from {{ publi.title | escape }}">
+        </a>
+        {% endif %}
+        <div class="pub-highlight-content">
+          <h3><a href="{{ publi.link.url }}" target="_blank" rel="noopener">{{ publi.title }}</a></h3>
+          <p class="pub-highlight-venue">{{ publi.link.display }}</p>
+          {% if publi.description %}
+          <p class="pub-highlight-desc">{{ publi.description }}</p>
+          {% endif %}
+          <p class="pub-highlight-authors">{{ hl_authors }}</p>
+          {% if publi.doi and publi.doi != "" %}
+          <a class="doi-pill" href="{{ publi.link.url }}" target="_blank" rel="noopener">DOI: {{ publi.doi }}</a>
+          {% endif %}
+        </div>
+      </article>
+    </div>
+    {% endif %}
+    {% endfor %}
+  </div>
+</section>
+
+<section id="full-list" class="pub-full-section">
+  <h2>Full List of Publications</h2>
+
+  {% assign years = site.data.publist | map: "year" | uniq %}
+
+  <div class="pub-controls" role="region" aria-label="Filter publications">
+    <div class="pub-search-row">
+      <label for="pub-search" class="sr-only">Search publications</label>
+      <input type="search" id="pub-search" class="pub-search-input" placeholder="Search by title, author, journal, year, or DOI...">
+      <button type="button" id="pub-corr-toggle" class="pub-filter-chip" aria-pressed="false">Corresponding (*)</button>
+    </div>
+    <div class="pub-year-pills" role="group" aria-label="Filter by publication year">
+      <button type="button" class="pub-year-btn active" data-year="all">All ({{ site.data.publist | size }})</button>
+      {% for yr in years %}
+      <button type="button" class="pub-year-btn" data-year="{{ yr }}">{{ yr }}</button>
+      {% endfor %}
+    </div>
+    <p id="pub-count-status" class="pub-count-status" aria-live="polite">
+      Showing all {{ site.data.publist | size }} publications
+    </p>
+  </div>
+
+  <div id="pub-list-container">
+    {% for yr in years %}
+    <div class="pub-year-group" data-year-group="{{ yr }}">
+      <h3 class="pub-year-heading" id="year-{{ yr }}">{{ yr }}</h3>
+      <ol class="pub-list">
+        {% for publi in site.data.publist %}
+        {% if publi.year == yr %}
+        {% assign authors_html = publi.authors | escape | replace: "Guang Yang#*", "__GY_HS__" | replace: "Guang Yang*", "__GY_STAR__" | replace: "Guang Yang#", "__GY_HASH__" | replace: "Guang Yang", "<strong>Guang Yang</strong>" | replace: "__GY_HS__", "<strong>Guang Yang#*</strong>" | replace: "__GY_STAR__", "<strong>Guang Yang*</strong>" | replace: "__GY_HASH__", "<strong>Guang Yang#</strong>" %}
+        <li class="pub-item"
+            data-year="{{ publi.year }}"
+            data-corresponding="{% if publi.corresponding %}true{% else %}false{% endif %}"
+            data-search="{{ publi.title | append: ' ' | append: publi.authors | append: ' ' | append: publi.journal | append: ' ' | append: publi.year | append: ' ' | append: publi.doi | downcase | escape }}">
+          <span class="pub-num">{{ publi.number }}.</span>
+          <div class="pub-body">
+            <div class="pub-title">
+              {% if publi.link.url and publi.link.url != "" %}
+              <a href="{{ publi.link.url }}" target="_blank" rel="noopener">{{ publi.title }}</a>
+              {% else %}
+              <span>{{ publi.title }}</span>
+              {% endif %}
+            </div>
+            <div class="pub-authors">{{ authors_html }}</div>
+            <div class="pub-meta">
+              <span class="pub-venue"><em>{{ publi.journal }}</em>{% if publi.year %}, {{ publi.year }}{% endif %}{% if publi.volume and publi.volume != "" %}, <strong>{{ publi.volume }}</strong>{% if publi.issue and publi.issue != "" %}({{ publi.issue }}){% endif %}{% endif %}{% if publi.page and publi.page != "" %}, {{ publi.page }}{% endif %}{% if publi.status and publi.status != "" %} ({{ publi.status }}){% endif %}</span>
+              {% if publi.doi and publi.doi != "" %}
+              <a class="doi-inline" href="{{ publi.link.url }}" target="_blank" rel="noopener">DOI: {{ publi.doi }}</a>
+              {% endif %}
+              {% if publi.note and publi.note != "" %}
+              <span class="pub-note">
+                {% if publi.note_url and publi.note_url != "" %}
+                <a href="{{ publi.note_url }}" target="_blank" rel="noopener">{{ publi.note }}</a>
+                {% else %}
+                {{ publi.note }}
+                {% endif %}
+              </span>
+              {% endif %}
+            </div>
+          </div>
+        </li>
+        {% endif %}
+        {% endfor %}
+      </ol>
+    </div>
+    {% endfor %}
+  </div>
+</section>

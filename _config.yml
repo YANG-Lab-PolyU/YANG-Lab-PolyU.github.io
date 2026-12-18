@@ -1,0 +1,64 @@
+# YANG Lab@PolyU — Jekyll Configuration
+
+title: "YANG Lab@PolyU"
+subtitle: "Perovskite Optoelectronics & Tandem Photovoltaics"
+email: "guang.yg.yang@polyu.edu.hk"
+description: >-
+  YANG Lab@PolyU at the Department of Electrical and Electronic Engineering,
+  The Hong Kong Polytechnic University (PolyU). Research on perovskite solar cells,
+  tandem photovoltaics, scalable module manufacturing, optoelectronic device physics,
+  and solar-driven desalination and hydrogen generation.
+
+baseurl: ""
+url: ""
+
+lang: en
+
+lab:
+  name: "YANG Lab@PolyU"
+  pi: "Prof. Guang Yang"
+  department: "Department of Electrical and Electronic Engineering"
+  faculty: "Faculty of Engineering"
+  university: "The Hong Kong Polytechnic University"
+  address: "DE624, Wing DE, The Hong Kong Polytechnic University, Hung Hom, Kowloon, Hong Kong"
+  email: "guang.yg.yang@polyu.edu.hk"
+  phone: "+852 27664991"
+  phone_href: "+85227664991"
+  scholar: "https://scholar.google.com/citations?user=OnfZfzsAAAAJ&view_op=list_works&sortby=pubdate"
+  orcid: "https://orcid.org/0000-0003-0994-9178"
+  github_org: "https://github.com/YANG-Lab-PolyU"
+
+include:
+  - _pages
+
+exclude:
+  - _cite
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules
+  - .github
+
+plugins:
+  - jekyll-sitemap
+
+sass:
+  style: compressed
+
+markdown: kramdown
+highlighter: rouge
+lsi: false
+excerpt_separator: "\n\n"
+incremental: false
+
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
+  footnote_nr: 1
+  entity_output: as_char
+  toc_levels: 1..6
+  smart_quotes: lsquo,rsquo,ldquo,rdquo
+  enable_coderay: false
+  parse_block_html: true

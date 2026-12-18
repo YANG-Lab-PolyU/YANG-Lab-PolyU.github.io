@@ -1,0 +1,112 @@
+---
+title: "YANG Lab@PolyU — Perovskite Optoelectronics & Tandem Photovoltaics"
+layout: homelay
+excerpt: "YANG Lab@PolyU at the Department of Electrical and Electronic Engineering, The Hong Kong Polytechnic University (PolyU). Research on perovskite solar cells, tandem photovoltaics, scalable modules, and device physics."
+permalink: /
+---
+
+<section class="hero-intro">
+  <h1>Welcome to YANG Lab@PolyU</h1>
+  <p class="lead-intro">
+    We are an interdisciplinary research group led by <strong>Prof. Guang Yang</strong> in the
+    <a href="https://www.polyu.edu.hk/eee/" target="_blank" rel="noopener">Department of Electrical and Electronic Engineering</a>
+    at <a href="https://www.polyu.edu.hk/" target="_blank" rel="noopener">The Hong Kong Polytechnic University (PolyU)</a>.
+  </p>
+  <p>
+    Our group investigates perovskite-based single-junction and tandem solar cells, as well as light-emitting diodes and photodetectors.
+    Integrating Microelectronics, Physics, Materials Science, Chemistry, and Engineering, we connect fundamental device physics and advanced characterization with scalable manufacturing toward real-world commercialization.
+  </p>
+  <div class="hero-actions">
+    <a class="btn-lab-primary" href="{{ '/research/' | relative_url }}">Explore Research</a>
+    <a class="btn-lab-secondary" href="{{ '/publications/' | relative_url }}">Publications ({{ site.data.publist | size }})</a>
+    <a class="btn-lab-secondary" href="{{ '/openings/' | relative_url }}">Join Our Group</a>
+  </div>
+</section>
+
+<div id="lab-carousel" class="lab-carousel" role="region" aria-roledescription="carousel" aria-label="Lab highlights showcase">
+  <div class="lab-carousel-track">
+    <figure class="lab-slide active">
+      <img src="{{ '/images/slider/home_solar.jpg' | relative_url }}" alt="Photovoltaic solar panel array representing perovskite and tandem solar module research">
+      <figcaption>Scalable perovskite single-junction and tandem photovoltaics</figcaption>
+    </figure>
+    <figure class="lab-slide">
+      <img src="{{ '/images/slider/campus_polyu.jpg' | relative_url }}" alt="The Hong Kong Polytechnic University campus">
+      <figcaption>Department of Electrical and Electronic Engineering, The Hong Kong Polytechnic University</figcaption>
+    </figure>
+    <figure class="lab-slide">
+      <img src="{{ '/images/gallery/teachers_day_2026_09.jpg' | relative_url }}" alt="YANG Lab@PolyU Teacher's Day Celebration in September 2026">
+      <figcaption>Teacher's Day Celebration — Sep 2026</figcaption>
+    </figure>
+    <figure class="lab-slide">
+      <img src="{{ '/images/gallery/group_dinner_2025_09.jpg' | relative_url }}" alt="YANG Lab@PolyU Group Dinner in September 2025">
+      <figcaption>Group Dinner — Sep 2025</figcaption>
+    </figure>
+  </div>
+  <button type="button" class="carousel-btn carousel-prev" aria-label="Previous slide">&#8249;</button>
+  <button type="button" class="carousel-btn carousel-next" aria-label="Next slide">&#8250;</button>
+  <div class="carousel-dots" role="tablist" aria-label="Choose a slide">
+    <button type="button" class="carousel-dot active" data-slide="0" aria-label="Slide 1"></button>
+    <button type="button" class="carousel-dot" data-slide="1" aria-label="Slide 2"></button>
+    <button type="button" class="carousel-dot" data-slide="2" aria-label="Slide 3"></button>
+    <button type="button" class="carousel-dot" data-slide="3" aria-label="Slide 4"></button>
+  </div>
+</div>
+
+<section class="home-section">
+  <h2>Research Directions</h2>
+  <div class="research-grid-mini">
+    {% for topic in site.data.research %}
+    <article class="research-mini-card">
+      <h3>{{ topic.title }}</h3>
+      <p>{{ topic.summary }}</p>
+    </article>
+    {% endfor %}
+  </div>
+  <p class="section-more"><a href="{{ '/research/' | relative_url }}">Learn more about our research &rarr;</a></p>
+</section>
+
+<section class="home-section">
+  <h2>Selected Highlights</h2>
+  <div class="highlight-list-home">
+    {% for publi in site.data.publist %}
+    {% if publi.highlight == 1 %}
+    <article class="highlight-mini-card">
+      {% if publi.image %}
+      <div class="highlight-mini-thumb">
+        <a href="{{ publi.link.url }}" target="_blank" rel="noopener">
+          <img src="{{ '/images/pubpic/' | append: publi.image | relative_url }}" alt="Figure from {{ publi.title | escape }}">
+        </a>
+      </div>
+      {% endif %}
+      <div class="highlight-mini-body">
+        <h3><a href="{{ publi.link.url }}" target="_blank" rel="noopener">{{ publi.title }}</a></h3>
+        <p class="highlight-mini-venue">{{ publi.link.display }}</p>
+        {% if publi.description %}<p class="highlight-mini-desc">{{ publi.description }}</p>{% endif %}
+      </div>
+    </article>
+    {% endif %}
+    {% endfor %}
+  </div>
+  <p class="section-more"><a href="{{ '/publications/' | relative_url }}">See all {{ site.data.publist | size }} publications &rarr;</a></p>
+</section>
+
+<section class="openings-callout">
+  <h2>Open Positions</h2>
+  <p>
+    We are actively recruiting self-motivated <strong>Ph.D. students</strong>, <strong>Research Assistants</strong>, and <strong>Postdoctoral Research Fellows</strong>
+    with backgrounds in materials science, microelectronics, physics, or chemistry.
+    <a href="{{ '/openings/' | relative_url }}">See openings and how to apply &rarr;</a>
+  </p>
+</section>
+
+<section class="logo-strip" aria-label="Institutional affiliations">
+  <a href="https://www.polyu.edu.hk/" target="_blank" rel="noopener" title="The Hong Kong Polytechnic University">
+    <img src="{{ '/images/logopic/polyu.png' | relative_url }}" alt="The Hong Kong Polytechnic University logo" class="logo-polyu">
+  </a>
+  <a href="https://www.polyu.edu.hk/feng/" target="_blank" rel="noopener" title="Faculty of Engineering, PolyU">
+    <img src="{{ '/images/logopic/feng.png' | relative_url }}" alt="Faculty of Engineering, PolyU logo" class="logo-feng">
+  </a>
+  <a href="https://www.polyu.edu.hk/eee/" target="_blank" rel="noopener" title="Department of Electrical and Electronic Engineering, PolyU">
+    <img src="{{ '/images/logopic/eee.png' | relative_url }}" alt="Department of Electrical and Electronic Engineering, PolyU logo" class="logo-eee">
+  </a>
+</section>
