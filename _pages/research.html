@@ -6,7 +6,7 @@ permalink: /research/
 ---
 
 <div class="page-banner">
-  <img src="{{ '/images/slider/home_solar.jpg' | relative_url }}" alt="Solar panel array representing YANG Lab@PolyU photovoltaic research">
+  <img src="{{ '/images/slider/home_solar.jpg' | relative_url }}" alt="Solar panel array representing YANG Lab@PolyU photovoltaic research" data-lightbox-group="research-banner" data-lightbox-caption="Solar panel array — YANG Lab@PolyU Photovoltaic Research">
 </div>
 
 <h1>Research Interests &amp; Goals</h1>
@@ -21,7 +21,7 @@ permalink: /research/
   {% for topic in site.data.research %}
   <article class="research-topic-card">
     <div class="research-topic-media">
-      <img src="{{ '/images/' | append: topic.image | relative_url }}" alt="{{ topic.title | escape }}">
+      <img src="{{ '/images/' | append: topic.image | relative_url }}" alt="{{ topic.title | escape }}" data-lightbox-group="research-topics" data-lightbox-caption="{{ topic.title | escape }}"{% if topic.image contains 'pubpic/' %} data-lightbox-surface="light"{% endif %}>
     </div>
     <div class="research-topic-body">
       <h2>{{ topic.title }}</h2>
@@ -46,9 +46,9 @@ permalink: /research/
     <div class="col-md-4">
       <article class="pub-highlight-card">
         {% if publi.image %}
-        <a class="pub-highlight-img-wrap" href="{{ publi.link.url }}" target="_blank" rel="noopener">
+        <button type="button" class="pub-highlight-img-wrap lightbox-btn-reset" data-lightbox-group="research-highlights" data-lightbox-src="{{ '/images/pubpic/' | append: publi.image | relative_url }}" data-lightbox-caption="{{ publi.title | escape }} ({{ publi.link.display | escape }})" data-lightbox-link="{{ publi.link.url }}" data-lightbox-surface="light" aria-label="Enlarge figure from {{ publi.title | escape }}">
           <img src="{{ '/images/pubpic/' | append: publi.image | relative_url }}" alt="Figure from {{ publi.title | escape }}">
-        </a>
+        </button>
         {% endif %}
         <div class="pub-highlight-content">
           <h3><a href="{{ publi.link.url }}" target="_blank" rel="noopener">{{ publi.title }}</a></h3>

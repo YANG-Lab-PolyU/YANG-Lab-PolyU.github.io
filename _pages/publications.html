@@ -6,7 +6,7 @@ permalink: /publications/
 ---
 
 <div class="page-banner">
-  <img src="{{ '/images/slider/pub_solar.jpg' | relative_url }}" alt="Solar energy field representing YANG Lab@PolyU publications">
+  <img src="{{ '/images/slider/pub_solar.jpg' | relative_url }}" alt="Solar energy field representing YANG Lab@PolyU publications" data-lightbox-group="pub-banner" data-lightbox-caption="Perovskite & Tandem Photovoltaics — YANG Lab@PolyU">
 </div>
 
 <h1>Publications</h1>
@@ -27,9 +27,9 @@ permalink: /publications/
     <div class="col-md-4">
       <article class="pub-highlight-card">
         {% if publi.image %}
-        <a class="pub-highlight-img-wrap" href="{{ publi.link.url }}" target="_blank" rel="noopener">
+        <button type="button" class="pub-highlight-img-wrap lightbox-btn-reset" data-lightbox-group="pub-highlights" data-lightbox-src="{{ '/images/pubpic/' | append: publi.image | relative_url }}" data-lightbox-caption="{{ publi.title | escape }} ({{ publi.link.display | escape }})" data-lightbox-link="{{ publi.link.url }}" data-lightbox-surface="light" aria-label="Enlarge figure from {{ publi.title | escape }}">
           <img src="{{ '/images/pubpic/' | append: publi.image | relative_url }}" alt="Figure from {{ publi.title | escape }}">
-        </a>
+        </button>
         {% endif %}
         <div class="pub-highlight-content">
           <h3><a href="{{ publi.link.url }}" target="_blank" rel="noopener">{{ publi.title }}</a></h3>

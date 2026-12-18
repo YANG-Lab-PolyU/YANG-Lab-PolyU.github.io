@@ -23,22 +23,22 @@ permalink: /
   </div>
 </section>
 
-<div id="lab-carousel" class="lab-carousel" role="region" aria-roledescription="carousel" aria-label="Lab highlights showcase">
+<div id="lab-carousel" class="lab-carousel" role="region" aria-roledescription="carousel" aria-label="Lab highlights showcase" tabindex="0">
   <div class="lab-carousel-track">
     <figure class="lab-slide active">
-      <img src="{{ '/images/slider/home_solar.jpg' | relative_url }}" alt="Photovoltaic solar panel array representing perovskite and tandem solar module research">
+      <img src="{{ '/images/slider/home_solar.jpg' | relative_url }}" alt="Photovoltaic solar panel array representing perovskite and tandem solar module research" draggable="false" data-lightbox-group="home-carousel" data-lightbox-caption="Scalable perovskite single-junction and tandem photovoltaics">
       <figcaption>Scalable perovskite single-junction and tandem photovoltaics</figcaption>
     </figure>
     <figure class="lab-slide">
-      <img src="{{ '/images/slider/campus_polyu.jpg' | relative_url }}" alt="The Hong Kong Polytechnic University campus">
+      <img src="{{ '/images/slider/campus_polyu.jpg' | relative_url }}" alt="The Hong Kong Polytechnic University campus" draggable="false" data-lightbox-group="home-carousel" data-lightbox-caption="Department of Electrical and Electronic Engineering, The Hong Kong Polytechnic University">
       <figcaption>Department of Electrical and Electronic Engineering, The Hong Kong Polytechnic University</figcaption>
     </figure>
     <figure class="lab-slide">
-      <img src="{{ '/images/gallery/teachers_day_2026_09.jpg' | relative_url }}" alt="YANG Lab@PolyU Teacher's Day Celebration in September 2026">
+      <img src="{{ '/images/gallery/teachers_day_2026_09.jpg' | relative_url }}" alt="YANG Lab@PolyU Teacher's Day Celebration in September 2026" draggable="false" data-lightbox-group="home-carousel" data-lightbox-caption="Teacher's Day Celebration — Sep 2026">
       <figcaption>Teacher's Day Celebration — Sep 2026</figcaption>
     </figure>
     <figure class="lab-slide">
-      <img src="{{ '/images/gallery/group_dinner_2025_09.jpg' | relative_url }}" alt="YANG Lab@PolyU Group Dinner in September 2025">
+      <img src="{{ '/images/gallery/group_dinner_2025_09.jpg' | relative_url }}" alt="YANG Lab@PolyU Group Dinner in September 2025" draggable="false" data-lightbox-group="home-carousel" data-lightbox-caption="Group Dinner — Sep 2025">
       <figcaption>Group Dinner — Sep 2025</figcaption>
     </figure>
   </div>
@@ -73,9 +73,9 @@ permalink: /
     <article class="highlight-mini-card">
       {% if publi.image %}
       <div class="highlight-mini-thumb">
-        <a href="{{ publi.link.url }}" target="_blank" rel="noopener">
+        <button type="button" class="lightbox-btn-reset" data-lightbox-group="home-highlights" data-lightbox-src="{{ '/images/pubpic/' | append: publi.image | relative_url }}" data-lightbox-caption="{{ publi.title | escape }} ({{ publi.link.display | escape }})" data-lightbox-link="{{ publi.link.url }}" data-lightbox-surface="light" aria-label="Enlarge figure from {{ publi.title | escape }}">
           <img src="{{ '/images/pubpic/' | append: publi.image | relative_url }}" alt="Figure from {{ publi.title | escape }}">
-        </a>
+        </button>
       </div>
       {% endif %}
       <div class="highlight-mini-body">

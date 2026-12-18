@@ -14,7 +14,7 @@ permalink: /pictures/
 <div class="gallery-grid">
   {% for pic in site.data.gallery %}
   <figure class="gallery-card">
-    <a href="{{ '/images/gallery/' | append: pic.image | relative_url }}" target="_blank" rel="noopener" class="gallery-img-link">
+    <a href="{{ '/images/gallery/' | append: pic.image | relative_url }}" class="gallery-img-link" data-lightbox-group="group-photos" data-lightbox-caption="{{ pic.caption | escape }} — {{ pic.date | escape }}">
       <img src="{{ '/images/gallery/' | append: pic.image | relative_url }}" alt="{{ pic.caption | escape }} ({{ pic.date | escape }})">
     </a>
     <figcaption>

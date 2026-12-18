@@ -6,7 +6,7 @@ permalink: /team/
 ---
 
 <div class="page-banner">
-  <img src="{{ '/images/slider/campus_polyu.jpg' | relative_url }}" alt="The Hong Kong Polytechnic University campus">
+  <img src="{{ '/images/slider/campus_polyu.jpg' | relative_url }}" alt="The Hong Kong Polytechnic University campus" data-lightbox-group="team-banner" data-lightbox-caption="The Hong Kong Polytechnic University Campus">
 </div>
 
 <h1>Group Members</h1>
@@ -30,7 +30,7 @@ permalink: /team/
   <h2>Principal Investigator</h2>
   <div class="pi-card">
     <div class="pi-photo-col">
-      <img src="{{ '/images/teampic/' | append: pi.photo | relative_url }}" alt="Portrait of {{ pi.name }}" class="pi-photo">
+      <img src="{{ '/images/teampic/' | append: pi.photo | relative_url }}" alt="Portrait of {{ pi.name }}" class="pi-photo" data-lightbox-group="team-pi" data-lightbox-caption="{{ pi.name | escape }} — {{ pi.role | escape }}">
       <div class="pi-links">
         <a class="profile-pill" href="{{ pi.scholar }}" target="_blank" rel="noopener">Google Scholar</a>
         <a class="profile-pill" href="{{ pi.orcid }}" target="_blank" rel="noopener">ORCID</a>
@@ -65,7 +65,7 @@ permalink: /team/
     <article class="member-card">
       <div class="member-photo-wrap">
         {% if member.photo and member.photo != "" %}
-        <img src="{{ '/images/teampic/' | append: member.photo | relative_url }}" alt="Portrait of {{ member.name }}" class="member-photo">
+        <img src="{{ '/images/teampic/' | append: member.photo | relative_url }}" alt="Portrait of {{ member.name }}" class="member-photo" data-lightbox-group="team-staff" data-lightbox-caption="{{ member.name | escape }} — {{ member.role | escape }}">
         {% else %}
         <div class="member-avatar-fallback" aria-hidden="true">{{ member.name | slice: 0, 1 }}</div>
         {% endif %}
@@ -97,7 +97,7 @@ permalink: /team/
     <article class="member-card">
       <div class="member-photo-wrap">
         {% if member.photo and member.photo != "" %}
-        <img src="{{ '/images/teampic/' | append: member.photo | relative_url }}" alt="Portrait of {{ member.name }}" class="member-photo">
+        <img src="{{ '/images/teampic/' | append: member.photo | relative_url }}" alt="Portrait of {{ member.name }}" class="member-photo" data-lightbox-group="team-students" data-lightbox-caption="{{ member.name | escape }} — {{ member.role | escape }}">
         {% else %}
         <div class="member-avatar-fallback" aria-label="{{ member.name }}">{{ name_parts | first | slice: 0, 1 }}{{ name_parts | last | slice: 0, 1 }}</div>
         {% endif %}
