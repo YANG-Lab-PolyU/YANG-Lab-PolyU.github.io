@@ -385,13 +385,6 @@ h3 {
 }
 
 /* ===== Buttons ===== */
-.hero-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin: 20px 0 24px;
-}
-
 .btn-lab-primary,
 .btn-lab-secondary {
   display: inline-block;
@@ -669,7 +662,7 @@ h3 {
 }
 
 .home-directions-section h2 {
-  margin-top: 8px;
+  margin-top: 24px;
 }
 
 .highlight-paper-list {
