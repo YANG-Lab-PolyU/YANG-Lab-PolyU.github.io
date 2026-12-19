@@ -1,7 +1,8 @@
 # Research Students (Ph.D. & M.Phil. Students)
 # Add new student entries below; upload portrait to images/teampic/ (leave photo empty for initials avatar)
 
-- name: Kaifeng Jing
+- id: kaifeng-jing
+  name: Kaifeng Jing
   photo: kaifeng_jing.jpg
   role: Ph.D. Student (2024 May)
   email: kaifeng.jing@connect.polyu.hk
@@ -9,15 +10,17 @@
     - "M.S., Sichuan University"
     - "B.S., Sichuan University"
 
-- name: Qianyi Li
+- id: qianyi-li
+  name: Qianyi Li
   photo: qianyi_li.jpg
   role: Ph.D. Student (2024 Fall)
-  email: qianyik1.li@polyu.edu.hk
+  email: qian1.li@connect.polyu.hk
   education:
     - "M.S., The Hong Kong Polytechnic University"
     - "B.S., Southern University of Science and Technology"
 
-- name: Xi Yang
+- id: xi-yang
+  name: Xi Yang
   photo: xi_yang.jpg
   role: Ph.D. Student (2024 Fall)
   email: xixixi.yang@polyu.edu.hk
@@ -25,7 +28,8 @@
     - "M.S., Johns Hopkins University"
     - "B.S., The Hong Kong Polytechnic University"
 
-- name: Yingjie Hu
+- id: yingjie-hu
+  name: Yingjie Hu
   photo: yingjie_hu.jpg
   role: Ph.D. Student (2024 Fall)
   email: ying-jie.hu@polyu.edu.hk
@@ -33,14 +37,16 @@
     - "M.S., Shanxi Normal University"
     - "B.S., China University of Geosciences (Beijing)"
 
-- name: Yijia Zhang
+- id: yijia-zhang
+  name: Yijia Zhang
   photo: yijia_zhang.jpg
   role: Ph.D. Student (2025 Spring)
   email: zhangyj961021@163.com
   education:
     - "M.S., The University of New South Wales"
 
-- name: Wenjiang Ye
+- id: wenjiang-ye
+  name: Wenjiang Ye
   photo: wenjiang_ye.jpg
   role: Ph.D. Student (2025 Fall)
   email: ye_wenjiang@outlook.com
@@ -48,16 +54,36 @@
     - "M.S., Huazhong University of Science and Technology"
     - "B.S., Tianjin University"
 
-- name: Hengyu Zhang
+- id: hengyu-zhang
+  name: Hengyu Zhang
   photo: hengyu_zhang.jpg
   role: Dual Ph.D. Student with Zhejiang University (2025 Fall)
   email: 12326093@zju.edu.cn
   education:
     - "B.S., Harbin Engineering University"
 
-- name: Zhicheng Guan
+- id: zhicheng-guan
+  name: Zhicheng Guan
   photo: zhicheng_guan.jpg
   role: Ph.D. Student (2026 Fall)
   email: guanzc1@gmail.com
   education:
     - "B.S., The Chinese University of Hong Kong, Shenzhen"
+
+- id: yu-zou
+  name: Yu Zou
+  photo: yu_zou.jpg
+  photo_pos: "center 68%"
+  role: Ph.D. Student (2026 Fall)
+  email: doctoryu.zou@connect.polyu.hk
+  education:
+    - "M.S., Nankai University"
+    - "B.S., Huaqiao University"
+
+- id: yuxin-duan
+  name: Yuxin Duan
+  photo: yuxin_duan.jpg
+  role: M.Phil. Student (2026 Fall)
+  email: yuxinj.duan@connect.polyu.hk
+  education:
+    - "B.S., Hubei University of Technology"

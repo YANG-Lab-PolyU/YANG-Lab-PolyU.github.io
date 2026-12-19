@@ -1,16 +1,36 @@
 # Research Staff (Postdoctoral Fellows & Research Associates)
 # Add new staff entries below; upload portrait to images/teampic/
 
-- name: Dr. Hongsen Cui
+- id: hongsen-cui
+  name: Dr. Hongsen Cui
   photo: hongsen_cui.jpg
   role: Postdoctoral Research Fellow
   email: hongsen.cui@polyu.edu.hk
   education:
     - "Ph.D., Wuhan University"
 
-- name: Dr. Jiazheng Zhou
+- id: jiazheng-zhou
+  name: Dr. Jiazheng Zhou
   photo: jiazheng_zhou.jpg
   role: Postdoctoral Research Fellow (RGC Junior Research Fellow)
   email: jiazheng.zhou@foxmail.com
   education:
     - "Ph.D., Institute of Physics, Chinese Academy of Sciences"
+
+- id: lu-liu
+  name: Dr. Lu Liu
+  photo: lu_liu.jpg
+  role: Postdoctoral Research Fellow
+  email: lu-lucky.liu@polyu.edu.hk
+  education:
+    - "Postdoc, City University of Hong Kong"
+    - "Ph.D., Dalian Institute of Chemical Physics, Chinese Academy of Sciences"
+    - "B.S., Lanzhou University"
+
+- id: rui-wang
+  name: Dr. Rui Wang
+  photo: rui_wang.jpg
+  role: Postdoctoral Research Fellow
+  email: ru1wang@polyu.edu.hk
+  education:
+    - "Ph.D. (Polymer Chemistry and Physics), Nankai University"

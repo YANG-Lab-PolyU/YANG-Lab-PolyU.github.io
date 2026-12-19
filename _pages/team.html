@@ -21,14 +21,14 @@ permalink: /team/
 <nav class="section-jumps" aria-label="Jump to team section">
   <a href="#pi">Principal Investigator</a>
   <a href="#staff">Research Staff</a>
-  <a href="#students">Ph.D. Students</a>
+  <a href="#students">Research Students</a>
   <a href="#alumni">Alumni</a>
 </nav>
 
 {% assign pi = site.data.pi %}
 <section id="pi" class="team-section">
   <h2>Principal Investigator</h2>
-  <div class="pi-card">
+  <div id="{{ pi.id | default: 'guang-yang' }}" class="pi-card">
     <div class="pi-photo-col">
       <img src="{{ '/images/teampic/' | append: pi.photo | relative_url }}" alt="Portrait of {{ pi.name }}" class="pi-photo" data-lightbox-group="team-pi" data-lightbox-caption="{{ pi.name | escape }} — {{ pi.role | escape }}">
       <div class="pi-links">
@@ -62,10 +62,10 @@ permalink: /team/
   <h2>Research Staff</h2>
   <div class="member-grid">
     {% for member in site.data.team_members %}
-    <article class="member-card">
+    <article id="{{ member.id | default: member.name | slugify }}" class="member-card">
       <div class="member-photo-wrap">
         {% if member.photo and member.photo != "" %}
-        <img src="{{ '/images/teampic/' | append: member.photo | relative_url }}" alt="Portrait of {{ member.name }}" class="member-photo" data-lightbox-group="team-staff" data-lightbox-caption="{{ member.name | escape }} — {{ member.role | escape }}">
+        <img src="{{ '/images/teampic/' | append: member.photo | relative_url }}" alt="Portrait of {{ member.name }}" class="member-photo"{% if member.photo_pos %} style="object-position: {{ member.photo_pos }};"{% endif %} data-lightbox-group="team-staff" data-lightbox-caption="{{ member.name | escape }} — {{ member.role | escape }}">
         {% else %}
         <div class="member-avatar-fallback" aria-hidden="true">{{ member.name | slice: 0, 1 }}</div>
         {% endif %}
@@ -90,14 +90,14 @@ permalink: /team/
 </section>
 
 <section id="students" class="team-section">
-  <h2>Ph.D. Students</h2>
+  <h2>Research Students</h2>
   <div class="member-grid">
     {% for member in site.data.students %}
     {% assign name_parts = member.name | split: " " %}
-    <article class="member-card">
+    <article id="{{ member.id | default: member.name | slugify }}" class="member-card">
       <div class="member-photo-wrap">
         {% if member.photo and member.photo != "" %}
-        <img src="{{ '/images/teampic/' | append: member.photo | relative_url }}" alt="Portrait of {{ member.name }}" class="member-photo" data-lightbox-group="team-students" data-lightbox-caption="{{ member.name | escape }} — {{ member.role | escape }}">
+        <img src="{{ '/images/teampic/' | append: member.photo | relative_url }}" alt="Portrait of {{ member.name }}" class="member-photo"{% if member.photo_pos %} style="object-position: {{ member.photo_pos }};"{% endif %} data-lightbox-group="team-students" data-lightbox-caption="{{ member.name | escape }} — {{ member.role | escape }}">
         {% else %}
         <div class="member-avatar-fallback" aria-label="{{ member.name }}">{{ name_parts | first | slice: 0, 1 }}{{ name_parts | last | slice: 0, 1 }}</div>
         {% endif %}
@@ -134,7 +134,7 @@ permalink: /team/
       </thead>
       <tbody>
         {% for alum in site.data.alumni %}
-        <tr>
+        <tr id="{{ alum.id | default: alum.name | slugify }}">
           <td><strong>{{ alum.name }}</strong></td>
           <td>{{ alum.role }}</td>
           <td>{% if alum.destination and alum.destination != "" %}{{ alum.destination }}{% else %}&mdash;{% endif %}</td>

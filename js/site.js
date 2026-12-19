@@ -362,7 +362,6 @@
     var imgEl = null;
     var captionEl = null;
     var counterEl = null;
-    var extLinkEl = null;
     var prevNavBtn = null;
     var nextNavBtn = null;
     var closeBtn = null;
@@ -395,7 +394,6 @@
         '    <div class="lightbox-caption-bar">' +
         '      <span class="lightbox-counter"></span>' +
         '      <p class="lightbox-caption"></p>' +
-        '      <a class="lightbox-ext-link" href="" target="_blank" rel="noopener" hidden>View Paper &rarr;</a>' +
         "    </div>" +
         "  </div>" +
         "</div>";
@@ -406,7 +404,6 @@
       imgEl = lightboxEl.querySelector(".lightbox-img");
       captionEl = lightboxEl.querySelector(".lightbox-caption");
       counterEl = lightboxEl.querySelector(".lightbox-counter");
-      extLinkEl = lightboxEl.querySelector(".lightbox-ext-link");
       prevNavBtn = lightboxEl.querySelector(".lightbox-prev");
       nextNavBtn = lightboxEl.querySelector(".lightbox-next");
       closeBtn = lightboxEl.querySelector(".lightbox-close");
@@ -442,7 +439,7 @@
         "touchstart",
         function (e) {
           if (!isOpen || e.touches.length !== 1) return;
-          if (e.target.closest(".lightbox-close, .lightbox-nav, .lightbox-ext-link")) return;
+          if (e.target.closest(".lightbox-close, .lightbox-nav")) return;
           lbTouchActive = true;
           lbStartX = e.touches[0].clientX;
           lbStartY = e.touches[0].clientY;
@@ -553,13 +550,6 @@
       imgEl.classList.toggle("lightbox-img--light", item.surface === "light");
       captionEl.textContent = item.caption || "";
       counterEl.textContent = total > 1 ? idx + 1 + " / " + total : "";
-      if (item.link) {
-        extLinkEl.href = item.link;
-        extLinkEl.hidden = false;
-      } else {
-        extLinkEl.removeAttribute("href");
-        extLinkEl.hidden = true;
-      }
       prevNavBtn.hidden = total <= 1;
       nextNavBtn.hidden = total <= 1;
     }
@@ -707,7 +697,6 @@
 
         var alt = (innerImg && innerImg.getAttribute("alt")) || "";
         var caption = el.getAttribute("data-lightbox-caption") || alt;
-        var link = el.getAttribute("data-lightbox-link") || "";
         var surface =
           el.getAttribute("data-lightbox-surface") || (/\.png(\?|$)/i.test(src) ? "light" : "dark");
 
@@ -718,7 +707,6 @@
           src: src,
           alt: alt,
           caption: caption,
-          link: link,
           surface: surface,
         });
 
@@ -745,6 +733,44 @@
           openLightbox(groupName, idx);
         });
       })(triggers[t]);
+    }
+  }
+
+  /* 5. News timeline scroll-reveal & external paper link handling */
+  var newsLinks = document.querySelectorAll(".news-headline a[href], .timeline-text a[href]");
+  for (var nl = 0; nl < newsLinks.length; nl++) {
+    var href = newsLinks[nl].getAttribute("href") || "";
+    if (/^https?:\/\//i.test(href)) {
+      newsLinks[nl].setAttribute("target", "_blank");
+      newsLinks[nl].setAttribute("rel", "noopener");
+    }
+  }
+
+  var timelineWrap = document.getElementById("news-timeline");
+  if (timelineWrap && !prefersReducedMotion && "IntersectionObserver" in window) {
+    var tlItems = timelineWrap.querySelectorAll(".timeline-item");
+    if (tlItems.length > 0) {
+      timelineWrap.classList.add("timeline-reveal-ready");
+      var observer = new window.IntersectionObserver(
+        function (entries) {
+          var batchOrder = 0;
+          for (var eIdx = 0; eIdx < entries.length; eIdx++) {
+            var entry = entries[eIdx];
+            if (entry.isIntersecting) {
+              var el = entry.target;
+              var delay = Math.min(batchOrder * 45, 225);
+              batchOrder++;
+              el.style.transitionDelay = delay + "ms";
+              el.classList.add("is-in-view");
+              observer.unobserve(el);
+            }
+          }
+        },
+        { rootMargin: "0px 0px -30px 0px", threshold: 0.08 }
+      );
+      for (var ti = 0; ti < tlItems.length; ti++) {
+        observer.observe(tlItems[ti]);
+      }
     }
   }
 })();

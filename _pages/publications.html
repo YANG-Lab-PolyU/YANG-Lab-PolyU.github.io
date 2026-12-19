@@ -27,7 +27,7 @@ permalink: /publications/
     <div class="col-md-4">
       <article class="pub-highlight-card">
         {% if publi.image %}
-        <button type="button" class="pub-highlight-img-wrap lightbox-btn-reset" data-lightbox-group="pub-highlights" data-lightbox-src="{{ '/images/pubpic/' | append: publi.image | relative_url }}" data-lightbox-caption="{{ publi.title | escape }} ({{ publi.link.display | escape }})" data-lightbox-link="{{ publi.link.url }}" data-lightbox-surface="light" aria-label="Enlarge figure from {{ publi.title | escape }}">
+        <button type="button" class="pub-highlight-img-wrap lightbox-btn-reset" data-lightbox-group="pub-highlights" data-lightbox-src="{{ '/images/pubpic/' | append: publi.image | relative_url }}" data-lightbox-caption="{{ publi.title | escape }} ({{ publi.link.display | escape }})" data-lightbox-surface="light" aria-label="Enlarge figure from {{ publi.title | escape }}">
           <img src="{{ '/images/pubpic/' | append: publi.image | relative_url }}" alt="Figure from {{ publi.title | escape }}">
         </button>
         {% endif %}

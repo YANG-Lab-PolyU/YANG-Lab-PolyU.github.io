@@ -11,11 +11,42 @@ permalink: /news/
   Group milestones, research grants, accepted publications, invited talks, and new members ({{ site.data.news | size }} updates).
 </p>
 
-<ul class="news-archive-list">
-  {% for article in site.data.news %}
-  <li class="news-archive-item">
-    <span class="news-archive-date">{{ article.date }}</span>
-    <div class="news-archive-text">{{ article.headline | markdownify }}</div>
-  </li>
+{% assign years_str = "" %}
+{% for article in site.data.news %}
+  {% assign yr = article.date | split: " " | last %}
+  {% unless years_str contains yr %}
+    {% if years_str != "" %}{% assign years_str = years_str | append: "," %}{% endif %}
+    {% assign years_str = years_str | append: yr %}
+  {% endunless %}
+{% endfor %}
+{% assign news_years = years_str | split: "," %}
+
+<nav class="section-jumps" aria-label="Jump to news year">
+  {% for yr in news_years %}
+  <a href="#news-{{ yr }}">{{ yr }}</a>
   {% endfor %}
-</ul>
+</nav>
+
+<div class="news-timeline-wrap" id="news-timeline">
+  {% for yr in news_years %}
+  <section class="timeline-year-group" id="news-{{ yr }}" aria-labelledby="news-year-heading-{{ yr }}">
+    <h2 class="timeline-year-heading" id="news-year-heading-{{ yr }}">
+      <span>{{ yr }}</span>
+    </h2>
+    <ol class="news-timeline">
+      {% for article in site.data.news %}
+      {% assign item_yr = article.date | split: " " | last %}
+      {% if item_yr == yr %}
+      <li class="timeline-item">
+        <span class="timeline-dot" aria-hidden="true"></span>
+        <div class="timeline-card">
+          <time class="timeline-date">{{ article.date }}</time>
+          <div class="timeline-text">{{ article.headline | markdownify }}</div>
+        </div>
+      </li>
+      {% endif %}
+      {% endfor %}
+    </ol>
+  </section>
+  {% endfor %}
+</div>
