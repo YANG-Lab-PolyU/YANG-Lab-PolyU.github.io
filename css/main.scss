@@ -194,22 +194,49 @@ h3 {
   padding-bottom: 48px;
 }
 
-/* ===== Top Institutional Affiliation Ribbon (PolyU / FENG / EEE) ===== */
-.site-affiliation-bar {
+/* ===== Top Unified Masthead (YANG Lab@PolyU + PolyU / FENG / EEE) ===== */
+.site-masthead {
   background: #ffffff;
   border-top: 3px solid var(--polyu-burgundy);
   border-bottom: 1px solid #edf0f5;
 }
 
-.affiliation-bar-inner {
+.masthead-inner {
   display: flex;
   align-items: center;
-  justify-content: flex-start;
+  justify-content: space-between;
   flex-wrap: nowrap;
-  gap: clamp(8px, 1.8vw, 20px);
-  padding-top: clamp(7px, 1vw, 10px);
-  padding-bottom: clamp(7px, 1vw, 10px);
+  gap: clamp(16px, 2.5vw, 32px);
+  padding-top: clamp(10px, 1.2vw, 15px);
+  padding-bottom: clamp(10px, 1.2vw, 15px);
   overflow: hidden;
+}
+
+.masthead-brand {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-serif);
+  font-size: clamp(1.3rem, 2vw, 1.85rem);
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: var(--ink-primary);
+  text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.masthead-brand:hover,
+.masthead-brand:focus {
+  color: var(--polyu-burgundy);
+  text-decoration: none;
+}
+
+.masthead-affiliations {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: clamp(10px, 1.6vw, 22px);
+  min-width: 0;
 }
 
 .affil-logo-link {
@@ -232,18 +259,18 @@ h3 {
   object-fit: contain;
 }
 
-.affil-logo-polyu { height: clamp(12px, 3.6vw, 30px); }
-.affil-logo-feng  { height: clamp(12px, 3.6vw, 30px); }
-.affil-logo-eee   { height: clamp(11px, 3.3vw, 27px); }
+.affil-logo-polyu { height: clamp(24px, 3.3vw, 44px); }
+.affil-logo-feng  { height: clamp(24px, 3.3vw, 44px); }
+.affil-logo-eee   { height: clamp(22px, 3.0vw, 40px); }
 
 .affil-divider {
   width: 1px;
-  height: clamp(12px, 2.8vw, 22px);
+  height: clamp(20px, 2.6vw, 34px);
   background: #dce3ec;
   flex-shrink: 0;
 }
 
-/* ===== Sticky Navigation Bar (AllanLab DNA, PolyU Identity) ===== */
+/* ===== Sticky Navigation Bar ===== */
 .site-navbar {
   position: sticky;
   top: 0;
@@ -252,28 +279,26 @@ h3 {
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--border-hairline);
-  box-shadow: 0 1px 6px rgba(28, 36, 48, 0.05);
+  box-shadow: 0 1px 6px rgba(28, 36, 48, 0.045);
 }
 
 .site-navbar .container-fluid {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-start;
   flex-wrap: wrap;
-  min-height: 60px;
+  min-height: 48px;
 }
 
 .navbar-header {
-  display: flex;
+  display: none;
   align-items: center;
   justify-content: space-between;
 }
 
-.site-navbar .navbar-brand.site-brand {
+.mobile-nav-brand {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
-  height: 60px;
   font-family: var(--font-serif);
   font-size: 1.25rem;
   font-weight: 700;
@@ -281,16 +306,9 @@ h3 {
   text-decoration: none;
 }
 
-.site-navbar .navbar-brand.site-brand:hover {
+.mobile-nav-brand:hover {
   color: var(--polyu-burgundy);
   text-decoration: none;
-}
-
-.brand-emblem {
-  height: 28px;
-  width: auto;
-  display: block;
-  flex-shrink: 0;
 }
 
 .brand-at {
@@ -325,17 +343,17 @@ h3 {
 
 .navbar-nav {
   list-style: none;
-  margin: 0;
+  margin: 0 0 0 -14px;
   padding: 0;
   display: flex;
   align-items: center;
-  gap: 4px;
+  gap: 6px;
 }
 
 .navbar-nav > li > a {
   display: block;
-  padding: 19px 13px;
-  font-size: 0.94rem;
+  padding: 13px 14px;
+  font-size: 0.95rem;
   font-weight: 500;
   color: var(--ink-secondary);
   text-decoration: none;
@@ -1828,8 +1846,8 @@ body.lightbox-open {
 @media (min-width: 992px) {
   .news-panel {
     position: sticky;
-    top: 80px;
-    max-height: calc(100vh - 104px);
+    top: 68px;
+    max-height: calc(100vh - 92px);
     overflow-y: auto;
   }
 }
@@ -1847,8 +1865,8 @@ body.lightbox-open {
 
 @media (min-width: 768px) and (max-width: 991px) {
   .navbar-nav > li > a {
-    padding: 19px 10px;
-    font-size: 0.9rem;
+    padding: 13px 12px;
+    font-size: 0.92rem;
   }
   .pub-highlight-grid > .col-md-4 {
     flex: 0 0 50%;
@@ -1883,8 +1901,30 @@ body.lightbox-open {
   .site-main {
     padding-top: 18px;
   }
+  .masthead-inner {
+    justify-content: flex-start;
+    padding-top: 9px;
+    padding-bottom: 9px;
+  }
+  .masthead-brand {
+    display: none;
+  }
+  .masthead-affiliations {
+    gap: clamp(8px, 2.2vw, 14px);
+  }
+  .affil-logo-polyu { height: clamp(15px, 4.6vw, 24px); }
+  .affil-logo-feng  { height: clamp(15px, 4.6vw, 24px); }
+  .affil-logo-eee   { height: clamp(13.5px, 4.2vw, 22px); }
+  .affil-divider {
+    height: clamp(14px, 3.6vw, 20px);
+  }
+  .site-navbar .container-fluid {
+    min-height: 52px;
+  }
   .navbar-header {
+    display: flex;
     width: 100%;
+    min-height: 52px;
   }
   .navbar-toggle {
     display: inline-block;
@@ -1902,6 +1942,7 @@ body.lightbox-open {
   .navbar-nav {
     flex-direction: column;
     align-items: stretch;
+    margin-left: 0;
     gap: 0;
   }
   .navbar-nav > li > a {

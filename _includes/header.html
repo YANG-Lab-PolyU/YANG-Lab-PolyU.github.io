@@ -1,36 +1,40 @@
-<div class="site-affiliation-bar" role="region" aria-label="Institutional affiliations">
-  <div class="container-fluid affiliation-bar-inner">
-    <a class="affil-logo-link" href="https://www.polyu.edu.hk/" target="_blank" rel="noopener" title="The Hong Kong Polytechnic University">
-      <img src="{{ '/images/logopic/polyu.png' | relative_url }}" alt="The Hong Kong Polytechnic University" class="affil-logo affil-logo-polyu">
+<div class="site-masthead" role="banner">
+  <div class="container-fluid masthead-inner">
+    <a class="masthead-brand" href="{{ '/' | relative_url }}">
+      <span class="brand-text">YANG Lab<span class="brand-at">@PolyU</span></span>
     </a>
-    <span class="affil-divider" aria-hidden="true"></span>
-    <a class="affil-logo-link" href="https://www.polyu.edu.hk/feng/" target="_blank" rel="noopener" title="Faculty of Engineering, PolyU">
-      <img src="{{ '/images/logopic/feng.png' | relative_url }}" alt="Faculty of Engineering, PolyU" class="affil-logo affil-logo-feng">
-    </a>
-    <span class="affil-divider" aria-hidden="true"></span>
-    <a class="affil-logo-link" href="https://www.polyu.edu.hk/eee/" target="_blank" rel="noopener" title="Department of Electrical and Electronic Engineering, PolyU">
-      <img src="{{ '/images/logopic/eee.png' | relative_url }}" alt="Department of Electrical and Electronic Engineering, PolyU" class="affil-logo affil-logo-eee">
-    </a>
+    <div class="masthead-affiliations" aria-label="Institutional affiliations">
+      <a class="affil-logo-link" href="https://www.polyu.edu.hk/" target="_blank" rel="noopener" title="The Hong Kong Polytechnic University">
+        <img src="{{ '/images/logopic/polyu.png' | relative_url }}" alt="The Hong Kong Polytechnic University" class="affil-logo affil-logo-polyu">
+      </a>
+      <span class="affil-divider" aria-hidden="true"></span>
+      <a class="affil-logo-link" href="https://www.polyu.edu.hk/feng/" target="_blank" rel="noopener" title="Faculty of Engineering, PolyU">
+        <img src="{{ '/images/logopic/feng.png' | relative_url }}" alt="Faculty of Engineering, PolyU" class="affil-logo affil-logo-feng">
+      </a>
+      <span class="affil-divider" aria-hidden="true"></span>
+      <a class="affil-logo-link" href="https://www.polyu.edu.hk/eee/" target="_blank" rel="noopener" title="Department of Electrical and Electronic Engineering, PolyU">
+        <img src="{{ '/images/logopic/eee.png' | relative_url }}" alt="Department of Electrical and Electronic Engineering, PolyU" class="affil-logo affil-logo-eee">
+      </a>
+    </div>
   </div>
 </div>
 
-<header class="navbar navbar-default site-navbar" role="navigation" aria-label="Main navigation">
+<nav class="navbar navbar-default site-navbar" role="navigation" aria-label="Main navigation">
   <div class="container-fluid">
     <div class="navbar-header">
+      <a class="navbar-brand mobile-nav-brand" href="{{ '/' | relative_url }}">
+        <span class="brand-text">YANG Lab<span class="brand-at">@PolyU</span></span>
+      </a>
       <button type="button" class="navbar-toggle collapsed" id="nav-toggle-btn" aria-controls="navbar-collapse-1" aria-expanded="false">
         <span class="sr-only">Toggle navigation</span>
         <span class="icon-bar"></span>
         <span class="icon-bar"></span>
         <span class="icon-bar"></span>
       </button>
-      <a class="navbar-brand site-brand" href="{{ '/' | relative_url }}">
-        <img src="{{ '/images/logopic/polyu_emblem.png' | relative_url }}" alt="PolyU" class="brand-emblem">
-        <span class="brand-text">YANG Lab<span class="brand-at">@PolyU</span></span>
-      </a>
     </div>
 
     <div class="collapse navbar-collapse" id="navbar-collapse-1">
-      <ul class="nav navbar-nav navbar-right">
+      <ul class="nav navbar-nav">
         <li{% if page.url == '/' or page.url == '/index.html' %} class="active"{% endif %}><a href="{{ '/' | relative_url }}">Home</a></li>
         <li{% if page.url contains '/research' %} class="active"{% endif %}><a href="{{ '/research/' | relative_url }}">Research</a></li>
         <li{% if page.url contains '/team' %} class="active"{% endif %}><a href="{{ '/team/' | relative_url }}">Team</a></li>
@@ -40,4 +44,4 @@
       </ul>
     </div>
   </div>
-</header>
+</nav>
