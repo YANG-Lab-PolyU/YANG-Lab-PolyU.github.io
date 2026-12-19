@@ -1,26 +1,11 @@
 ---
-title: "Photos — YANG Lab@PolyU"
+title: "Group Photos — YANG Lab@PolyU"
 layout: piclay
-excerpt: "Group photos and lab activities of YANG Lab@PolyU."
+excerpt: "Group photos of YANG Lab@PolyU."
 permalink: /pictures/
 ---
 
-<h1>Group Photos</h1>
-
+<meta http-equiv="refresh" content="0; url={{ '/team/#photos' | relative_url }}">
 <p class="page-lead">
-  Moments from group celebrations, sports, and campus life at PolyU. Click any photo to view full size.
+  Group photos are now displayed on the <a href="{{ '/team/#photos' | relative_url }}">Team page &rarr;</a>.
 </p>
-
-<div class="gallery-grid">
-  {% for pic in site.data.gallery %}
-  <figure class="gallery-card">
-    <a href="{{ '/images/gallery/' | append: pic.image | relative_url }}" class="gallery-img-link" data-lightbox-group="group-photos" data-lightbox-caption="{{ pic.caption | escape }} — {{ pic.date | escape }}">
-      <img src="{{ '/images/gallery/' | append: pic.image | relative_url }}" alt="{{ pic.caption | escape }} ({{ pic.date | escape }})">
-    </a>
-    <figcaption>
-      <strong>{{ pic.caption }}</strong>
-      <span>{{ pic.date }}</span>
-    </figcaption>
-  </figure>
-  {% endfor %}
-</div>

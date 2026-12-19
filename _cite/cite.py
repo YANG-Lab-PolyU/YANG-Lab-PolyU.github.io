@@ -362,6 +362,10 @@ def main() -> int:
 
         if src.get("image"):
             pub_record["image"] = str(src["image"]).strip()
+        if src.get("header_image"):
+            pub_record["header_image"] = str(src["header_image"]).strip()
+        if src.get("showcase_image"):
+            pub_record["showcase_image"] = str(src["showcase_image"]).strip()
         if src.get("description"):
             pub_record["description"] = clean_text(str(src["description"]))
         if src.get("note"):

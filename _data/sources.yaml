@@ -53,7 +53,9 @@
   corresponding: true
 - id: doi:10.1038/s41893-025-01529-5
   highlight: true
+  header_image: ns2025_header.png
   image: ns2025_fig.png
+  showcase_image: ns2025_showcase.png
   description: Reductive cation strategy enabling ambient-air, scalable blade-coating of wide-bandgap perovskite solar cells and minimodules with suppressed oxidation and high stability.
 - id: doi:10.1038/s41560-025-01742-8
 - id: doi:10.1002/advs.202407401
@@ -75,7 +77,9 @@
 - id: doi:10.1002/smm2.1087
 - id: doi:10.1038/s41566-022-01033-8
   highlight: true
+  header_image: np2022_header.png
   image: np2022_fig.png
+  showcase_image: np2022_showcase.png
   description: Defect engineering in wide-bandgap perovskites suppressing phase segregation and non-radiative recombination for efficient monolithic perovskite–silicon tandem solar cells.
 - id: doi:10.1103/prxenergy.1.013004
 - id: doi:10.1002/adma.202110351
@@ -84,7 +88,9 @@
 - id: doi:10.1126/sciadv.abi8249
 - id: doi:10.1038/s41566-021-00829-4
   highlight: true
+  header_image: np2021_header.png
   image: np2021_fig.jpg
+  showcase_image: np2021_showcase.jpg
   description: Multifunctional passivation strategy achieving ultra-low photovoltage loss and enhanced operational stability in perovskite solar cells.
 - id: doi:10.1016/j.joule.2020.01.008
 - id: doi:10.1002/solr.201900482

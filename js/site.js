@@ -20,10 +20,12 @@
     });
   }
 
-  /* 2. Homepage showcase carousel (with touch swipe & mouse drag) */
-  var carouselApi = null;
-  var carousel = document.getElementById("lab-carousel");
-  if (carousel) {
+  /* 2. Swipeable Showcase Carousels (Home & Team Group Photos) */
+  var carouselsByGroup = {};
+  var carouselEls = document.querySelectorAll(".lab-carousel");
+
+  function initCarousel(carousel) {
+    var groupName = carousel.getAttribute("data-carousel-group") || carousel.id || "default";
     var track = carousel.querySelector(".lab-carousel-track");
     var slides = carousel.querySelectorAll(".lab-slide");
     var dots = carousel.querySelectorAll(".carousel-dot");
@@ -78,7 +80,7 @@
       }
       timer = window.setInterval(function () {
         showSlide(current + 1);
-      }, 5500);
+      }, 5000);
     }
 
     if (prevBtn) {
@@ -256,7 +258,7 @@
     showSlide(0, true);
     startAuto();
 
-    carouselApi = {
+    carouselsByGroup[groupName] = {
       goTo: function (idx) {
         showSlide(idx, true);
       },
@@ -272,6 +274,10 @@
         return Date.now() < suppressClickUntil;
       },
     };
+  }
+
+  for (var c = 0; c < carouselEls.length; c++) {
+    initCarousel(carouselEls[c]);
   }
 
   /* 3. Interactive Publications search & year/corresponding filter */
@@ -554,6 +560,22 @@
       nextNavBtn.hidden = total <= 1;
     }
 
+    function pauseAllCarousels() {
+      for (var key in carouselsByGroup) {
+        if (Object.prototype.hasOwnProperty.call(carouselsByGroup, key)) {
+          carouselsByGroup[key].pauseForLightbox();
+        }
+      }
+    }
+
+    function resumeAllCarousels() {
+      for (var key in carouselsByGroup) {
+        if (Object.prototype.hasOwnProperty.call(carouselsByGroup, key)) {
+          carouselsByGroup[key].resumeFromLightbox();
+        }
+      }
+    }
+
     function openLightbox(groupName, index) {
       var items = groups[groupName];
       if (!items || !items.length) return;
@@ -574,7 +596,7 @@
       lightboxEl.hidden = false;
       lightboxEl.setAttribute("aria-hidden", "false");
       document.body.classList.add("lightbox-open");
-      if (carouselApi) carouselApi.pauseForLightbox();
+      pauseAllCarousels();
 
       if (prefersReducedMotion) {
         figureWrapEl.style.transform = "translate3d(0, 0, 0) scale(1)";
@@ -607,8 +629,8 @@
       var item = items[activeIndex];
       lastTriggerEl = item.el;
 
-      if (activeGroup === "home-carousel" && carouselApi) {
-        carouselApi.goTo(activeIndex);
+      if (carouselsByGroup[activeGroup]) {
+        carouselsByGroup[activeGroup].goTo(activeIndex);
       }
 
       if (prefersReducedMotion) {
@@ -645,7 +667,7 @@
         figureWrapEl.style.transform = "";
         figureWrapEl.style.opacity = "";
         document.body.classList.remove("lightbox-open");
-        if (carouselApi) carouselApi.resumeFromLightbox();
+        resumeAllCarousels();
         if (lastTriggerEl && typeof lastTriggerEl.focus === "function") {
           lastTriggerEl.focus({ preventScroll: true });
         }
@@ -725,7 +747,8 @@
         }
 
         el.addEventListener("click", function (e) {
-          if (groupName === "home-carousel" && carouselApi && carouselApi.isClickSuppressed()) {
+          var linkedCarousel = carouselsByGroup[groupName];
+          if (linkedCarousel && linkedCarousel.isClickSuppressed()) {
             e.preventDefault();
             return;
           }

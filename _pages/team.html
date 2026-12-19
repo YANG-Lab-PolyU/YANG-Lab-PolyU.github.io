@@ -23,6 +23,7 @@ permalink: /team/
   <a href="#staff">Research Staff</a>
   <a href="#students">Research Students</a>
   <a href="#alumni">Alumni</a>
+  <a href="#photos">Group Photos</a>
 </nav>
 
 {% assign pi = site.data.pi %}
@@ -145,4 +146,23 @@ permalink: /team/
   </div>
 </section>
 
-<p class="section-more"><a href="{{ '/pictures/' | relative_url }}">View group photos &rarr;</a></p>
+<section id="photos" class="team-section">
+  <h2>Group Photos</h2>
+  <div id="team-gallery-carousel" class="lab-carousel team-gallery-carousel" data-carousel-group="team-gallery" role="region" aria-roledescription="carousel" aria-label="Group photos slideshow" tabindex="0">
+    <div class="lab-carousel-track">
+      {% for pic in site.data.gallery %}
+      <figure class="lab-slide{% if forloop.first %} active{% endif %}">
+        <img src="{{ '/images/gallery/' | append: pic.image | relative_url }}" alt="YANG Lab@PolyU {{ pic.caption | escape }} ({{ pic.date | escape }})" draggable="false" data-lightbox-group="team-gallery" data-lightbox-caption="{{ pic.caption | escape }} — {{ pic.date | escape }}">
+        <figcaption>{{ pic.caption }} &mdash; {{ pic.date }}</figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+    <button type="button" class="carousel-btn carousel-prev" aria-label="Previous group photo">&#8249;</button>
+    <button type="button" class="carousel-btn carousel-next" aria-label="Next group photo">&#8250;</button>
+    <div class="carousel-dots" role="tablist" aria-label="Choose a group photo">
+      {% for pic in site.data.gallery %}
+      <button type="button" class="carousel-dot{% if forloop.first %} active{% endif %}" data-slide="{{ forloop.index0 }}" aria-label="Photo {{ forloop.index }}"></button>
+      {% endfor %}
+    </div>
+  </div>
+</section>

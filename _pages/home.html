@@ -5,6 +5,36 @@ excerpt: "YANG Lab@PolyU at the Department of Electrical and Electronic Engineer
 permalink: /
 ---
 
+<div id="home-carousel" class="lab-carousel home-hero-carousel" data-carousel-group="home-carousel" role="region" aria-roledescription="carousel" aria-label="Lab and group highlights showcase" tabindex="0">
+  <div class="lab-carousel-track">
+    <figure class="lab-slide active">
+      <img src="{{ '/images/slider/home_solar.jpg' | relative_url }}" alt="Photovoltaic solar panel array representing perovskite and tandem solar module research" draggable="false" data-lightbox-group="home-carousel" data-lightbox-caption="Scalable perovskite single-junction and tandem photovoltaics">
+      <figcaption>Scalable perovskite single-junction and tandem photovoltaics</figcaption>
+    </figure>
+    <figure class="lab-slide">
+      <img src="{{ '/images/slider/campus_polyu.jpg' | relative_url }}" alt="The Hong Kong Polytechnic University campus" draggable="false" data-lightbox-group="home-carousel" data-lightbox-caption="Department of Electrical and Electronic Engineering, The Hong Kong Polytechnic University">
+      <figcaption>Department of Electrical and Electronic Engineering, The Hong Kong Polytechnic University</figcaption>
+    </figure>
+    {% for pic in site.data.gallery %}
+    <figure class="lab-slide">
+      <img src="{{ '/images/gallery/' | append: pic.image | relative_url }}" alt="YANG Lab@PolyU {{ pic.caption | escape }} ({{ pic.date | escape }})" draggable="false" data-lightbox-group="home-carousel" data-lightbox-caption="{{ pic.caption | escape }} — {{ pic.date | escape }}">
+      <figcaption>{{ pic.caption }} &mdash; {{ pic.date }}</figcaption>
+    </figure>
+    {% endfor %}
+  </div>
+  <button type="button" class="carousel-btn carousel-prev" aria-label="Previous slide">&#8249;</button>
+  <button type="button" class="carousel-btn carousel-next" aria-label="Next slide">&#8250;</button>
+  <div class="carousel-dots" role="tablist" aria-label="Choose a slide">
+    <button type="button" class="carousel-dot active" data-slide="0" aria-label="Slide 1"></button>
+    <button type="button" class="carousel-dot" data-slide="1" aria-label="Slide 2"></button>
+    {% for pic in site.data.gallery %}
+    {% assign dot_idx = forloop.index0 | plus: 2 %}
+    {% assign dot_num = dot_idx | plus: 1 %}
+    <button type="button" class="carousel-dot" data-slide="{{ dot_idx }}" aria-label="Slide {{ dot_num }}"></button>
+    {% endfor %}
+  </div>
+</div>
+
 <section class="hero-intro">
   <h1>Welcome to YANG Lab@PolyU</h1>
   <p class="lead-intro">
@@ -23,36 +53,7 @@ permalink: /
   </div>
 </section>
 
-<div id="lab-carousel" class="lab-carousel" role="region" aria-roledescription="carousel" aria-label="Lab highlights showcase" tabindex="0">
-  <div class="lab-carousel-track">
-    <figure class="lab-slide active">
-      <img src="{{ '/images/slider/home_solar.jpg' | relative_url }}" alt="Photovoltaic solar panel array representing perovskite and tandem solar module research" draggable="false" data-lightbox-group="home-carousel" data-lightbox-caption="Scalable perovskite single-junction and tandem photovoltaics">
-      <figcaption>Scalable perovskite single-junction and tandem photovoltaics</figcaption>
-    </figure>
-    <figure class="lab-slide">
-      <img src="{{ '/images/slider/campus_polyu.jpg' | relative_url }}" alt="The Hong Kong Polytechnic University campus" draggable="false" data-lightbox-group="home-carousel" data-lightbox-caption="Department of Electrical and Electronic Engineering, The Hong Kong Polytechnic University">
-      <figcaption>Department of Electrical and Electronic Engineering, The Hong Kong Polytechnic University</figcaption>
-    </figure>
-    <figure class="lab-slide">
-      <img src="{{ '/images/gallery/teachers_day_2026_09.jpg' | relative_url }}" alt="YANG Lab@PolyU Teacher's Day Celebration in September 2026" draggable="false" data-lightbox-group="home-carousel" data-lightbox-caption="Teacher's Day Celebration — Sep 2026">
-      <figcaption>Teacher's Day Celebration — Sep 2026</figcaption>
-    </figure>
-    <figure class="lab-slide">
-      <img src="{{ '/images/gallery/group_dinner_2025_09.jpg' | relative_url }}" alt="YANG Lab@PolyU Group Dinner in September 2025" draggable="false" data-lightbox-group="home-carousel" data-lightbox-caption="Group Dinner — Sep 2025">
-      <figcaption>Group Dinner — Sep 2025</figcaption>
-    </figure>
-  </div>
-  <button type="button" class="carousel-btn carousel-prev" aria-label="Previous slide">&#8249;</button>
-  <button type="button" class="carousel-btn carousel-next" aria-label="Next slide">&#8250;</button>
-  <div class="carousel-dots" role="tablist" aria-label="Choose a slide">
-    <button type="button" class="carousel-dot active" data-slide="0" aria-label="Slide 1"></button>
-    <button type="button" class="carousel-dot" data-slide="1" aria-label="Slide 2"></button>
-    <button type="button" class="carousel-dot" data-slide="2" aria-label="Slide 3"></button>
-    <button type="button" class="carousel-dot" data-slide="3" aria-label="Slide 4"></button>
-  </div>
-</div>
-
-<section class="home-section">
+<section class="home-section home-directions-section">
   <h2>Research Directions</h2>
   <div class="research-grid-mini">
     {% for topic in site.data.research %}
@@ -67,21 +68,29 @@ permalink: /
 
 <section class="home-section">
   <h2>Selected Highlights</h2>
-  <div class="highlight-list-home">
+  <div class="highlight-paper-list">
     {% for publi in site.data.publist %}
     {% if publi.highlight == 1 %}
-    <article class="highlight-mini-card">
+    {% assign zoom_img = publi.showcase_image | default: publi.image %}
+    <article class="highlight-paper-card">
       {% if publi.image %}
-      <div class="highlight-mini-thumb">
-        <button type="button" class="lightbox-btn-reset" data-lightbox-group="home-highlights" data-lightbox-src="{{ '/images/pubpic/' | append: publi.image | relative_url }}" data-lightbox-caption="{{ publi.title | escape }} ({{ publi.link.display | escape }})" data-lightbox-surface="light" aria-label="Enlarge figure from {{ publi.title | escape }}">
-          <img src="{{ '/images/pubpic/' | append: publi.image | relative_url }}" alt="Figure from {{ publi.title | escape }}">
-        </button>
-      </div>
+      <button type="button" class="highlight-paper-visual lightbox-btn-reset" data-lightbox-group="home-highlights" data-lightbox-src="{{ '/images/pubpic/' | append: zoom_img | relative_url }}" data-lightbox-caption="{{ publi.title | escape }} ({{ publi.link.display | escape }})" data-lightbox-surface="light" aria-label="Enlarge highlight paper: {{ publi.title | escape }}">
+        {% if publi.header_image %}
+        <div class="pub-header-band">
+          <img class="pub-header-shot" src="{{ '/images/pubpic/' | append: publi.header_image | relative_url }}" alt="Journal header, title, and authors for {{ publi.title | escape }}">
+        </div>
+        {% endif %}
+        <div class="pub-fig-band">
+          <img class="pub-fig-shot" src="{{ '/images/pubpic/' | append: publi.image | relative_url }}" alt="Figure from {{ publi.title | escape }}">
+        </div>
+      </button>
       {% endif %}
-      <div class="highlight-mini-body">
-        <h3><a href="{{ publi.link.url }}" target="_blank" rel="noopener">{{ publi.title }}</a></h3>
-        <p class="highlight-mini-venue">{{ publi.link.display }}</p>
-        {% if publi.description %}<p class="highlight-mini-desc">{{ publi.description }}</p>{% endif %}
+      <div class="highlight-paper-footer">
+        <div class="highlight-paper-meta">
+          <p class="highlight-mini-venue">{{ publi.link.display }}</p>
+          {% if publi.description %}<p class="highlight-mini-desc">{{ publi.description }}</p>{% endif %}
+        </div>
+        <a class="doi-pill" href="{{ publi.link.url }}" target="_blank" rel="noopener">DOI: {{ publi.doi }} &rarr;</a>
       </div>
     </article>
     {% endif %}
@@ -97,16 +106,4 @@ permalink: /
     with backgrounds in materials science, microelectronics, physics, or chemistry.
     <a href="{{ '/openings/' | relative_url }}">See openings and how to apply &rarr;</a>
   </p>
-</section>
-
-<section class="logo-strip" aria-label="Institutional affiliations">
-  <a href="https://www.polyu.edu.hk/" target="_blank" rel="noopener" title="The Hong Kong Polytechnic University">
-    <img src="{{ '/images/logopic/polyu.png' | relative_url }}" alt="The Hong Kong Polytechnic University logo" class="logo-polyu">
-  </a>
-  <a href="https://www.polyu.edu.hk/feng/" target="_blank" rel="noopener" title="Faculty of Engineering, PolyU">
-    <img src="{{ '/images/logopic/feng.png' | relative_url }}" alt="Faculty of Engineering, PolyU logo" class="logo-feng">
-  </a>
-  <a href="https://www.polyu.edu.hk/eee/" target="_blank" rel="noopener" title="Department of Electrical and Electronic Engineering, PolyU">
-    <img src="{{ '/images/logopic/eee.png' | relative_url }}" alt="Department of Electrical and Electronic Engineering, PolyU logo" class="logo-eee">
-  </a>
 </section>

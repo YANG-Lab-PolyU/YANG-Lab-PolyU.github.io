@@ -23,12 +23,15 @@ permalink: /publications/
   <div class="row pub-highlight-grid">
     {% for publi in site.data.publist %}
     {% if publi.highlight == 1 %}
-    {% assign hl_authors = publi.authors | escape | replace: "Guang Yang#*", "__GY_HS__" | replace: "Guang Yang*", "__GY_STAR__" | replace: "Guang Yang#", "__GY_HASH__" | replace: "Guang Yang", "<strong>Guang Yang</strong>" | replace: "__GY_HS__", "<strong>Guang Yang#*</strong>" | replace: "__GY_STAR__", "<strong>Guang Yang*</strong>" | replace: "__GY_HASH__", "<strong>Guang Yang#</strong>" %}
+    {% assign zoom_img = publi.showcase_image | default: publi.image %}
     <div class="col-md-4">
       <article class="pub-highlight-card">
         {% if publi.image %}
-        <button type="button" class="pub-highlight-img-wrap lightbox-btn-reset" data-lightbox-group="pub-highlights" data-lightbox-src="{{ '/images/pubpic/' | append: publi.image | relative_url }}" data-lightbox-caption="{{ publi.title | escape }} ({{ publi.link.display | escape }})" data-lightbox-surface="light" aria-label="Enlarge figure from {{ publi.title | escape }}">
-          <img src="{{ '/images/pubpic/' | append: publi.image | relative_url }}" alt="Figure from {{ publi.title | escape }}">
+        <button type="button" class="pub-highlight-img-wrap pub-highlight-visual lightbox-btn-reset" data-lightbox-group="pub-highlights" data-lightbox-src="{{ '/images/pubpic/' | append: zoom_img | relative_url }}" data-lightbox-caption="{{ publi.title | escape }} ({{ publi.link.display | escape }})" data-lightbox-surface="light" aria-label="Enlarge highlight paper: {{ publi.title | escape }}">
+          {% if publi.header_image %}
+          <img class="pub-card-header-img" src="{{ '/images/pubpic/' | append: publi.header_image | relative_url }}" alt="Journal header, title, and authors for {{ publi.title | escape }}">
+          {% endif %}
+          <img class="pub-card-fig-img" src="{{ '/images/pubpic/' | append: publi.image | relative_url }}" alt="Figure from {{ publi.title | escape }}">
         </button>
         {% endif %}
         <div class="pub-highlight-content">
@@ -37,7 +40,6 @@ permalink: /publications/
           {% if publi.description %}
           <p class="pub-highlight-desc">{{ publi.description }}</p>
           {% endif %}
-          <p class="pub-highlight-authors">{{ hl_authors }}</p>
           {% if publi.doi and publi.doi != "" %}
           <a class="doi-pill" href="{{ publi.link.url }}" target="_blank" rel="noopener">DOI: {{ publi.doi }}</a>
           {% endif %}

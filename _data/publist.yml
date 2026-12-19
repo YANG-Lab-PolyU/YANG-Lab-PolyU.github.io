@@ -318,6 +318,8 @@
     url: https://doi.org/10.1038/s41893-025-01529-5
     display: Nature Sustainability, 2025, 8(4), 456-463
   image: ns2025_fig.png
+  header_image: ns2025_header.png
+  showcase_image: ns2025_showcase.png
   description: Reductive cation strategy enabling ambient-air, scalable blade-coating of wide-bandgap perovskite solar cells and minimodules with suppressed oxidation and high stability.
   number: 61
 - title: Inorganic perovskite/organic tandem solar cells with 25.1% certified efficiency via bottom contact modulation
@@ -590,6 +592,8 @@
     url: https://doi.org/10.1038/s41566-022-01033-8
     display: Nature Photonics, 2022, 16(8), 588-594
   image: np2022_fig.png
+  header_image: np2022_header.png
+  showcase_image: np2022_showcase.png
   description: Defect engineering in wide-bandgap perovskites suppressing phase segregation and non-radiative recombination for efficient monolithic perovskite–silicon tandem solar cells.
   number: 43
 - title: Pathways to High Efficiency Perovskite Monolithic Solar Modules
@@ -667,6 +671,8 @@
     url: https://doi.org/10.1038/s41566-021-00829-4
     display: Nature Photonics, 2021, 15(9), 681-689
   image: np2021_fig.jpg
+  header_image: np2021_header.png
+  showcase_image: np2021_showcase.jpg
   description: Multifunctional passivation strategy achieving ultra-low photovoltage loss and enhanced operational stability in perovskite solar cells.
   number: 38
 - title: Blade-Coated Perovskites on Textured Silicon for 26%-Efficient Monolithic Perovskite/Silicon Tandem Solar Cells
