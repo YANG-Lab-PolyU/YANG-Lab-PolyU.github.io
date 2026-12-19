@@ -13,14 +13,15 @@ permalink: /research/
   Our latest results are posted promptly on the <a href="{{ '/publications/' | relative_url }}">Publications</a> page.
 </p>
 
-<div class="research-topics">
-  {% for topic in site.data.research %}
-  <article class="research-topic-card">
-    <div class="research-topic-media">
-      <img src="{{ '/images/' | append: topic.image | relative_url }}" alt="{{ topic.title | escape }}" data-lightbox-group="research-topics" data-lightbox-caption="{{ topic.title | escape }}"{% if topic.image contains 'pubpic/' %} data-lightbox-surface="light"{% endif %}>
-    </div>
-    <div class="research-topic-body">
-      <h2>{{ topic.title }}</h2>
+<section class="research-directions-section">
+  <h2>Research Directions</h2>
+  <div class="research-topics">
+    {% for topic in site.data.research %}
+    <article class="research-topic-card">
+      <div class="research-card-head">
+        <span class="research-num" aria-hidden="true">{{ forloop.index }}</span>
+        <h3>{{ topic.title }}</h3>
+      </div>
       <p>{{ topic.summary }}</p>
       {% if topic.tags %}
       <ul class="topic-tags">
@@ -29,10 +30,10 @@ permalink: /research/
         {% endfor %}
       </ul>
       {% endif %}
-    </div>
-  </article>
-  {% endfor %}
-</div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
 
 <section class="research-highlights-section">
   <h2>Representative Publications</h2>

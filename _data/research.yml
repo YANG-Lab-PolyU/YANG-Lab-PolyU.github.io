@@ -7,7 +7,6 @@
     - Perovskite–Silicon
     - All-Perovskite
     - Perovskite–OPV
-  image: pubpic/np2022_fig.png
 
 - title: High-Throughput Scalable Module Manufacturing
   summary: >
@@ -16,7 +15,6 @@
     - Ambient-Air Processing
     - Scalable Modules
     - Tandem Modules
-  image: pubpic/ns2025_fig.png
 
 - title: Optoelectronic Device Physics & Characterization
   summary: >
@@ -25,7 +23,6 @@
     - Defect Physics
     - Interface Passivation
     - LEDs & Photodetectors
-  image: pubpic/np2021_fig.jpg
 
 - title: Solar-Driven Energy & Water Applications
   summary: >
@@ -34,4 +31,3 @@
     - Floating Solar Desalination
     - Solar Hydrogen Generation
     - Sustainability
-  image: slider/home_solar.jpg

@@ -58,7 +58,10 @@ permalink: /
   <div class="research-grid-mini">
     {% for topic in site.data.research %}
     <article class="research-mini-card">
-      <h3>{{ topic.title }}</h3>
+      <div class="research-card-head">
+        <span class="research-num" aria-hidden="true">{{ forloop.index }}</span>
+        <h3>{{ topic.title }}</h3>
+      </div>
       <p>{{ topic.summary }}</p>
     </article>
     {% endfor %}
