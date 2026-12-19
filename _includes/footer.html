@@ -1,13 +1,13 @@
 <footer id="footer" class="site-footer" role="contentinfo">
   <div class="container-fluid">
-    <div class="row">
-      <div class="col-sm-4 footer-col">
+    <div class="footer-grid">
+      <div class="footer-col">
         <p class="footer-heading">{{ site.lab.name }}</p>
         <p>Perovskite Optoelectronics &amp; Tandem Photovoltaics Research Group led by <strong>{{ site.lab.pi }}</strong>.</p>
         <p class="footer-meta">&copy; {{ site.time | date: "%Y" }} {{ site.lab.name }}. Built with <a href="https://jekyllrb.com/" target="_blank" rel="noopener">Jekyll</a> based on the <a href="https://github.com/mpa139/allanlab" target="_blank" rel="noopener">AllanLab</a> template.</p>
       </div>
 
-      <div class="col-sm-4 footer-col">
+      <div class="footer-col">
         <p class="footer-heading">Affiliation</p>
         <p>
           <a href="https://www.polyu.edu.hk/eee/" target="_blank" rel="noopener">{{ site.lab.department }}</a><br>
@@ -16,7 +16,7 @@
         </p>
       </div>
 
-      <div class="col-sm-4 footer-col">
+      <div class="footer-col">
         <p class="footer-heading">Contact</p>
         <p>
           DE624, Wing DE, The Hong Kong Polytechnic University<br>
@@ -24,6 +24,13 @@
           Email: <a href="mailto:{{ site.lab.email }}">{{ site.lab.email }}</a><br>
           Tel: <a href="tel:{{ site.lab.phone_href }}">{{ site.lab.phone }}</a>
         </p>
+      </div>
+
+      <div class="footer-col footer-qr-col">
+        <p class="footer-heading">Scan to Visit</p>
+        <button type="button" class="footer-qr-btn lightbox-btn-reset" data-lightbox-group="site-qr" data-lightbox-src="{{ '/images/qr_yanglab.svg' | relative_url }}" data-lightbox-caption="Scan to visit YANG Lab@PolyU (https://yang-lab-polyu.github.io/)" data-lightbox-surface="dark" aria-label="Enlarge YANG Lab@PolyU website QR code">
+          <img src="{{ '/images/qr_yanglab.svg' | relative_url }}" alt="QR code for YANG Lab@PolyU website" class="footer-qr-img" width="112" height="132">
+        </button>
       </div>
     </div>
   </div>

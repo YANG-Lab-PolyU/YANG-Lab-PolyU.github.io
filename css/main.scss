@@ -1615,9 +1615,20 @@ h3 {
 .site-footer {
   background: var(--bg-subtle);
   border-top: 1px solid var(--border-hairline);
-  padding: 32px 0 26px;
+  padding: 34px 0 28px;
   color: var(--ink-secondary);
   font-size: 0.88rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr 1.15fr auto;
+  gap: 32px;
+  align-items: start;
+}
+
+.footer-col {
+  min-width: 0;
 }
 
 .footer-heading {
@@ -1631,6 +1642,33 @@ h3 {
 .footer-meta {
   font-size: 0.82rem;
   color: var(--ink-muted);
+}
+
+.footer-qr-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.footer-qr-btn {
+  width: auto;
+  display: inline-block;
+  border-radius: 8px;
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.24s ease;
+}
+
+.footer-qr-btn:hover {
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 6px 18px rgba(28, 36, 48, 0.12);
+}
+
+.footer-qr-img {
+  width: 112px;
+  height: auto;
+  display: block;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(28, 36, 48, 0.06);
 }
 
 .not-found-box {
@@ -1909,6 +1947,14 @@ body.lightbox-open {
   .pi-photo {
     max-width: 220px;
   }
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 32px;
+  }
+  .footer-qr-col {
+    align-items: flex-start;
+    text-align: left;
+  }
 }
 
 @media (max-width: 767px) {
@@ -1975,8 +2021,15 @@ body.lightbox-open {
   .research-grid-mini,
   .research-topics,
   .member-grid,
-  .gallery-grid {
+  .gallery-grid,
+  .footer-grid {
     grid-template-columns: 1fr;
+  }
+  .footer-grid {
+    gap: 18px;
+  }
+  .footer-qr-img {
+    width: 120px;
   }
   .highlight-paper-footer {
     flex-direction: column;
