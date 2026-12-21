@@ -12,6 +12,12 @@
 #   GitHub Actions (_cite/cite.py) automatically fetches complete authors, journal, volume, issue,
 #   pages, and DOI links from CrossRef/Manubot and updates _data/publist.yml.
 
+- title: Searching for Stable and Efficient Formamidinium-Cesium-Dimethylammonium Triple Cation Iodide-only Wide Bandgap Perovskite
+  authors: Hangyu Gu, Zhifang Shi, Guang Yang, Huanxin Guo, Haoliang Wang, Mengru Wang, He Liu, Xingjian Ying, Chengbin Fei, Ziyuan Huang, Jinsong Huang*
+  journal: ''
+  year: 2026
+  status: Accepted
+
 - title: Stable Pure-Iodide Perovskite/Silicon Tandems via Uniform Cation Distribution
   authors: Kaifeng Jing†, Hengyu Zhang†, Anqi Lv†, Daoyong Zhang, Jiazheng Zhou, Yingjie Hu, Qianyi Li, Wenjiang Ye, Zhicheng Guan, Yu Han, Meizi Wu, Patrick W. K. Fong, Peng Tao, Zhenrong Wang, Chang Yan, Hao Xia, Chenxia Kan, Zhiwei Ren, Jun Yin, Zhenyi Ni, Xuegong Yu, Deren Yang, Yi Hou*, Jinsong Huang*, Pengjie Hang*, Gang Li*, Guang Yang*
   journal: Nature Communications
