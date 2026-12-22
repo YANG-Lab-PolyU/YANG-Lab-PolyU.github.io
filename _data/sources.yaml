@@ -36,7 +36,8 @@
 - id: doi:10.1007/s44503-026-00013-1
   corresponding: true
   highlight: true
-  image: watt2026_summary.svg
+  image: watt2026_fig.png
+  header_image: watt2026_header.png
   description: Targeting defects at grain boundaries makes recombination more uniform and slows light-induced degradation in perovskite solar cells.
   note: Highlighted by Prof. Nam-Gyu Park (Watt)
   note_url: https://doi.org/10.1007/s44503-026-00015-z

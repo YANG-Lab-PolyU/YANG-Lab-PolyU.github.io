@@ -43,7 +43,7 @@ permalink: /research/
     {% assign zoom_img = publi.showcase_image | default: publi.image %}
     <div class="col-md-4">
       <article class="pub-highlight-card">
-        {% if publi.image == "np2025_review.png" %}
+        {% if publi.image == "np2025_review.png" or publi.image == "watt2026_fig.png" %}
           {% include tandem-pair.html group="research-highlights" %}
         {% elsif publi.image %}
         <button type="button" class="pub-highlight-img-wrap pub-highlight-visual lightbox-btn-reset" data-lightbox-group="research-highlights" data-lightbox-src="{{ '/images/pubpic/' | append: zoom_img | relative_url }}" data-lightbox-caption="{{ publi.title | escape }} ({{ publi.link.display | escape }})" data-lightbox-surface="light" aria-label="Enlarge highlight paper: {{ publi.title | escape }}">

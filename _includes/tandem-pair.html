@@ -1,8 +1,11 @@
 <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center;gap:10px;padding:10px;background:white">
   {% for panel in (1..2) %}
     {% if panel == 1 %}
-      {% assign panel_file = publi.image %}
+      {% assign panel_file = publi.header_image | default: publi.image %}
       {% assign panel_alt = publi.title %}
+    {% elsif publi.image == "watt2026_fig.png" %}
+      {% assign panel_file = publi.image %}
+      {% assign panel_alt = 'Inter-grain recombination and defect passivation at perovskite grain boundaries' %}
     {% else %}
       {% assign panel_file = 'np2025_tandem.png' %}
       {% assign panel_alt = 'Perovskite/silicon tandem cell architectures, energy losses and efficiency records' %}
