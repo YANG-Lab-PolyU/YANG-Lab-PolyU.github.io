@@ -34,3 +34,11 @@
   email: ru1wang@polyu.edu.hk
   education:
     - "Ph.D. (Polymer Chemistry and Physics), Nankai University"
+
+- id: zhihao-zhang
+  name: Dr. Zhihao Zhang
+  photo: zhihao_zhang.jpg
+  role: Postdoctoral Research Fellow
+  email: zhi-hao.zhang@polyu.edu.hk
+  education:
+    - "Ph.D., Sichuan University"
