@@ -62,6 +62,9 @@
   corresponding: true
 - id: doi:10.1038/s41566-025-01732-y
   corresponding: true
+  highlight: true
+  image: np2025_review.png
+  description: A review of efficiency, long-term stability and manufacturing challenges for perovskite/silicon tandem solar cells.
 - id: doi:10.1038/s41893-025-01529-5
   highlight: true
   header_image: ns2025_header.png
