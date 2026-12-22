@@ -121,6 +121,34 @@ permalink: /team/
 
 <section id="visiting" class="team-section">
   <h2>Visiting Staff and Student</h2>
+  <div class="member-grid">
+    {% for member in site.data.visiting %}
+    {% assign name_parts = member.name | split: " " %}
+    <article id="{{ member.id | default: member.name | slugify }}" class="member-card">
+      <div class="member-photo-wrap">
+        {% if member.photo and member.photo != "" %}
+        <img src="{{ '/images/teampic/' | append: member.photo | relative_url }}" alt="Portrait of {{ member.name }}" class="member-photo"{% if member.photo_pos %} style="object-position: {{ member.photo_pos }};"{% endif %} data-lightbox-group="team-visiting" data-lightbox-caption="{{ member.name | escape }} — {{ member.role | escape }}">
+        {% else %}
+        <div class="member-avatar-fallback" aria-label="{{ member.name }}">{{ name_parts | first | slice: 0, 1 }}{{ name_parts | last | slice: 0, 1 }}</div>
+        {% endif %}
+      </div>
+      <div class="member-details">
+        <h3>{{ member.name }}</h3>
+        <p class="member-role">{{ member.role }}</p>
+        {% if member.education %}
+        <ul class="member-edu">
+          {% for ed in member.education %}
+          <li>{{ ed }}</li>
+          {% endfor %}
+        </ul>
+        {% endif %}
+        {% if member.email %}
+        <p class="member-email"><a href="mailto:{{ member.email }}">{{ member.email }}</a></p>
+        {% endif %}
+      </div>
+    </article>
+    {% endfor %}
+  </div>
 </section>
 
 <section id="alumni" class="team-section">
