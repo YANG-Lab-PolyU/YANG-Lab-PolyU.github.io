@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 580" width="1000" height="580">
+<title>Stabilizing high-efficiency perovskite solar cells by homogenizing inter-grain recombination</title>
+<rect width="1000" height="580" fill="#f0f6f7"/>
+<path fill="#0c3647" d="M0 0H1000V314H0Z"/>
+<g font-family="Arial, sans-serif">
+<text x="44" y="62" fill="#80e3cf" font-weight="bold" font-size="30">Watt   /   2026</text>
+<text x="954" y="62" text-anchor="end" fill="#cee3eb" font-size="26">Hengyu Zhang et al.</text>
+<text fill="white" font-family="Georgia, serif" font-size="48" font-weight="bold">
+<tspan x="44" y="137">Stabilizing high-efficiency perovskite</tspan>
+<tspan x="44" y="198">solar cells by homogenizing</tspan>
+<tspan x="44" y="259">inter-grain recombination</tspan></text>
+<path stroke="#acc6cc" stroke-width="2" d="M493 354V538"/>
+<g font-size="28" fill="#234755">
+<text x="44" y="379">Power conversion efficiency</text>
+<text x="535" y="379">T90 lifetime</text>
+<text x="44" y="531">Perovskite solar cells</text>
+<text x="535" y="531">Continuous 1-sun illumination</text>
+</g>
+<g fill="#006d69" font-size="72" font-weight="bold">
+<text x="40" y="471">≈26.55%</text>
+<text x="531" y="471">&gt;2,200 h</text>
+</g></g></svg>
