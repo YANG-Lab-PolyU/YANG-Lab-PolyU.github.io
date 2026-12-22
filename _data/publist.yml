@@ -328,10 +328,12 @@
   doi: 10.1038/s41566-025-01732-y
   status: ''
   corresponding: true
-  highlight: 0
+  highlight: 1
   link:
     url: https://doi.org/10.1038/s41566-025-01732-y
     display: Nature Photonics, 2025, 19(9), 913-924
+  image: np2025_review.png
+  description: A review of efficiency, long-term stability and manufacturing challenges for perovskite/silicon tandem solar cells.
   number: 62
 - title: Reductive cation for scalable wide-bandgap perovskite solar cells in ambient air
   authors: Guang Yang, Hangyu Gu, Jun Yin, Chengbin Fei, Zhifang Shi, Xiaoqiang Shi, Xingjian Ying, Jinsong Huang
