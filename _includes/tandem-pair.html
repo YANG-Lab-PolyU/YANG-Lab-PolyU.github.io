@@ -1,0 +1,15 @@
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center;gap:10px;padding:10px;background:white">
+  {% for panel in (1..2) %}
+    {% if panel == 1 %}
+      {% assign panel_file = publi.image %}
+      {% assign panel_alt = publi.title %}
+    {% else %}
+      {% assign panel_file = 'np2025_tandem.png' %}
+      {% assign panel_alt = 'Perovskite/silicon tandem cell architectures, energy losses and efficiency records' %}
+    {% endif %}
+    {% assign panel_url = '/images/pubpic/' | append: panel_file | relative_url %}
+    <button type="button" class="lightbox-btn-reset" data-lightbox-group="{{ include.group }}" data-lightbox-src="{{ panel_url }}" data-lightbox-caption="{{ panel_alt | escape }} ({{ publi.link.display | escape }})" data-lightbox-surface="light" aria-label="Enlarge: {{ panel_alt | escape }}">
+      <img src="{{ panel_url }}" alt="{{ panel_alt | escape }}" style="display:block;width:100%;height:auto;object-fit:contain">
+    </button>
+  {% endfor %}
+</div>
