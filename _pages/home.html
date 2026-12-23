@@ -5,36 +5,6 @@ excerpt: "YANG Lab@PolyU at the Department of Electrical and Electronic Engineer
 permalink: /
 ---
 
-<div id="home-carousel" class="lab-carousel home-hero-carousel" data-carousel-group="home-carousel" role="region" aria-roledescription="carousel" aria-label="Lab and group highlights showcase" tabindex="0">
-  <div class="lab-carousel-track">
-    <figure class="lab-slide active">
-      <img src="{{ '/images/slider/home_solar.jpg' | relative_url }}" alt="Photovoltaic solar panel array representing perovskite and tandem solar module research" draggable="false" data-lightbox-group="home-carousel" data-lightbox-caption="Scalable perovskite single-junction and tandem photovoltaics">
-      <figcaption>Scalable perovskite single-junction and tandem photovoltaics</figcaption>
-    </figure>
-    <figure class="lab-slide">
-      <img src="{{ '/images/slider/campus_polyu.jpg' | relative_url }}" alt="The Hong Kong Polytechnic University campus" draggable="false" data-lightbox-group="home-carousel" data-lightbox-caption="Department of Electrical and Electronic Engineering, The Hong Kong Polytechnic University">
-      <figcaption>Department of Electrical and Electronic Engineering, The Hong Kong Polytechnic University</figcaption>
-    </figure>
-    {% for pic in site.data.gallery %}
-    <figure class="lab-slide">
-      <img src="{{ '/images/gallery/' | append: pic.image | relative_url }}" alt="YANG Lab@PolyU {{ pic.caption | escape }} ({{ pic.date | escape }})" draggable="false" data-lightbox-group="home-carousel" data-lightbox-caption="{{ pic.caption | escape }} — {{ pic.date | escape }}">
-      <figcaption>{{ pic.caption }} &mdash; {{ pic.date }}</figcaption>
-    </figure>
-    {% endfor %}
-  </div>
-  <button type="button" class="carousel-btn carousel-prev" aria-label="Previous slide">&#8249;</button>
-  <button type="button" class="carousel-btn carousel-next" aria-label="Next slide">&#8250;</button>
-  <div class="carousel-dots" role="tablist" aria-label="Choose a slide">
-    <button type="button" class="carousel-dot active" data-slide="0" aria-label="Slide 1"></button>
-    <button type="button" class="carousel-dot" data-slide="1" aria-label="Slide 2"></button>
-    {% for pic in site.data.gallery %}
-    {% assign dot_idx = forloop.index0 | plus: 2 %}
-    {% assign dot_num = dot_idx | plus: 1 %}
-    <button type="button" class="carousel-dot" data-slide="{{ dot_idx }}" aria-label="Slide {{ dot_num }}"></button>
-    {% endfor %}
-  </div>
-</div>
-
 <section class="hero-intro">
   <h1>Welcome to YANG Lab@PolyU</h1>
   <p class="lead-intro">
