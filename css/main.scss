@@ -2105,3 +2105,28 @@ body.lightbox-open {
     transform: none !important;
   }
 }
+
+.paired-paper-title {
+  margin: 0;
+  padding: 16px 16px 0;
+  font-size: 1.16rem;
+  line-height: 1.35;
+}
+.paired-paper-images {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 12px;
+  padding: 12px;
+  background: white;
+}
+.paired-paper-panel { display: flex; flex-direction: column; min-width: 0; }
+.paired-paper-panel .lightbox-btn-reset { flex: 1; background: white; }
+.paired-original { text-align: center; font-size: .82rem; padding: 8px 0 2px; }
+.pub-highlight-card, .highlight-paper-card { container-type: inline-size; }
+@container (max-width: 560px) {
+  .paired-paper-images { grid-template-columns: minmax(0,1fr); }
+}
+.lightbox-img:is([src*="/np2025_"], [src*="/watt2026_"]) {
+  max-width: 94vw;
+  touch-action: pinch-zoom;
+}
