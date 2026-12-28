@@ -25,11 +25,12 @@
   year: 2026
   doi: 10.1002/adma.76178
 
-- title: Stable Pure-Iodide Perovskite/Silicon Tandems via Uniform Cation Distribution
+- id: doi:10.1038/s41467-026-81009-2
+  title: Stable pure-iodide perovskite/silicon tandems via uniform cation distribution
   authors: Kaifeng Jing†, Hengyu Zhang†, Anqi Lv†, Daoyong Zhang, Jiazheng Zhou, Yingjie Hu, Qianyi Li, Wenjiang Ye, Zhicheng Guan, Yu Han, Meizi Wu, Patrick W. K. Fong, Peng Tao, Zhenrong Wang, Chang Yan, Hao Xia, Chenxia Kan, Zhiwei Ren, Jun Yin, Zhenyi Ni, Xuegong Yu, Deren Yang, Yi Hou*, Jinsong Huang*, Pengjie Hang*, Gang Li*, Guang Yang*
   journal: Nature Communications
   year: 2026
-  status: Accepted
+  doi: 10.1038/s41467-026-81009-2
   corresponding: true
 - id: doi:10.1038/s41893-026-01991-9
 - id: doi:10.1016/j.joule.2026.102671
