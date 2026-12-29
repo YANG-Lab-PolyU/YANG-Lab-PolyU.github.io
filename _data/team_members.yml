@@ -19,6 +19,15 @@
   education:
     - "Ph.D., Wuhan University"
 
+- id: rui-wang
+  name: Dr. Rui Wang
+  photo: rui_wang.jpg
+  role: Postdoctoral Research Fellow
+  since: Sep 2026
+  email: ru1wang@polyu.edu.hk
+  education:
+    - "Ph.D. (Polymer Chemistry and Physics), Nankai University"
+
 - id: lu-liu
   name: Dr. Lu Liu
   photo: lu_liu.jpg
@@ -29,15 +38,6 @@
     - "Postdoc, City University of Hong Kong"
     - "Ph.D., Dalian Institute of Chemical Physics, Chinese Academy of Sciences"
     - "B.S., Lanzhou University"
-
-- id: rui-wang
-  name: Dr. Rui Wang
-  photo: rui_wang.jpg
-  role: Postdoctoral Research Fellow
-  since: Sep 2026
-  email: ru1wang@polyu.edu.hk
-  education:
-    - "Ph.D. (Polymer Chemistry and Physics), Nankai University"
 
 - id: zhihao-zhang
   name: Dr. Zhihao Zhang
