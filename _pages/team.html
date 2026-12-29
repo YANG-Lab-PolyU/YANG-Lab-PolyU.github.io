@@ -70,7 +70,7 @@ permalink: /team/
       </div>
       <div class="member-details">
         <h3>{{ member.name }}</h3>
-        <p class="member-role">{{ member.role }}</p>
+        <p class="member-role">{{ member.role }}{% if member.since %}<br><span>Since {{ member.since }}</span>{% endif %}</p>
         {% if member.education %}
         <ul class="member-edu">
           {% for ed in member.education %}

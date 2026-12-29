@@ -5,6 +5,7 @@
   name: Dr. Hongsen Cui
   photo: hongsen_cui.jpg
   role: Postdoctoral Research Fellow
+  since: Sep 2025
   email: hongsen.cui@polyu.edu.hk
   education:
     - "Ph.D., Wuhan University"
@@ -13,6 +14,7 @@
   name: Dr. Jiazheng Zhou
   photo: jiazheng_zhou.jpg
   role: Postdoctoral Research Fellow (RGC Junior Research Fellow)
+  since: Oct 2024
   email: jiazheng.zhou@foxmail.com
   education:
     - "Ph.D., Institute of Physics, Chinese Academy of Sciences"
@@ -21,6 +23,7 @@
   name: Dr. Lu Liu
   photo: lu_liu.jpg
   role: Postdoctoral Research Fellow
+  since: Oct 2026
   email: lu-lucky.liu@polyu.edu.hk
   education:
     - "Postdoc, City University of Hong Kong"
@@ -31,6 +34,7 @@
   name: Dr. Rui Wang
   photo: rui_wang.jpg
   role: Postdoctoral Research Fellow
+  since: Sep 2026
   email: ru1wang@polyu.edu.hk
   education:
     - "Ph.D. (Polymer Chemistry and Physics), Nankai University"
@@ -39,6 +43,7 @@
   name: Dr. Zhihao Zhang
   photo: zhihao_zhang.jpg
   role: Postdoctoral Research Fellow
+  since: Dec 2026
   email: zhi-hao.zhang@polyu.edu.hk
   education:
     - "Ph.D., Sichuan University"
