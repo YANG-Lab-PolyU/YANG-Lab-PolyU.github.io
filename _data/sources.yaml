@@ -12,6 +12,13 @@
 #   GitHub Actions (_cite/cite.py) automatically fetches complete authors, journal, volume, issue,
 #   pages, and DOI links from CrossRef/Manubot and updates _data/publist.yml.
 
+- title: Rapid Self-Assembly of Hole-Selective Molecules for Perovskite Solar Cells and Modules
+  authors: Chuan Peng, Yinghao Xu, Wenjiang Ye, Yingjie Hu, Yansong Ge, Yifan Liao, Yifan Liu, Ti Wang, Wenbo Li, Zhinan Zhang, Sifan Chen, Sixiong Li, Shengjie Du, Lixin Zhang, Bin Hua, Zhifang Shi, Tong Zhu, Guang Yang, Zhenhua Yu
+  journal: ACS Energy Letters
+  year: 2026
+  doi: 10.1021/acsenergylett.6c03458
+  url: https://pubs.acs.org/aelccp/article/doi/10.1021/acsenergylett.6c03458/5502644/Rapid-Self-Assembly-of-Hole-Selective-Molecules
+
 - title: Hydroxyl-assisted phase manipulation enables efficient and stable quasi-2D perovskite solar cells and modules
   authors: Zhiyuan Xu†, Xiaohui Wang†*, Ke Wang†, Zhijun Li, Zhihao Guo, Daming Zheng, Jiazheng Zhou, Tao Zhu, Bingcheng Yu, Kuan Liu, Guang Yang, Zhigang Zang*, Gang Li*
   journal: Nature Communications
