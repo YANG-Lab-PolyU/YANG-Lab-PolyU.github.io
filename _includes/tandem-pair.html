@@ -4,8 +4,11 @@
 <div class="paired-paper-images">
   {% for panel in (1..2) %}
     {% if panel == 1 %}
-      {% assign panel_file = publi.header_image | default: publi.image %}
+      {% assign panel_file = include.header | default: publi.header_image | default: publi.image %}
       {% assign panel_alt = publi.title %}
+    {% elsif include.figure %}
+      {% assign panel_file = include.figure %}
+      {% assign panel_alt = 'Tandem cell structure, photovoltaic performance and operational stability' %}
     {% elsif publi.image == "watt2026_fig.png" %}
       {% assign panel_file = publi.image %}
       {% assign panel_alt = 'Inter-grain recombination and defect passivation at perovskite grain boundaries' %}
