@@ -181,8 +181,8 @@ permalink: /team/
     <div class="lab-carousel-track">
       {% for pic in site.data.gallery %}
       <figure class="lab-slide{% if forloop.first %} active{% endif %}">
-        <img src="{{ '/images/gallery/' | append: pic.image | relative_url }}" alt="YANG Lab@PolyU {{ pic.caption | escape }} ({{ pic.date | escape }})" draggable="false" data-lightbox-group="team-gallery" data-lightbox-caption="{{ pic.caption | escape }}{{ pic.separator | default: " —" }} {{ pic.date | escape }}">
-        <figcaption>{{ pic.caption }}{{ pic.separator | default: " —" }} {{ pic.date }}</figcaption>
+        <img src="{{ '/images/gallery/' | append: pic.image | relative_url }}" alt="YANG Lab@PolyU {{ pic.caption | escape }} ({{ pic.date | escape }})" draggable="false" data-lightbox-group="team-gallery" data-lightbox-caption="{{ pic.caption | escape }}{{ pic.separator | default: " — " }}{{ pic.date | escape }}">
+        <figcaption>{{ pic.caption }}{{ pic.separator | default: " — " }}{{ pic.date }}</figcaption>
       </figure>
       {% endfor %}
     </div>
