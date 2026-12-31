@@ -41,10 +41,14 @@
   url: https://www.nature.com/articles/s41467-026-81009-2
   corresponding: true
 - id: doi:10.1038/s41893-026-01991-9
+  authors: Tao Zhu†, Peng Bai†, Boyang Yu†, Hongxiang Li†, Lian Wang†, Kuan Liu*, Ruijie Ma, Qiong Liang, Yu Han, Patrick W. K. Fong, Lei Cheng, Xiyun Xie, Dongyang Li, Qianyi Li, Menghua Cao, Chongwen Li, Chen Yang, Luyao Wang, Daming Zheng, Bingcheng Yu*, Yong Zhang, Weiwei Deng, Guang Yang, Zhiwei Ren, Zhiqi Li, Ye Zhu, Xinyan Zhao*, Gang Li*
 - id: doi:10.1016/j.joule.2026.102671
+  authors: Jiyao Zhang, Peide Zhu, Dongyang Li, Lian Wang, Yongmin Luo, Xiaoming Chang, Patrick W.K. Fong, Hao Xia, Jiaming Huang, Yu Han, Lei Cheng, Zhen Lu, Yingjie Hu, Kaifeng Jing, Jiazheng Zhou, Yonggui Sun, Licheng Tan, Zhi Xing, Yiwang Chen, Thomas D. Anthopoulos, Guang Yang, Jiaying Wu, Xueqing Xu, Baomin Xu*, Hanlin Hu, Zhiwei Ren*, Gang Li*
 - id: doi:10.1002/adma.74521
+  authors: Qianqian Qi, Jiaming Huang, Cenqi Yan*, Jiayu Wang, Yongmin Luo, Anhai Liang, Weilin Zhou, Xiancheng Ren, Guang Yang, Jiaying Wu, Zhipeng Kan, Xiaopeng Xu, Qiang Peng, Gang Li, Pei Cheng*
 - id: doi:10.1039/d6ee04363a
 - id: doi:10.1007/s44503-026-00013-1
+  authors: Hengyu Zhang, Bingcheng Yu, Daoyong Zhang, Fuyi Zhou, Yueyuan Gao, Pengjie Hang, Haimeng Xin, Fan Zhang, Jie Jiang, Pok Fung Chan, Yuwei Zhang, Rui Zhou, Xiaolong Ma, Hengkai Zhang, Xinhui Lu, Xuegong Yu, Gang Li, Guang Yang*, Zhenyi Ni*, Deren Yang*
   corresponding: true
   highlight: true
   image: watt2026_fig.png
@@ -53,108 +57,179 @@
   note: Highlighted by Prof. Nam-Gyu Park (Watt)
   note_url: https://doi.org/10.1007/s44503-026-00015-z
 - id: doi:10.1126/sciadv.aeb8790
+  authors: Lijuan He, Haoran Wang, Zhaojin Wang, Zhongliang Yan, Arui Huang, Jing Zhang, Xueying Yang, Miao Zeng, Zaiwei Wang, Guang Yang, Zhifang Shi, Wei Zhang*, Liang Shen, Yang Bai*, Hui-Ming Cheng*
 - id: doi:10.1038/s41467-026-73269-9
+  authors: Guohao Sun, Jiyao Zhang, Zhenhai Ai, Zhen Lu, Daming Zheng, Lei Cheng, Qiong Liang, Yu Han, Kaifeng Jing, Qianyi Li, Tao Zhu, Jiaming Huang, Guang Yang, Like Huang, Binghui Wu, Gang Li*, Kuan Liu*
 - id: doi:10.1021/acsami.6c01689
+  authors: Zhengming Ma, Shenghan Wu, Xinxing Yin*, Yingjie Hu, Dinghao Ma, Wenbo Jiao, Juncheng Wang, Zhiyu Gao, Yi Luo, Zilong Wu, Lang Yu, Jiakang Guo, Guang Yang, Fang Yao*, Hao Huang, Sai Bai, Canglang Yao, Xia Hao, Shengqiang Ren, Cong Chen*, Dewei Zhao*
 - id: doi:10.1038/s41563-026-02541-6
-  authors: Jiaming Huang#, Yu Han#, Zhiwei Ren#*, Guang Yang#, Yongmin Luo#, Lei Cheng, Like Huang*, Sudhi Mahadevan, Wei Song, Chujun Zhang, Bo Yuan, Arsenii S. Portniagin, Qiong Liang, Jiehao Fu, Jiyao Zhang, Hrisheekesh Thachoth Chandran, Xiaokang Sun, Yung-Kang Peng, Hanlin Hu, Jinhui Tong, Han Yu, Andrey L. Rogach, Sai-Wing Tsang, Junliang Yang, Ziyi Ge, Jiaying Wu*, Jinsong Huang*, Gang Li*
+  authors: Jiaming Huang†, Yu Han†, Zhiwei Ren†*, Guang Yang†, Yongmin Luo†, Lei Cheng, Like Huang*, Sudhi Mahadevan, Wei Song, Chujun Zhang, Bo Yuan, Arsenii S. Portniagin, Qiong Liang, Jiehao Fu, Jiyao Zhang, Hrisheekesh Thachoth Chandran, Xiaokang Sun, Yung-Kang Peng, Hanlin Hu, Jinhui Tong, Han Yu, Andrey L. Rogach, Sai-Wing Tsang, Junliang Yang, Ziyi Ge, Jiaying Wu*, Jinsong Huang*, Gang Li*
 - id: doi:10.1039/d5ee06815k
   corresponding: true
   authors: Xueying Yang†, Zhongliang Yan†, Shibo Wang†, Pengfei Fu†, Chunyan Deng, Guang Yang*, Yu Lou, Zhaojin Wang, Miao Zeng, You Chen, Zhicong Zhou, Xinyu Ye, Xiaokang Sun, Chengwei Shan, Yuanmiao Sun, Aung Ko Ko Kyaw, Hanlin Hu, Zhifang Shi, Zaiwei Wang, Xinbo Yang*, Xiaohong Zhang*, Gang Li, Yang Bai*, Hui-Ming Cheng*
 - id: doi:10.1016/j.scib.2026.02.050
+  authors: Dongyang Li, Qiming Yin, Zhiwei Ren*, Guihua Zhang, Jie Li, Qianyi Li, Yu Han, Sibo Li, Lihan Pang, Hao Xia, Guang Yang, Longbin Qiu, Ruijie Ma, Baomin Xu, Gang Li*, Chun Cheng*
 - id: doi:10.1002/ifm2.70013
   corresponding: true
-  authors: Jiazheng Zhou#, Hongsen Cui#, Kaifeng Jing, Hengyu Zhang, Zhicheng Guan, Yingjie Hu, Lian Wang, Peng Tao, Zhenyi Ni, Guojia Fang*, Gang Li*, Guang Yang*
+  authors: Jiazheng Zhou†, Hongsen Cui†, Kaifeng Jing, Hengyu Zhang, Zhicheng Guan, Yingjie Hu, Lian Wang, Peng Tao, Zhenyi Ni, Guojia Fang*, Gang Li*, Guang Yang*
 - id: doi:10.1002/adma.202522299
+  authors: Qianqian Qi, Jiaming Huang, Cenqi Yan*, Jiayu Wang, Jiehao Fu, Kaifeng Jing, Guang Yang, Yakun He, Yufei Gong, Jie Lv, Xiaokang Sun, Xian He, Qiang Yang, Xiancheng Ren, Ke Zeng, Hanlin Hu, Hua Tang, Frédéric Laquai, Lei Meng, Yongfang Li, Gang Li*, Pei Cheng*
 - id: doi:10.2528/pier25111808
+  authors: Zhicheng Guan, Binghan Li, Tingwei Ao, Zhifang Shi*, Guang Yang*, Gang Li*
   corresponding: true
 - id: doi:10.1002/advs.202519528
+  authors: Yingjie Hu†, Qianyi Li†, Kaifeng Jing, Jiangsheng Yu, Fuyi Zhou, Zhenhai Ai, You Chen, Yue Zhao, Yijia Zhang, Zhenyi Ni, Yang Bai*, Gang Li*, Guang Yang*
   corresponding: true
 - id: doi:10.1002/adfm.202522926
+  authors: Hongsen Cui, Guang Li, Shun Zhou, Chen Wang, Xiangfeng Yang, Shaopeng Liao, Guoyi Chen, Shengjie Du, Feng Ye, Kailian Dong, Shuxin Wang, Gang Li, Hua-hua Fu*, Guang Yang*, Weijun Ke*, Guojia Fang*
   corresponding: true
 - id: doi:10.1002/smll.202513227
+  authors: Xi Yang, Kaifeng Jing, Hengyu Zhang, Qianyi Li, Dongyang Li, Patrick W. K. Fong, Zhenyi Ni, Zi Jing Wong*, Gang Li*, Guang Yang*
   corresponding: true
 - id: doi:10.1002/adma.202513281
+  authors: Mingjing Jin, Chenpeng Xi, You Chen, Wenbin Yuan, Miao Zeng, Zhongliang Yan, Xueying Yang, Chuanyao Luo, Zhaojin Wang, Arui Huang, Xiaowei Xu, Chang Yan, Aung Ko Ko Kyaw, Jinhui Tong, Shi Chen, Wen-Hua Zhang*, Zhengguo Xiao, Guang Yang*, Tom Wu, Yang Bai*
   corresponding: true
 - id: doi:10.1038/s41566-025-01732-y
+  authors: Guang Yang*†, Chunyan Deng†, Chongwen Li†, Tao Zhu, Dachang Liu, Yang Bai*, Qi Chen, Jinsong Huang*, Gang Li*
   corresponding: true
   highlight: true
   image: np2025_review.png
   description: A review of efficiency, long-term stability and manufacturing challenges for perovskite/silicon tandem solar cells.
 - id: doi:10.1038/s41893-025-01529-5
+  authors: Guang Yang, Hangyu Gu, Jun Yin, Chengbin Fei, Zhifang Shi, Xiaoqiang Shi, Xingjian Ying, Jinsong Huang*
   highlight: true
   header_image: ns2025_header.png
   image: ns2025_fig.png
   showcase_image: ns2025_showcase.png
   description: Reductive cation strategy enabling ambient-air, scalable blade-coating of wide-bandgap perovskite solar cells and minimodules with suppressed oxidation and high stability.
 - id: doi:10.1038/s41560-025-01742-8
+  authors: Yu Han†, Jiehao Fu†, Zhiwei Ren†*, Jiangsheng Yu†, Qiong Liang, Zhihang Xu, Xiyun Xie, Dongyang Li, Ruijie Ma, Menghua Cao, Yonggui Sun, Chen Yang, Jiaqi He, Xiaoming Chang, Kuan Liu, Patrick W. K. Fong, Jiaming Huang, Heng Liu, Zhike Liu, Dongfang Xu, Lei Cheng, Jiyao Zhang, Guang Yang, Xinhui Lu, Ye Zhu, Qidong Tai, Qianqian Lin, Hanlin Hu, Yang Yang*, Gang Li*
 - id: doi:10.1002/advs.202407401
+  authors: Qianyi Li†, Dongyang Li†, Zhiqi Li*, Qiong Liang, Patrick W. K. Fong, Yu Han, Kuan Liu, Jiangsheng Yu, Peng Bai, Tao Zhu, Yang Bai, Guang Yang, Zhiwei Ren*, Gang Li*
 - id: doi:10.1088/1674-4926/24100029
+  authors: Zhicheng Guan*, Hengyu Zhang, Guang Yang*
   corresponding: true
 - id: doi:10.1039/d4ee02917h
+  authors: Jiahua Tao, Chunhu Zhao*, Zhaojin Wang, You Chen, Lele Zang, Guang Yang, Yang Bai*, Junhao Chu
 - id: doi:10.1016/j.joule.2024.10.004
+  authors: Ying Zhou†, Hengkai Zhang†, Yeming Xian, Zhifang Shi, Jean Noalick Aboa, Chengbin Fei, Guang Yang, Nengxu Li, Farida A. Selim, Yanfa Yan, Jinsong Huang*
 - id: doi:10.1038/s43246-024-00566-5
+  authors: Zhaojin Wang, Xiao Duan, Jing Zhang, Wenbin Yuan, Dinghao Qu, You Chen, Lijuan He, Haoran Wang, Guang Yang, Wei Zhang*, Yang Bai*, Hui-Ming Cheng*
 - id: doi:10.1126/science.adi4531
+  authors: Chengbin Fei, Anastasia Kuvayskaya, Xiaoqiang Shi, Mengru Wang, Zhifang Shi, Haoyang Jiao, Timothy J. Silverman, Michael Owen-Bellini, Yifan Dong, Yeming Xian, Rebecca Scheidt, Xiaoming Wang, Guang Yang, Hangyu Gu, Nengxu Li, Connor J. Dolan, Zhewen J. D. Deng, Deniz N. Cakan, David P. Fenning, Yanfa Yan, Matthew C. Beard, Laura T. Schelhas, Alan Sellinger, Jinsong Huang*
 - id: doi:10.1038/s41467-024-45649-6
+  authors: Md Aslam Uddin, Prem Jyoti Singh Rana, Zhenyi Ni, Guang Yang, Mingze Li, Mengru Wang, Hangyu Gu, Hengkai Zhang, Benjia Dak Dou, Jinsong Huang*
 - id: doi:10.1038/s41560-023-01362-0
+  authors: Mengru Wang†, Zhifang Shi†, Chengbin Fei, Zhewen J. D. Deng, Guang Yang, Sean P. Dunfield, David P. Fenning, Jinsong Huang*
 - id: doi:10.1016/j.xcrp.2023.101628
+  authors: Guang Yang, Zhengshan J. Yu, Mengru Wang, Zhifang Shi, Zhenyi Ni, Haoyang Jiao, Chengbin Fei, Allen Wood, Abdulwahab Alasfour, Bo Chen, Zachary C. Holman, Jinsong Huang*
 - id: doi:10.1038/s41560-023-01254-3
+  authors: Hangyu Gu, Chengbin Fei, Guang Yang, Bo Chen, Md Aslam Uddin, Hengkai Zhang, Zhenyi Ni, Haoyang Jiao, Wenzhan Xu, Zijie Yan, Jinsong Huang*
 - id: doi:10.1038/s41586-023-06006-7
+  authors: Zaiwei Wang†, Lewei Zeng†, Tong Zhu†, Hao Chen†, Bin Chen, Dominik J. Kubicki, Adam Balvanz, Chongwen Li, Aidan Maxwell, Esma Ugur, Roberto dos Reis, Matthew Cheng, Guang Yang, Biwas Subedi, Deying Luo, Juntao Hu, Junke Wang, Sam Teale, Suhas Mahesh, Sasa Wang, Shuangyan Hu, Eui Dae Jung, Mingyang Wei, So Min Park, Luke Grater, Erkan Aydin, Zhaoning Song, Nikolas J. Podraza, Zheng-Hong Lu, Jinsong Huang, Vinayak P. Dravid, Stefaan De Wolf, Yanfa Yan, Michael Grätzel, Merx G. Kanatzidis, Edward H. Sargent*
 - id: doi:10.1021/acsenergylett.3c00123
+  authors: Guang Yang, Mengru Wang, Chengbin Fei, Hangyu Gu, Zhengshan J. Yu, Abdulwahab Alasfour, Zachary C. Holman, Jinsong Huang*
 - id: doi:10.1002/adma.202205769
+  authors: Zhenhua Yu, Jiantao Wang, Bo Chen, Md Aslam Uddin, Zhenyi Ni, Guang Yang, Jinsong Huang*
 - id: doi:10.1021/acsenergylett.2c01578
+  authors: Jiantao Wang, Zhenhua Yu, Daniel D. Astridge, Zhenyi Ni, Liang Zhao, Bo Chen, Mengru Wang, Ying Zhou, Guang Yang, Xuezeng Dai, Alan Sellinger, Jinsong Huang*
 - id: doi:10.1002/aenm.202201663
+  authors: Hengkai Zhang, Wei Yu, Junxue Guo, Chao Xu, Zhiwei Ren, Kuan Liu, Guang Yang, Minchao Qin, Jiaming Huang, Zhiliang Chen, Qiong Liang, Dong Shen, Zehan Wu, Yaokang Zhang, Hrisheekesh Thachoth Chandran, Jianhua Hao, Ye Zhu, Chun-sing Lee, Xinhui Lu, Zijian Zheng, Jinsong Huang*, Gang Li*
 - id: doi:10.1002/smm2.1087
+  authors: Guang Yang, Hengkai Zhang, Siqi Li, Zhiwei Ren, Guojia Fang, Dangyuan Lei*, Gang Li*
 - id: doi:10.1038/s41566-022-01033-8
+  authors: Guang Yang, Zhenyi Ni, Zhengshan J. Yu, Bryon W. Larson, Zhenhua Yu, Bo Chen, Abdulwahab Alasfour, Xun Xiao, Joseph M. Luther, Zachary C. Holman, Jinsong Huang*
   highlight: true
   header_image: np2022_header.png
   image: np2022_fig.png
   showcase_image: np2022_showcase.png
   description: Defect engineering in wide-bandgap perovskites suppressing phase segregation and non-radiative recombination for efficient monolithic perovskite–silicon tandem solar cells.
 - id: doi:10.1103/prxenergy.1.013004
+  authors: Xuezeng Dai, Shangshang Chen, Yehao Deng, Allen Wood, Guang Yang, Chengbin Fei, Jinsong Huang*
 - id: doi:10.1002/adma.202110351
+  authors: Zhenhua Yu, Xihan Chen, Steven P. Harvey, Zhenyi Ni, Bo Chen, Shangshang Chen, Canglang Yao, Xun Xiao, Shuang Xu, Guang Yang, Yanfa Yan, Joseph J. Berry, Matthew C. Beard, Jinsong Huang*
 - id: doi:10.1038/s41560-021-00949-9
+  authors: Zhenyi Ni, Haoyang Jiao, Chengbin Fei, Hangyu Gu, Shuang Xu, Zhenhua Yu, Guang Yang, Yehao Deng, Qi Jiang, Ye Liu, Yanfa Yan, Jinsong Huang*
   year: 2022
 - id: doi:10.1126/sciadv.abi8249
+  authors: Xun Xiao†, Meixiang Wang†, Shangshang Chen, Yihang Zhang, Hangyu Gu, Yehao Deng, Guang Yang, Chengbin Fei, Bo Chen, Yuze Lin, Michael D. Dickey, Jinsong Huang*
 - id: doi:10.1038/s41566-021-00829-4
+  authors: Guang Yang†, Zhiwei Ren†, Kuan Liu†, Minchao Qin, Wanyuan Deng, Hengkai Zhang, Haibing Wang, Jiwei Liang, Feihong Ye, Qiong Liang, Hang Yin, Yuxuan Chen, Yuanlin Zhuang, Siqi Li, Bowei Gao, Jianbo Wang, Tingting Shi, Xin Wang, Xinhui Lu, Hongbin Wu, Jianhui Hou, Dangyuan Lei, Shu Kong So, Yang Yang*, Guojia Fang*, Gang Li*
   highlight: true
   header_image: np2021_header.png
   image: np2021_fig.jpg
   showcase_image: np2021_showcase.jpg
   description: Multifunctional passivation strategy achieving ultra-low photovoltage loss and enhanced operational stability in perovskite solar cells.
 - id: doi:10.1016/j.joule.2020.01.008
+  authors: Bo Chen*, Zhengshan J. Yu*, Salman Manzoor, Shen Wang, William Weigand, Zhenhua Yu, Guang Yang, Zhenyi Ni, Xuezeng Dai, Zachary C. Holman*, Jinsong Huang*
 - id: doi:10.1002/solr.201900482
+  authors: Yaxiong Guo, Hongwei Lei, Changlei Wang, Junjie Ma, Cong Chen, Xiaolu Zheng, Guang Yang, Liangbin Xiong, Zuojun Tan*
 - id: doi:10.1016/j.nanoen.2019.06.031
+  authors: Guang Yang, Hengkai Zhang, Gang Li*, Guojia Fang*
 - id: doi:10.1016/j.nanoen.2019.04.069
+  authors: Cong Chen, Zhaoning Song, Chuanxiao Xiao, Dewei Zhao, Niraj Shrestha, Chongwen Li, Guang Yang, Fang Yao, Xiaolu Zheng, Randy J. Ellingson, Chun-Sheng Jiang, Mowafak Al-Jassim, Kai Zhu, Guojia Fang*, Yanfa Yan*
 - id: doi:10.1007/s11426-019-9481-3
+  authors: Hengkai Zhang, Yaokang Zhang, Guang Yang, Zhiwei Ren, Wei Yu, Dong Shen, Chun-Shing Lee*, Zijian Zheng*, Gang Li*
 - id: doi:10.1021/acsami.9b03873
+  authors: Jiwei Liang, Zhiliang Chen, Guang Yang, Haibing Wang, Feihong Ye, Chen Tao*, Guojia Fang*
 - id: doi:10.1002/adma.201901284
+  authors: Minchao Qin, Kinfai Tse, Tsz-Ki Lau, Yuhao Li, Chun-Jen Su, Guang Yang, Jiehuan Chen, Junyi Zhu, U-Ser Jeng, Gang Li, Hongzheng Chen, Xinhui Lu*
 - id: doi:10.1039/c8ta09026b
+  authors: Pingli Qin*, Jiliang Zhang, Guang Yang, Xueli Yu, Gang Li*
 - id: doi:10.1002/solr.201800055
+  authors: Guang Yang, Pingli Qin, Guojia Fang*, Gang Li*
 - id: doi:10.1002/adfm.201802757
+  authors: Liangbin Xiong, Yaxiong Guo, Jian Wen, Hongri Liu, Guang Yang, Pingli Qin, Guojia Fang*
 - id: doi:10.1016/j.jechem.2018.03.018
+  authors: Guang Yang, Pingli Qin, Guojia Fang, Gang Li*
 - id: doi:10.1002/adma.201706023
+  authors: Guang Yang, Cong Chen, Fang Yao, Zhiliang Chen, Qi Zhang, Xiaolu Zheng, Junjie Ma, Hongwei Lei, Pingli Qin, Liangbin Xiong, Weijun Ke, Gang Li*, Yanfa Yan*, Guojia Fang*
 - id: doi:10.1016/j.apsusc.2017.11.161
+  authors: Hong Tao*, Zhibin Ma, Guang Yang, Haoning Wang, Hao Long, Hongyang Zhao, Pingli Qin, Guojia Fang*
 - id: doi:10.1002/adma.201706126
+  authors: Ping-Li Qin, Guang Yang, Zhi-wei Ren, Sin Hang Cheung, Shu Kong So, Li Chen, Jianhua Hao, Jianhui Hou, Gang Li*
 - id: doi:10.1002/adfm.201706276
+  authors: Liangbin Xiong, Minchao Qin, Cong Chen, Jian Wen, Guang Yang, Yaxiong Guo, Junjie Ma, Qi Zhang, Pingli Qin, Songzhan Li, Guojia Fang*
 - id: doi:10.1002/solr.201700118
+  authors: Junjie Ma, Xiaolu Zheng, Hongwei Lei, Weijun Ke, Cong Chen, Zhiliang Chen, Guang Yang, Guojia Fang*
 - id: doi:10.1002/advs.201700031
+  authors: Junjie Ma, Guang Yang, Minchao Qin, Xiaolu Zheng, Hongwei Lei, Cong Chen, Zhiliang Chen, Yaxiong Guo, Hongwei Han, Xingzhong Zhao, Guojia Fang*
 - id: doi:10.1002/solr.201700058
+  authors: Ping-Li Qin, Qin He, Cong Chen, Xiao-Lu Zheng, Guang Yang, Hong Tao, Liang-Bin Xiong, Lun Xiong, Gang Li*, Guo-Jia Fang*
 - id: doi:10.1016/j.nanoen.2017.05.040
+  authors: Xiaolu Zheng, Hongwei Lei, Guang Yang, Weijun Ke, Zhiliang Chen, Cong Chen, Junjie Ma, Quanbing Guo, Fang Yao, Qi Zhang, Hongxing Xu, Guojia Fang*
 - id: doi:10.1002/solr.201700038
+  authors: Hongwei Lei, Guang Yang, Xiaolu Zheng, Zhi-Guo Zhang*, Cong Chen, Junjie Ma, Yaxiong Guo, Zhiliang Chen, Pingli Qin, Yongfang Li, Guojia Fang*
 - id: doi:10.1016/j.jpowsour.2017.03.087
+  authors: Zhiliang Chen, Guang Yang, Xiaolu Zheng, Hongwei Lei, Cong Chen, Junjie Ma, Hao Wang, Guojia Fang*
 - id: doi:10.1063/1.4978765
 - id: doi:10.1039/c7ta07216c
+  authors: Xiaolu Zheng, Yulong Wang, Jiahua Hu, Guang Yang, Zhen Guo, Jianlong Xia, Zongxiang Xu*, Guojia Fang*
 - id: doi:10.1039/c7tc03984k
+  authors: Cong Chen, Guang Yang, Junjie Ma, Xiaolu Zheng, Zhiliang Chen, Qi Zhang, Guojia Fang*
 - id: doi:10.1039/c7ta01628j
+  authors: Yaxiong Guo, Hongwei Lei, Liangbin Xiong, Borui Li, Zhao Chen, Jian Wen, Guang Yang, Gang Li*, Guojia Fang*
 - id: doi:10.1039/c6ta08783c
+  authors: Guang Yang, Changlei Wang, Hongwei Lei, Xiaolu Zheng, Pingli Qin, Liangbin Xiong, Xingzhong Zhao, Yanfa Yan*, Guojia Fang*
 - id: doi:10.1002/smll.201601769
+  authors: Guang Yang, Hongwei Lei, Hong Tao, Xiaolu Zheng, Junjie Ma, Qin Liu, Weijun Ke, Zhiliang Chen, Liangbin Xiong, Pingli Qin, Zhao Chen, Minchao Qin, Xinhui Lu, Yanfa Yan*, Guojia Fang*
 - id: doi:10.1016/j.nanoen.2016.11.039
+  authors: Guang Yang, Yu-Long Wang, Jia-Ju Xu, Hong-Wei Lei, Cong Chen, Hai-Quan Shan, Xiao-Yuan Liu, Zong-Xiang Xu*, Guo-Jia Fang*
 - id: doi:10.1002/adfm.201600910
+  authors: Qin Liu, Min-Chao Qin, Wei-Jun Ke, Xiao-Lu Zheng, Zhao Chen, Ping-Li Qin, Liang-Bin Xiong, Hong-Wei Lei, Jia-Wei Wan, Jian Wen, Guang Yang, Jun-Jie Ma, Zhen-Yu Zhang*, Guo-Jia Fang*
 - id: doi:10.1002/admi.201500799
+  authors: Ping-Li Qin, Hong-Wei Lei, Xiao-Lu Zheng, Qin Liu, Hong Tao, Guang Yang, Wei-Jun Ke, Liang-Bin Xiong, Ming-Chao Qin, Xing-Zhong Zhao*, Guo-Jia Fang*
 - id: doi:10.1021/acsami.5b12849
+  authors: Minchao Qin, Junjie Ma, Weijun Ke, Pingli Qin, Hongwei Lei, Hong Tao, Xiaolu Zheng, Liangbin Xiong, Qin Liu, Zhiliang Chen, Junzheng Lu, Guang Yang, Guojia Fang*
 - id: doi:10.1039/c6cp02072k
+  authors: Hongwei Lei, Guang Yang, Yaxiong Guo, Liangbin Xiong, Pingli Qin, Xin Dai, Xiaolu Zheng, Weijun Ke, Hong Tao, Zhao Chen, Borui Li, Guojia Fang*
 - id: doi:10.1039/c6ta01839d
+  authors: Liangbin Xiong, Minchao Qin, Guang Yang, Yaxiong Guo, Hongwei Lei, Qin Liu, Weijun Ke, Hong Tao, Pingli Qin, Songzhan Li, Huaqing Yu, Guojia Fang*
 - id: doi:10.1039/c5ta09011c
+  authors: Guang Yang, Hong Tao, Pingli Qin, Weijun Ke, Guojia Fang*
 - id: doi:10.1016/j.jpowsour.2015.05.007
+  authors: Hong Tao, Weijun Ke, Jing Wang, Qin Liu, Jiawei Wan, Guang Yang, Guojia Fang*
 - id: doi:10.1021/jacs.5b01994
+  authors: Weijun Ke, Guojia Fang*, Qin Liu, Liangbin Xiong, Pingli Qin, Hong Tao, Jing Wang, Hongwei Lei, Borui Li, Jiawei Wan, Guang Yang, Yanfa Yan*
 - id: doi:10.1038/ncomms7700
+  authors: Weijun Ke, Guojia Fang*, Jiawei Wan, Hong Tao, Qin Liu, Liangbin Xiong, Pingli Qin, Jing Wang, Hongwei Lei, Guang Yang, Minchao Qin, Xingzhong Zhao, Yanfa Yan*
